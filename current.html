@@ -23,9 +23,9 @@
 .ca-conc .ca-nav{display:flex;flex-wrap:wrap;gap:4px}
 .ca-conc .ca-nav a{display:inline-block;min-width:30px;padding:5px 0;text-align:center;font-size:15px;font-weight:700;color:var(--navy);text-decoration:none;background:#fff;border-radius:6px}
 .ca-conc .ca-nav a:hover{background:var(--blue);color:#fff}
-.ca-conc .ca-wrap{background:#fff;border-radius:14px;overflow:auto;box-shadow:0 1px 3px rgba(30,57,88,.08)}
-.ca-conc table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:16px;line-height:1.35}
-.ca-conc col.c-name{width:22%}.ca-conc col.c-form{width:40%;width:min(40%,400px)}.ca-conc col.c-pack{width:64px}.ca-conc col.c-price{width:96px}.ca-conc col.c-added{width:auto}
+.ca-conc .ca-wrap{width:fit-content;max-width:100%;background:#fff;border-radius:14px;overflow:auto;box-shadow:0 1px 3px rgba(30,57,88,.08)}
+.ca-conc table{width:auto;table-layout:auto;border-collapse:collapse;font-size:16px;line-height:1.35}
+
 .ca-conc thead th{position:sticky;top:0;background:var(--blue);color:#fff;font-size:15px;font-weight:700;text-align:left;padding:12px 14px}
 .ca-conc td,.ca-conc tbody th{padding:6px 14px;vertical-align:middle;font-weight:500;text-align:left}
 .ca-conc tbody th{font-weight:700;letter-spacing:-.01em;overflow-wrap:anywhere;hyphens:auto}
@@ -56,7 +56,7 @@
 .ca-conc .ca-key{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:18px;font-size:15px;font-weight:600;align-items:center}
 .ca-conc .ca-key span{display:inline-flex;align-items:center;gap:6px}
 .ca-conc .ca-src{margin:12px 0 0;font-size:14px;line-height:1.5;font-weight:500}
-@media (max-width:640px){.ca-conc{padding:24px 12px 30px;border-radius:0}.ca-conc table{font-size:14px}.ca-conc col.c-name{width:31%}.ca-conc col.c-pack{width:42px}.ca-conc col.c-price{width:66px}.ca-conc col.c-form{width:auto}.ca-conc col.c-added,.ca-conc .ca-added,.ca-conc thead th:last-child{display:none}.ca-conc td,.ca-conc tbody th,.ca-conc thead th{padding-left:8px;padding-right:8px}.ca-conc thead th{font-size:13px}.ca-conc .ca-sub{font-size:16px}.ca-conc .ca-sortm{display:flex}}
+@media (max-width:640px){.ca-conc{padding:24px 12px 30px;border-radius:0}.ca-conc .ca-wrap{width:auto}.ca-conc table{width:100%;table-layout:fixed;font-size:14px}.ca-conc col.c-name{width:31%}.ca-conc col.c-pack{width:42px}.ca-conc col.c-price{width:66px}.ca-conc col.c-form{width:auto}.ca-conc col.c-added,.ca-conc .ca-added,.ca-conc thead th:last-child{display:none}.ca-conc td,.ca-conc tbody th,.ca-conc thead th{padding-left:8px;padding-right:8px}.ca-conc thead th{font-size:13px}.ca-conc .ca-sub{font-size:16px}.ca-conc .ca-sortm{display:flex}}
 </style>
 <section class="ca-conc" aria-labelledby="ca-conc-title">
 <h2 id="ca-conc-title">November 2026 price concessions</h2>
@@ -93,7 +93,7 @@ q('tbody.ca-uh').forEach(function(b){b.hidden=!(v=='u'&&sec[b.dataset.u])});m.st
 function setv(x){v=x;q('.ca-sort').forEach(function(b){var on=b.dataset.v==v;b.classList.toggle('on',on);var ic=b.querySelector('i');if(ic)ic.textContent=on?'↓':'↕';b.setAttribute('aria-pressed',on);var th=b.closest('th');if(th)th.setAttribute('aria-sort',on?(v=='az'?'ascending':'descending'):'none')});filter()}
 q('.ca-sort').forEach(function(b){b.addEventListener('click',function(){setv(b.dataset.v)})});
 q('.ca-nav a').forEach(function(a){a.addEventListener('click',function(){if(v!='az'||i.value){i.value='';setv('az')}})});
-i.addEventListener('input',filter);setv('az')})();
+i.addEventListener('input',filter);setv('az');var tb=r.querySelector('table');function lock(){tb.style.minWidth='';if(window.innerWidth>640&&!i.value)tb.style.minWidth=tb.offsetWidth+'px'}lock();if(document.fonts)document.fonts.ready.then(lock);window.addEventListener('resize',lock)})();
 </script>
 
 </body>

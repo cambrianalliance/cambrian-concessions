@@ -1,0 +1,6 @@
+{
+  "globalHeaders": {
+    "Cache-Control": "public, max-age=300",
+    "Content-Security-Policy": "frame-ancestors 'self' https://ecassweb.co.uk https://*.ecassweb.co.uk https://cambrianalliance.co.uk https://*.cambrianalliance.co.uk"
+  }
+}

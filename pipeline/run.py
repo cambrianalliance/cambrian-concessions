@@ -145,13 +145,12 @@ def build_ewni_az(st):
         order=[LABEL[k] for k in (9,7,6,5,4,3,2,1,0)]
         key=(f'<span style="font-weight:800">{len(rows)} concessions this month</span>\n'+(f'<span><span class="ca-new" style="margin:0">NEW</span> Not on concession in {M(pm)}</span>\n' if any(r['new'] for r in rows) else '')+
              f'<span><span class="ca-ro" style="font-size:13px">Rolled over</span> Granted in {M(pm)}, carried into {M(m)}</span>\n<span>MR modified-release · GR gastro-resistant · SF sugar free</span>')
-        key=''.join(f'<span style="flex-basis:100%;font-weight:600">{n}</span>\n' for n in mon.get('notes',[]))+key
         src=f'Source: Community Pharmacy England, from DHSC price concession announcements. Concession prices apply to {M(m)} {y} only. Prices are also shown live on e-CASS Web, in searches and on your order pad.'
         pink='<div class="ca-pink"><b>How did concessions affect your profit?</b> Your purchasing profit report is out on the 7th. Chat to your Business Manager to go through it.</div>'
         tabs=[]
         for t in yms[-3:][::-1]:
             ty,tm=map(int,t.split('-')); tabs.append((f'{M(tm)} {ty}','current.html' if t==yms[-1] else f'concessions-{t}.html',t==ym))
-        blk=az.page(gs,order,f'{M(m)} {y} price concessions',f'England, Wales & N. Ireland · All concessions A–Z · Last update – {ordn(last.day)} {Mon(last.month)}','Update #',key,src,pink,heads={'Rolled over':f'Rolled over from {M(pm)}'},tabs=tabs,extra=mon.get('extra'))
+        blk=az.page(gs,order,f'{M(m)} {y} price concessions',f'England, Wales & N. Ireland · All concessions A–Z · Last update – {ordn(last.day)} {Mon(last.month)}','Update #',key,src,pink,heads={'Rolled over':f'Rolled over from {M(pm)}'},tabs=tabs,extra=mon.get('extra'),notes=[html.escape(n) for n in mon.get('notes',[])])
         page=wrap_page(blk,'Price concessions A–Z')
         open(f'{ROOT}/concessions-{ym}.html','w').write(page)
         if ym==yms[-1]:

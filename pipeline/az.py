@@ -1,6 +1,6 @@
 """Searchable A–Z block (England or Scotland). Ported from the hand-built November page."""
 import html
-def page(groups, order, title, sub, colname, key_html, src_html, pink_html, heads=None, tabs=None, extra=None):
+def page(groups, order, title, sub, colname, key_html, src_html, pink_html, heads=None, tabs=None, extra=None, notes=None):
     heads=heads or {}
     e=html.escape
     def _xrows(rows):
@@ -97,6 +97,7 @@ def page(groups, order, title, sub, colname, key_html, src_html, pink_html, head
     .ca-conc .ca-src{{margin:12px 0 0;font-size:14px;line-height:1.5;font-weight:500}}
     .ca-conc .ca-months{{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 16px}}.ca-conc .ca-months a{{background:#fff;color:var(--navy);text-decoration:none;font-weight:700;font-size:15px;padding:9px 16px;border-radius:8px;box-shadow:0 1px 2px rgba(30,57,88,.08)}}.ca-conc .ca-months a:hover{{color:var(--blue)}}.ca-conc .ca-months a.on{{background:var(--blue);color:#fff}}
 .ca-conc .ca-h3{{margin:28px 0 12px;font-size:clamp(20px,2.6vw,26px);line-height:1.15;font-weight:800;letter-spacing:-.015em;color:var(--navy)}}
+.ca-conc .ca-note{{margin:16px 2px 0;font-size:15px;line-height:1.5;font-weight:600;color:var(--navy)}}
 @media (max-width:640px){{.ca-conc{{padding:24px 12px 30px;border-radius:0}}.ca-conc table{{width:100%;table-layout:fixed;font-size:14px}}.ca-conc col.c-name{{width:31%}}.ca-conc col.c-pack{{width:42px}}.ca-conc col.c-price{{width:74px}}.ca-conc col.c-form{{width:auto}}.ca-conc col.c-added,.ca-conc .ca-added,.ca-conc thead th:last-child{{display:none}}.ca-conc td,.ca-conc tbody th,.ca-conc thead th{{padding-left:8px;padding-right:8px}}.ca-conc thead th{{font-size:13px}}.ca-conc .ca-sub{{font-size:16px}}.ca-conc .ca-sortm{{display:flex}}}}
     </style>
     <section class="ca-conc" aria-labelledby="ca-conc-title">
@@ -118,6 +119,7 @@ def page(groups, order, title, sub, colname, key_html, src_html, pink_html, head
     <p class="ca-empty">No medicines match that search.</p>
     </div>
     {extra_html}
+    {''.join(f'<p class="ca-note">{n}</p>' for n in (notes or []))}
     {pink_html}
     <div class="ca-key">
     {key_html}

@@ -1,3 +1,3 @@
 https://gateway.numarknet.com/graphql
 
-{"data":{"menu":{"name":"News","items":[],"__typename":"Menu"}}}
+{"data":{"menu":{"name":"NumarkNet - Footer","items":[{"name":"Golden Tote","link":"/member-benefits/golden-tote","level":1,"icon":"","section":null,"__typename":"MenuItem"},{"name":"Pharmacy Services","link":"/member-benefits/pharmacy-services","level":1,"icon":"","section":null,"__typename":"MenuItem"},{"name":"Training Platform","link":"https://training.numarknet.com/auth/oidc","level":1,"icon":"","section":null,"__typename":"MenuItem"}],"__typename":"Menu"}}}

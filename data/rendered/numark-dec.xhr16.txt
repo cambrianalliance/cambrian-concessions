@@ -1,0 +1,3 @@
+https://gateway.numarknet.com/graphql
+
+{"data":{"menu":{"name":"Resource Centre","items":[{"name":"All Resources","link":"/resource-centre","level":1,"icon":"","section":null,"__typename":"MenuItem"}],"__typename":"Menu"}}}

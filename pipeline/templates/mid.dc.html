@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>NovF-2</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1e3958}a:hover{color:#1d9bd7}
+</style>
+</helmet>
+<div style="width: 1080px; height: 1350px; box-sizing: border-box; display: flex; flex-direction: column; background: #eef2f6; font-family: Inter, system-ui, sans-serif; color: #1e3958">
+<div style="background: #ffffff; height: 128px; padding: 0 48px; display: flex; align-items: center; gap: 28px; box-shadow: 0 1px 0 #d9e2ea">
+<img src="/_blob/7238194ccea5e7b5262cf7af7a469690" alt="Cambrian Alliance Group" style="height: 58px; width: auto; display: block">
+<div style="width: 2px; height: 56px; background: #a5d7ef"></div>
+<img src="/_blob/370fad503f45892c8d430328a37b75c0" alt="e-CASS" style="height: 64px; width: auto; display: block">
+</div>
+<div style="padding: 36px 48px 32px; display: flex; align-items: flex-end; justify-content: space-between; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<h1 style="margin: 0; font-size: 56px; line-height: 1.08; font-weight: 800; letter-spacing: -0.015em">November price concessions</h1>
+<p style="margin: 0; font-size: 26px; font-weight: 700">England, Wales &amp; N. Ireland · Final update · 2 December</p>
+</div>
+<div style="background: #1d9bd7; color: #ffffff; font-size: 24px; font-weight: 800; padding: 10px 20px; border-radius: 6px; letter-spacing: -0.015em; white-space: nowrap">H – L</div>
+</div>
+<div style="margin: 0 48px; background: #ffffff; border-radius: 16px; overflow: hidden; box-shadow: 0 1px 3px rgba(30,57,88,0.08)">
+<div style="display: grid; grid-template-columns: 260px minmax(0, 1fr) 80px 120px; column-gap: 18px; padding: 14px 22px; background: #1d9bd7; color: #ffffff; font-size: 21px; font-weight: 700">
+<div>Medicine</div>
+<div>Strength &amp; form</div>
+<div style="text-align: right">Pack</div>
+<div style="text-align: right">Price</div>
+</div>
+<sc-for list="{{rows}}" as="row" hint-placeholder-count="11">
+<div style="display: grid; grid-template-columns: 260px minmax(0, 1fr) 80px 120px; column-gap: 18px; align-items: center; padding: 10px 22px; font-size: 25px; line-height: 1.3; background: {{row.bg}}; border-top: {{row.border}}">
+<div style="font-weight: 700; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; letter-spacing: -0.01em">
+<span>{{row.name}}</span>
+<sc-if value="{{row.showNew}}" hint-placeholder-val="{{false}}">
+<span style="background: #ff85b8; color: #1e3958; font-size: 15px; font-weight: 800; padding: 3px 7px; border-radius: 4px; letter-spacing: 0.02em">NEW</span>
+</sc-if>
+</div>
+<div style="font-weight: 500">{{row.form}}</div>
+<div style="text-align: right; font-weight: 500">{{row.pack}}</div>
+<div style="text-align: right; font-weight: 800; display: flex; flex-direction: column; align-items: flex-end"><span>{{row.price}}</span><sc-if value="{{row.hasWas}}" hint-placeholder-val="{{false}}"><span style="font-size: 16px; font-weight: 600; line-height: 1.2">{{row.was}}</span></sc-if></div>
+</div>
+</sc-for>
+</div>
+<div style="margin-top: auto; display: flex; justify-content: space-between; align-items: center; padding: 0 48px 30px; font-size: 21px; font-weight: 600">
+<div></div>
+<div style="font-weight: 700">2 of 4 · Swipe for M – P →</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"showNewTags":{"editor":"boolean","default":true},"$preview":{"width":1080,"height":1350}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const showNewTags = this.props.showNewTags ?? true;
+    const groups = [
+      { name: 'Hyoscine', isNew: true, items: [['butylbromide 20mg/1ml solution for injection ampoules', '10', '£8.78', '']] },
+      { name: 'Isosorbide', isNew: true, items: [['mononitrate 20mg tablets', '56', '£4.13', '']] },
+      { name: 'Lacidipine', items: [['2mg tablets', '28', '£3.18', 'was £2.95']] },
+      { name: 'Levetiracetam', items: [['100mg/ml oral solution SF', '300', '£14.96', 'was £6.95'], ['500mg tablets', '60', '£9.97', 'was £8.25']] },
+      { name: 'Levomepromazine', items: [['25mg/1ml solution for injection ampoules', '10', '£28.88', '']] },
+      { name: 'Levothyroxine', isNew: true, items: [['sodium 25micrograms/5ml oral solution SF', '100', '£23.20', ''], ['sodium 50micrograms/5ml oral solution SF', '100', '£21.47', '']] },
+      { name: 'Lofepramine', items: [['70mg tablets', '56', '£26.73', '']] },
+      { name: 'Loprazolam', isNew: true, items: [['1mg tablets', '28', '£17.10', '']] },
+      { name: 'Losartan', isNew: true, items: [['12.5mg tablets', '28', '£3.33', '']] }
+    ];
+    const rows = [];
+    groups.forEach((g, gi) => {
+      const bg = gi % 2 === 0 ? '#ffffff' : '#e3f1fa';
+      g.items.forEach((it, ii) => {
+        rows.push({
+          name: ii === 0 ? g.name : '',
+          showNew: showNewTags && !!g.isNew && ii === 0,
+          form: it[0], pack: it[1], price: it[2], was: it[3] || '', hasWas: !!it[3],
+          bg: bg,
+          border: ii === 0 && gi > 0 ? '1px solid #d3e5f0' : '0'
+        });
+      });
+    });
+    return { rows, hasNew: rows.some((r) => r.showNew) };
+  }
+}
+</script>
+</body>
+</html>

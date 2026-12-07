@@ -1,0 +1,275 @@
+"""Hourly concessions check (England, Wales & NI from CPE; Scotland from CPS + Part 7).
+Builds WhatsApp PDF, A–Z page and a Mailchimp email (outbox) for each new update.
+Writes out/notify.json for the notify step. Never sends anything to members."""
+import os, re, json, html, datetime, hashlib, sys, traceback
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from playwright.sync_api import sync_playwright
+import cards, az, email_block as EB, scot_parse as SP
+ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PAGES='https://cambrianalliance.github.io/cambrian-concessions/'
+STATE=f'{ROOT}/data/state'; os.makedirs(STATE,exist_ok=True)
+MONTHS=['january','february','march','april','may','june','july','august','september','october','november','december']
+def M(m): return MONTHS[m-1].capitalize()
+def Mon(m): return M(m)[:3]
+def ordn(d): return f"{d}{'th' if 11<=d%100<=13 else {1:'st',2:'nd',3:'rd'}.get(d%10,'th')}"
+def prev_ym(ym):
+    y,m=map(int,ym.split('-')); return f'{y-1}-12' if m==1 else f'{y}-{m-1:02d}'
+def load(n,default):
+    p=f'{STATE}/{n}.json'
+    return json.load(open(p)) if os.path.exists(p) else default
+def save(n,d): json.dump(d,open(f'{STATE}/{n}.json','w'),indent=1,ensure_ascii=False)
+NOTIFY=[]; WARN=[]
+def wrap_page(block,title):
+    head=open(f'{ROOT}/current.html').read(); head=head[:head.index('<body>')+len('<body>\n')]
+    head=re.sub(r'<title>.*?</title>',f'<title>{html.escape(title)} | Cambrian Alliance</title>',head)
+    return head+block+'\n</body>\n</html>\n'
+def cells(r): return [re.sub(r'\s+',' ',html.unescape(re.sub('<[^>]+>','',c))).strip() for c in re.findall(r'<t[dh][^>]*>(.*?)</t[dh]>',r,re.S)]
+def num(f):
+    m=re.search(r'([\d.]+)\s*(mcg|microgram|nanogram|mg|g)?',f)
+    if not m: return 0
+    v=float(m.group(1)); u=m.group(2) or 'mg'
+    return v*1000 if u=='g' else (v/1000 if u in ('mcg','microgram') else (v/1e6 if u=='nanogram' else v))
+def pk(p):
+    m=re.match(r'[\d.]+',p); return float(m.group(0)) if m else 0
+SOFT={'Phenoxymethylpenicillin':'Phenoxymethyl­penicillin'}
+def short(f): return f.replace('modified-release','MR').replace('gastro-resistant','GR').replace('sugar free','SF')
+def group(rows):
+    rows=sorted(rows,key=lambda r:(r['name'].lower(),num(r['form']),r['form'],pk(r['pack'])))
+    gs=[]
+    for r in rows:
+        if gs and gs[-1]['name']==r['name']: gs[-1]['items'].append(r)
+        else: gs.append({'name':r['name'],'items':[r]})
+    return gs
+
+# ---------------- England, Wales & NI ----------------
+ORD={'rolled':0,'1st':1,'2nd':2,'3rd':3,'4th':4,'5th':5,'6th':6,'7th':7,'final':9}
+LABEL={0:'Rolled over',1:'1st update',2:'2nd update',3:'3rd update',4:'4th update',5:'5th update',6:'6th update',7:'7th update',9:'Final update'}
+def classify(url):
+    m=re.search(r'/our-news/rolled-over-price-concessions-for-([a-z]+)-(\d{4})',url)
+    if m and m.group(1) in MONTHS: return f'{m.group(2)}-{MONTHS.index(m.group(1))+1:02d}',0
+    m=re.search(r'/our-news/([a-z]+)-(\d{4})-price-concessions-(1st|2nd|3rd|4th|5th|6th|7th|final)',url)
+    if m and m.group(1) in MONTHS: return f'{m.group(2)}-{MONTHS.index(m.group(1))+1:02d}',ORD[m.group(3)]
+    return None
+def parse_article(src):
+    lines=[]
+    for tb in re.findall(r'<table[^>]*>(.*?)</table>',src,re.S):
+        rows=[cells(r) for r in re.findall(r'<tr[^>]*>(.*?)</tr>',tb,re.S)]
+        if not rows or not rows[0] or 'drug' not in rows[0][0].lower(): continue
+        for c in rows[1:]:
+            if len(c)<3 or not c[0]: continue
+            price=[x for x in c[1:] if re.match(r'£\s?[\d,.]+$',x)]
+            if not price: continue
+            lines.append((c[0],c[1],price[-1].replace(' ','')))
+    return lines
+def ewni(get, feed_items, page_links):
+    st=load('ewni',{'months':{},'processed':[],'warned':[]})
+    cands={}
+    for t,link,date in feed_items:
+        c=classify(link)
+        if c: cands[link]=(c,date)
+    for link in page_links:
+        c=classify(link)
+        if c and link not in cands: cands[link]=(c,None)
+    todo=sorted([(c,l,d) for l,(c,d) in cands.items() if l not in st['processed']],key=lambda x:(x[0][0],x[0][1]))
+    for (ym,o),url,date in todo:
+        src=get(url); lines=parse_article(src)
+        if not lines:
+            if url not in st['warned']:
+                WARN.append(f'Could not read a concessions table from {url}. Nothing was built for it.'); st['warned'].append(url)
+            continue
+        d=datetime.datetime.strptime(date,'%a, %d %b %Y %H:%M:%S %z').date() if date else datetime.date.today()
+        mon=st['months'].setdefault(ym,{'updates':[]})
+        mon['updates']=[u for u in mon['updates'] if u['ord']!=o]+[{'ord':o,'url':url,'date':d.isoformat(),'lines':lines}]
+        mon['updates'].sort(key=lambda u:u['ord'])
+        build_ewni_update(st,ym,o,d,lines)
+        st['processed'].append(url); save('ewni',st)
+    if todo: build_ewni_az(st)
+    save('ewni',st)
+def month_lines(st,ym,upto=None):
+    merged={}
+    for u in st['months'].get(ym,{}).get('updates',[]):
+        if upto is not None and u['ord']>=upto: break
+        for d,p,pr in u['lines']:
+            k=(d,p); was=merged[k]['price'] if k in merged and merged[k]['price']!=pr else ''
+            merged[k]={'price':pr,'ord':u['ord'],'was':was or (merged[k]['was'] if k in merged else '')}
+    return merged
+def prev_keys(st,ym):
+    p=st['months'].get(prev_ym(ym))
+    if not p: return None
+    return {(d,pk_) for u in p['updates'] for d,pk_,_ in u['lines']}|{tuple(x) for x in p.get('keys',[])}
+def card_split(d):
+    w=d.split(' '); return w[0], short(' '.join(w[1:]))
+def az_split(d):
+    w=d.split(' ')
+    for i,t in enumerate(w):
+        if re.search(r'\d',t): return ' '.join(w[:i]), short(' '.join(w[i:]))
+    return d,''
+def build_ewni_update(st,ym,o,d,lines):
+    y,m=map(int,ym.split('-')); pm=int(prev_ym(ym)[5:])
+    before=month_lines(st,ym,upto=o); prev=prev_keys(st,ym)
+    if prev is None and o!=0: WARN.append(f'No {M(pm)} list saved, so NEW tags could not be worked out for {M(m)}.')
+    rows=[]
+    for dr,p,pr in lines:
+        n,f=card_split(dr); k=(dr,p)
+        was=before[k]['price'] if k in before and before[k]['price']!=pr else ''
+        new= o!=0 and prev is not None and k not in prev and k not in before
+        rows.append({'name':SOFT.get(n,n),'form':f,'pack':p,'price':pr,'was':was,'new':new})
+    gs=group(rows); label=LABEL[o]
+    sub_label=f'Rolled over from {M(pm)}' if o==0 else label
+    title=f'{M(m)} price concessions'; sub=f'England, Wales & N. Ireland · {sub_label} · {d.day} {M(d.month)}'
+    slug=f'ewni-{ym}-{"rollover" if o==0 else label.split()[0].lower()}'
+    pdfname=f"{M(m)} price concessions - {'rolled over from '+M(pm) if o==0 else label.lower()} ({d.day} {Mon(d.month)}).pdf"
+    pdf=f'{ROOT}/out/{ym}/{pdfname}'
+    n=cards.build(gs,title,sub,pdf,f'{ROOT}/out/{ym}/{slug}-png',show_key=any(r['new'] for r in rows))
+    anynew=any(r['new'] for r in rows)
+    key=f'{len(rows)} lines in this update · '+(f'{EB.NEWTAG} not on concession last month · ' if anynew else '')+'MR modified-release · GR gastro-resistant · SF sugar free'
+    blk=EB.block(gs,title,sub,key)
+    art='<a href="https://ecassweb.co.uk/news/article/984" style="color:#1e3958;">e-CASS Web article</a>'
+    if o==0: intro=f'The price concessions rolled over from {M(pm)} into {M(m)} for lines in England, Wales &amp; Northern Ireland are now available to view below or in our rolling monthly {art}, where you will see a full, searchable monthly A–Z list.'
+    else: intro=f'The {label.split()[0].lower()} {M(m)} price concessions update for lines in England, Wales &amp; Northern Ireland has been reported and is now available to view below or in our rolling monthly {art}, where you will see a full, searchable monthly A–Z list.'
+    subj=f'❗Price Concessions - {Mon(m)} rollovers - Eng, Wales & N. Ireland' if o==0 else f'❗Price Concessions - {label.split()[0].lower()} {Mon(m)} update - Eng, Wales & N. Ireland'
+    outbox(slug,'ewni',subj,f'{len(rows)} lines',EB.shell(blk,intro))
+    NOTIFY.append({'region':'England, Wales & N. Ireland','title':f'{M(m)} {"rollovers" if o==0 else label.lower()} ({d.day} {Mon(d.month)})','lines':len(rows),'cards':n,'pdf':pdf,'png':f'{ROOT}/out/{ym}/{slug}-png/card-1.png','email':slug,'az':PAGES+'current.html'})
+def build_ewni_az(st):
+    yms=sorted(st['months'])
+    for ym in yms[-2:]:
+        y,m=map(int,ym.split('-')); pm=int(prev_ym(ym)[5:]); prev=prev_keys(st,ym)
+        mon=st['months'][ym]
+        if not mon.get('updates'): continue
+        merged=month_lines(st,ym); rows=[]
+        for (dr,p),v in merged.items():
+            n,f=az_split(dr); o=v['ord']
+            rows.append({'name':n,'form':f,'pack':p,'price':v['price'],'was':v['was'],'added':LABEL[o],'ro':o==0,'new':o!=0 and prev is not None and (dr,p) not in prev})
+        gs=group(rows); last=max(datetime.date.fromisoformat(u['date']) for u in mon['updates'])
+        order=[LABEL[k] for k in (9,7,6,5,4,3,2,1,0)]
+        key=(f'<span style="font-weight:800">{len(rows)} concessions this month</span>\n<span><span class="ca-new" style="margin:0">NEW</span> Not on concession in {M(pm)}</span>\n'
+             f'<span><span class="ca-ro" style="font-size:13px">Rolled over</span> Granted in {M(pm)}, carried into {M(m)}</span>\n<span>MR modified-release · GR gastro-resistant · SF sugar free</span>')
+        src=f'Source: Community Pharmacy England, from DHSC price concession announcements. Concession prices apply to {M(m)} {y} only. Prices are also shown live on e-CASS Web, in searches and on your order pad.'
+        pink='<div class="ca-pink"><b>How did concessions affect your profit?</b> Your purchasing profit report is out on the 7th. Chat to your Business Manager to go through it.</div>'
+        blk=az.page(gs,order,f'{M(m)} {y} price concessions',f'England, Wales & N. Ireland · All concessions A–Z · Last update – {ordn(last.day)} {Mon(last.month)}','Update #',key,src,pink,heads={'Rolled over':f'Rolled over from {M(pm)}'})
+        page=wrap_page(blk,'Price concessions A–Z')
+        open(f'{ROOT}/concessions-{ym}.html','w').write(page)
+        if ym==yms[-1]:
+            open(f'{ROOT}/current.html','w').write(page); open(f'{ROOT}/index.html','w').write(page)
+
+# ---------------- Scotland ----------------
+def parse_cps(src):
+    upd=re.search(r'Updated:\s*\w+,\s*(\w+ \d+, \d{4})',src)
+    d=datetime.datetime.strptime(upd.group(1),'%B %d, %Y').date() if upd else None
+    out=[]
+    for r in re.findall(r'<tr[^>]*>(.*?)</tr>',src,re.S)[1:]:
+        c=cells(r)
+        if len(c)>=3 and c[2].isdigit(): out.append(dict(raw=c[0],pack=c[1],pence=int(c[2])))
+    return d,out
+def parse_p7(src):
+    out=[]
+    for it in src.split('<li class="result-item">')[1:]:
+        t=re.search(r'<h4>(.*?)</h4>',it,re.S); pr=re.search(r'class="h4">(\d+)p',it)
+        if t and pr: out.append((html.unescape(t.group(1)).strip(),int(pr.group(1))))
+    return out
+def toks(t):
+    t=t.lower().replace('hydrochorothiazide','hydrochlorothiazide').replace('gastro-resistant','gr').replace('modified-release','mr').replace('sugar free','sf').replace('microgram','mcg').replace('125mg5ml','125mg/5ml')
+    return set(re.sub(r'[^a-z0-9./%]+',' ',t).split())
+def nums(t): return set(re.findall(r'\d+(?:\.\d+)?',t.replace(',','')))
+FORMWORDS=['tablets','capsules','oral solution','oral suspension','cream','gel','eye drops','eye ointment','ampoules','pessary','spray','dispersible','orodispersible','buccal','effervescent','gastro-resistant','modified-release']
+def match_p7(line,p7):
+    n,f=SP.parse(line['raw']); n=n.lower().replace('hydrochorothiazide','hydrochlorothiazide')
+    want=nums(f)|nums(line['pack']); first=re.split(r'[ /]',n)[0]
+    fl=f.lower().replace('gr ','gastro-resistant ').replace('mr ','modified-release ').replace(' gr',' gastro-resistant').replace(' mr',' modified-release')
+    best=None; bs=-1
+    for t,pr in p7:
+        tl=t.lower()
+        if not tl.startswith(first) or not want<=nums(tl): continue
+        sc=3*sum(1 for w in n.replace('/',' ').split() if w in tl.replace('/',' ').split())+sum(1 for w in FORMWORDS if (w in fl)==(w in tl))+(2 if ('sf' in fl.split())==('sugar free' in tl) else 0)-0.1*len(nums(tl)-want)
+        if sc>bs: bs=sc; best=(t,pr)
+    return best
+def scotland(get):
+    st=load('scot',{'months':{},'warned':[]})
+    d,lines=parse_cps(get('https://members.cps.scot/adjusted-prices/'))
+    if not d or len(lines)<20:
+        WARN.append('Could not read the CPS adjusted prices page. Nothing was built for Scotland.'); return
+    ym=f'{d.year}-{d.month:02d}'; y,m=d.year,d.month
+    p7f=f'{STATE}/part7-{ym}.json'
+    if not os.path.exists(p7f) or (datetime.datetime.now().timestamp()-os.path.getmtime(p7f))>20*3600:
+        p7=parse_p7(get(f'https://publichealthscotland.scot/resources-and-tools/medical-practice-and-pharmaceuticals/scottish-drug-tariff/drugs-and-preparations/search-part-7/{MONTHS[m-1]}-{y}/',wait='li.result-item'))
+        if len(p7)<500: WARN.append(f'Could not read Part 7 for {M(m)} {y}. Scotland was not checked.'); return
+        json.dump(p7,open(p7f,'w'))
+    p7=json.load(open(p7f))
+    adj={}
+    for ln in lines:
+        b=match_p7(ln,p7)
+        if not b:
+            k='nomatch:'+ln['raw']+'|'+ln['pack']
+            if k not in st['warned']: WARN.append(f"Scotland: couldn't find {ln['raw']} ({ln['pack']}) in Part 7, so it was left out."); st['warned'].append(k)
+            continue
+        if ln['pence']>b[1]: adj[ln['raw']+'|'+ln['pack']]=ln
+    mon=st['months'].setdefault(ym,{'published':{},'updates':[]})
+    changed=[k for k,v in adj.items() if mon['published'].get(k,{}).get('pence')!=v['pence']]
+    removed=[k for k in mon['published'] if k not in adj]
+    if changed:
+        label=f'{d.day} {M(m)} update'
+        rows=[]
+        for k in changed:
+            n,f=SP.parse(adj[k]['raw']); rows.append({'name':n,'form':f,'pack':adj[k]['pack'],'price':f"£{adj[k]['pence']/100:,.2f}",'was':'','new':False})
+        gs=group(rows); title=f'{M(m)} adjusted prices'; sub=f'Scotland · {label}'
+        slug=f'scot-{ym}-{d.day:02d}'
+        pdf=f'{ROOT}/out/{ym}/{M(m)} adjusted prices - Scotland ({d.day} {Mon(m)}).pdf'
+        n=cards.build(gs,title,sub,pdf,f'{ROOT}/out/{ym}/{slug}-png',show_key=False)
+        blk=EB.block(gs,title,sub,f'{len(rows)} lines in this update · MR modified-release · GR gastro-resistant · SF sugar free')
+        art='<a href="https://ecassweb.co.uk/news/article/981" style="color:#1e3958;">e-CASS Web article</a>'
+        intro=f'New {M(m)} adjusted prices for lines in Scotland have been reported and are now available to view below or in our rolling monthly {art}, where you will see a full, searchable monthly A–Z list.'
+        outbox(slug,'scot',f'❗Adjusted Prices - {d.day} {Mon(m)} update - Scotland',f'{len(rows)} lines',EB.shell(blk,intro))
+        NOTIFY.append({'region':'Scotland','title':f'{M(m)} adjusted prices ({d.day} {Mon(m)})','lines':len(rows),'cards':n,'pdf':pdf,'png':f'{ROOT}/out/{ym}/{slug}-png/card-1.png','email':slug,'az':PAGES+'scotland.html'})
+        for k in changed: mon['published'][k]={'pence':adj[k]['pence'],'label':label}
+        mon['updates'].append({'date':d.isoformat(),'keys':changed})
+    for k in removed: mon['published'].pop(k,None)
+    if changed or removed or not os.path.exists(f'{ROOT}/scotland.html'): build_scot_az(st,ym,adj,d)
+    save('scot',st)
+def build_scot_az(st,ym,adj,d):
+    y,m=map(int,ym.split('-')); mon=st['months'][ym]
+    if not mon['published']:
+        blk=f'<section style="font-family:Inter,Arial,sans-serif;color:#1e3958;background:#eef2f6;padding:32px 24px;"><h2 style="margin:0 0 8px;font-size:28px;">{M(m)} {y} adjusted prices</h2><p style="margin:0;font-weight:600;">Scotland · No adjusted prices for {M(m)} yet. This list updates as soon as they come in.</p></section>'
+    else:
+        rows=[]
+        for k,v in mon['published'].items():
+            n,f=SP.parse(adj[k]['raw'] if k in adj else k.split('|')[0])
+            rows.append({'name':n,'form':f,'pack':k.split('|')[1],'price':f"£{v['pence']/100:,.2f}",'was':'','added':v['label'],'ro':False,'new':False})
+        gs=group(rows); order=[f"{datetime.date.fromisoformat(u['date']).day} {M(m)} update" for u in reversed(mon['updates'])]
+        key=f'<span style="font-weight:800">{len(rows)} adjusted prices this month</span>\n<span>MR modified-release · GR gastro-resistant · SF sugar free</span>'
+        src=f'Source: Community Pharmacy Scotland. Adjusted prices apply to {M(m)} {y} only.'
+        pink='<div class="ca-pink"><b>How did adjusted prices affect your profit?</b> Your purchasing profit report is out on the 7th. Chat to your Business Manager to go through it.</div>'
+        blk=az.page(gs,list(dict.fromkeys(order)),f'{M(m)} {y} adjusted prices',f'Scotland · All adjusted prices A–Z · Last update – {ordn(d.day)} {Mon(d.month)}','Updated',key,src,pink)
+    open(f'{ROOT}/scotland.html','w').write(wrap_page(blk,'Adjusted prices A–Z (Scotland)'))
+
+def outbox(slug,region,subject,preview,html_):
+    os.makedirs(f'{ROOT}/emails/outbox',exist_ok=True)
+    open(f'{ROOT}/emails/outbox/{slug}.html','w').write(html_)
+    json.dump({'id':slug,'region':region,'subject':subject,'preview':preview,'html':f'emails/outbox/{slug}.html'},open(f'{ROOT}/emails/outbox/{slug}.json','w'),ensure_ascii=False)
+
+def main():
+    with sync_playwright() as p:
+        b=p.chromium.launch(); ctx=b.new_context(user_agent='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36')
+        pg=ctx.new_page()
+        def get(url,wait=None):
+            pg.goto(url,wait_until='domcontentloaded',timeout=90000)
+            if wait:
+                try: pg.wait_for_selector(wait,timeout=60000)
+                except Exception: pass
+            else: pg.wait_for_timeout(4000)
+            return pg.content()
+        for name,fn in (('England, Wales & N. Ireland',lambda: ewni_main(get)),('Scotland',lambda: scotland(get))):
+            try: fn()
+            except Exception as ex:
+                WARN.append(f'{name} check failed: {ex}'); traceback.print_exc()
+        b.close()
+    os.makedirs(f'{ROOT}/out',exist_ok=True)
+    json.dump({'updates':NOTIFY,'warnings':WARN},open(f'{ROOT}/out/notify.json','w'),indent=1,ensure_ascii=False)
+    print(json.dumps({'updates':[n['title'] for n in NOTIFY],'warnings':WARN},indent=1))
+def ewni_main(get):
+    feed=html.unescape(get('https://cpe.org.uk/feed/?post_type=our-latest-news'))
+    items=[(re.search(r'<title>(.*?)</title>',i,re.S).group(1),re.search(r'<link>(.*?)</link>',i,re.S).group(1).strip(),re.search(r'<pubDate>(.*?)</pubDate>',i).group(1)) for i in re.findall(r'<item>(.*?)</item>',feed,re.S)]
+    if not items: WARN.append('Could not read the CPE news feed.')
+    page=get('https://cpe.org.uk/funding-and-reimbursement/reimbursement/price-concessions/')
+    links=sorted(set(re.findall(r'href="(https://cpe\.org\.uk/our-news/[^"]+)"',page)))
+    ewni(get,items,links)
+if __name__=='__main__': main()

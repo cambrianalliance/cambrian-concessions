@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>NovF-4</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1e3958}a:hover{color:#1d9bd7}
+</style>
+</helmet>
+<div style="width: 1080px; height: 1350px; box-sizing: border-box; display: flex; flex-direction: column; background: #eef2f6; font-family: Inter, system-ui, sans-serif; color: #1e3958">
+<div style="background: #ffffff; height: 128px; padding: 0 48px; display: flex; align-items: center; gap: 28px; box-shadow: 0 1px 0 #d9e2ea">
+<img src="/_blob/7238194ccea5e7b5262cf7af7a469690" alt="Cambrian Alliance Group" style="height: 58px; width: auto; display: block">
+<div style="width: 2px; height: 56px; background: #a5d7ef"></div>
+<img src="/_blob/370fad503f45892c8d430328a37b75c0" alt="e-CASS" style="height: 64px; width: auto; display: block">
+</div>
+<div style="padding: 36px 48px 32px; display: flex; align-items: flex-end; justify-content: space-between; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<h1 style="margin: 0; font-size: 56px; line-height: 1.08; font-weight: 800; letter-spacing: -0.015em">November price concessions</h1>
+<p style="margin: 0; font-size: 26px; font-weight: 700">England, Wales &amp; N. Ireland · Final update · 2 December</p>
+</div>
+<div style="background: #1d9bd7; color: #ffffff; font-size: 24px; font-weight: 800; padding: 10px 20px; border-radius: 6px; letter-spacing: -0.015em; white-space: nowrap">R – V</div>
+</div>
+<div style="margin: 0 48px; background: #ffffff; border-radius: 16px; overflow: hidden; box-shadow: 0 1px 3px rgba(30,57,88,0.08)">
+<div style="display: grid; grid-template-columns: 260px minmax(0, 1fr) 80px 120px; column-gap: 18px; padding: 14px 22px; background: #1d9bd7; color: #ffffff; font-size: 21px; font-weight: 700">
+<div>Medicine</div>
+<div>Strength &amp; form</div>
+<div style="text-align: right">Pack</div>
+<div style="text-align: right">Price</div>
+</div>
+<sc-for list="{{rows}}" as="row" hint-placeholder-count="6">
+<div style="display: grid; grid-template-columns: 260px minmax(0, 1fr) 80px 120px; column-gap: 18px; align-items: center; padding: 10px 22px; font-size: 25px; line-height: 1.3; background: {{row.bg}}; border-top: {{row.border}}">
+<div style="font-weight: 700; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; letter-spacing: -0.01em">
+<span>{{row.name}}</span>
+<sc-if value="{{row.showNew}}" hint-placeholder-val="{{false}}">
+<span style="background: #ff85b8; color: #1e3958; font-size: 15px; font-weight: 800; padding: 3px 7px; border-radius: 4px; letter-spacing: 0.02em">NEW</span>
+</sc-if>
+</div>
+<div style="font-weight: 500">{{row.form}}</div>
+<div style="text-align: right; font-weight: 500">{{row.pack}}</div>
+<div style="text-align: right; font-weight: 800; display: flex; flex-direction: column; align-items: flex-end"><span>{{row.price}}</span><sc-if value="{{row.hasWas}}" hint-placeholder-val="{{false}}"><span style="font-size: 16px; font-weight: 600; line-height: 1.2">{{row.was}}</span></sc-if></div>
+</div>
+</sc-for>
+</div>
+<div style="margin: 56px 48px 0; background: #ffffff; border-radius: 16px; overflow: hidden; box-shadow: 0 1px 3px rgba(30,57,88,0.08)">
+<div style="height: 8px; background: #1d9bd7"></div>
+<div style="padding: 18px 26px 18px; border-bottom: 1px solid #d3e5f0">
+<p style="margin: 0; font-size: 22px; line-height: 1.4; font-weight: 500">e-CASS Web shows concessions live in your searches and on your order pad, so you can check supplier prices are under tariff.</p>
+</div>
+<div style="padding: 22px 26px 26px; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
+<h2 style="margin: 0; font-size: 24px; line-height: 1.2; font-weight: 800; letter-spacing: -0.015em">Other ways you can manage concessions</h2>
+<div style="display: flex; align-items: center; gap: 8px; font-size: 18px; font-weight: 700; color: #1e3958; background: #e3f1fa; padding: 6px 12px; border-radius: 6px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1d9bd7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.650 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>In your settings</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; align-items: flex-start; gap: 16px">
+<span aria-hidden="true" style="flex-shrink: 0; margin-top: 3px; width: 44px; height: 24px; border-radius: 12px; background: #68d2a5; display: flex; align-items: center; justify-content: flex-end; padding: 3px; box-sizing: border-box"><span style="width: 18px; height: 18px; border-radius: 9px; background: #ffffff; display: block"></span></span>
+<span style="font-size: 21px; line-height: 1.4; font-weight: 500"><b style="font-weight: 700">See reimbursement</b> before &amp; after clawback</span>
+</div>
+<div style="display: flex; align-items: flex-start; gap: 16px">
+<span aria-hidden="true" style="flex-shrink: 0; margin-top: 3px; width: 44px; height: 24px; border-radius: 12px; background: #68d2a5; display: flex; align-items: center; justify-content: flex-end; padding: 3px; box-sizing: border-box"><span style="width: 18px; height: 18px; border-radius: 9px; background: #ffffff; display: block"></span></span>
+<span style="font-size: 21px; line-height: 1.4; font-weight: 500"><b style="font-weight: 700">See last month's concessions</b> on your order pad</span>
+</div>
+<div style="display: flex; align-items: flex-start; gap: 16px">
+<span aria-hidden="true" style="flex-shrink: 0; margin-top: 3px; width: 44px; height: 24px; border-radius: 12px; background: #68d2a5; display: flex; align-items: center; justify-content: flex-end; padding: 3px; box-sizing: border-box"><span style="width: 18px; height: 18px; border-radius: 9px; background: #ffffff; display: block"></span></span>
+<span style="font-size: 21px; line-height: 1.4; font-weight: 500"><b style="font-weight: 700">Block against last month's concession.</b> Many roll over, so less stock gets blocked.</span>
+</div>
+<div style="display: flex; align-items: flex-start; gap: 16px">
+<span aria-hidden="true" style="flex-shrink: 0; margin-top: 3px; width: 44px; height: 24px; border-radius: 12px; background: #68d2a5; display: flex; align-items: center; justify-content: flex-end; padding: 3px; box-sizing: border-box"><span style="width: 18px; height: 18px; border-radius: 9px; background: #ffffff; display: block"></span></span>
+<span style="font-size: 21px; line-height: 1.4; font-weight: 500"><b style="font-weight: 700">Block at tariff, not concession,</b> for stock dispensed next month</span>
+</div>
+</div>
+</div>
+</div>
+<div style="margin: 12px 48px 0; background: #ff85b8; border-radius: 12px; padding: 18px 26px; font-size: 21px; line-height: 1.4; font-weight: 500; color: #1e3958"><b style="font-weight: 800">How did concessions affect your profit?</b> Your purchasing profit report is out on the 7th. Chat to your Business Manager to go through it.</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"showNewTags":{"editor":"boolean","default":true},"$preview":{"width":1080,"height":1350}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const showNewTags = this.props.showNewTags ?? true;
+    const groups = [
+      { name: 'Ramipril', items: [['1.25mg capsules', '28', '£4.40', 'was £3.99']] },
+      { name: 'Risperidone', isNew: true, items: [['1mg/ml oral solution SF', '100', '£9.16', '']] },
+      { name: 'Simvastatin', items: [['20mg tablets', '28', '£1.25', '']] },
+      { name: 'Sitagliptin', isNew: true, items: [['100mg tablets', '28', '£2.10', '']] },
+      { name: 'Topiramate', isNew: true, items: [['50mg tablets', '60', '£3.71', '']] },
+      { name: 'Venlafaxine', isNew: true, items: [['150mg MR tablets', '30', '£9.10', '']] }
+    ];
+    const rows = [];
+    groups.forEach((g, gi) => {
+      const bg = gi % 2 === 0 ? '#ffffff' : '#e3f1fa';
+      g.items.forEach((it, ii) => {
+        rows.push({
+          name: ii === 0 ? g.name : '',
+          showNew: showNewTags && !!g.isNew && ii === 0,
+          form: it[0], pack: it[1], price: it[2], was: it[3] || '', hasWas: !!it[3],
+          bg: bg,
+          border: ii === 0 && gi > 0 ? '1px solid #d3e5f0' : '0'
+        });
+      });
+    });
+    return { rows };
+  }
+}
+</script>
+</body>
+</html>

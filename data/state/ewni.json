@@ -1,0 +1,2335 @@
+{
+ "months": {
+  "2026-10": {
+   "updates": [],
+   "keys": [
+    [
+     "Alfacalcidol 500nanogram capsules",
+     "30"
+    ],
+    [
+     "Azathioprine 50mg tablets",
+     "56"
+    ],
+    [
+     "Chloramphenicol 1% eye ointment",
+     "4"
+    ],
+    [
+     "Chlorpromazine 25mg tablets",
+     "28"
+    ],
+    [
+     "Chlorpromazine 50mg tablets",
+     "28"
+    ],
+    [
+     "Co-trimoxazole 80mg/400mg tablets",
+     "28"
+    ],
+    [
+     "Digoxin 125microgram tablets",
+     "28"
+    ],
+    [
+     "Dipyridamole 200mg modified-release capsules",
+     "60"
+    ],
+    [
+     "Esomeprazole 20mg gastro-resistant tablets",
+     "28"
+    ],
+    [
+     "Famotidine 20mg tablets",
+     "28"
+    ],
+    [
+     "Famotidine 40mg tablets",
+     "28"
+    ],
+    [
+     "Fenofibrate micronised 200mg capsules",
+     "28"
+    ],
+    [
+     "Fesoterodine 8mg modified-release tablets",
+     "28"
+    ],
+    [
+     "Fluticasone 400microgram/unit dose nasal drops",
+     "30"
+    ],
+    [
+     "Labetalol 100mg tablets",
+     "56"
+    ],
+    [
+     "Lacidipine 2mg tablets",
+     "28"
+    ],
+    [
+     "Lacidipine 4mg tablets",
+     "28"
+    ],
+    [
+     "Lacosamide 100mg tablets",
+     "56"
+    ],
+    [
+     "Lacosamide 200mg tablets",
+     "56"
+    ],
+    [
+     "Meloxicam 15mg tablets",
+     "30"
+    ],
+    [
+     "Meloxicam 7.5mg tablets",
+     "30"
+    ],
+    [
+     "Mirtazapine 15mg orodispersible tablets",
+     "30"
+    ],
+    [
+     "Nicorandil 10mg tablets",
+     "60"
+    ],
+    [
+     "Nicorandil 20mg tablets",
+     "60"
+    ],
+    [
+     "Nifedipine 10mg capsules",
+     "90"
+    ],
+    [
+     "Nifedipine 5mg capsules",
+     "90"
+    ],
+    [
+     "Progesterone micronised 100mg capsules",
+     "30"
+    ],
+    [
+     "Quinine sulfate 300mg tablets",
+     "28"
+    ],
+    [
+     "Sumatriptan 100mg tablets",
+     "6"
+    ],
+    [
+     "Tamsulosin 400microgram / Dutasteride 500microgram capsules",
+     "30"
+    ],
+    [
+     "Allopurinol 100mg tablets",
+     "28"
+    ],
+    [
+     "Allopurinol 300mg tablets",
+     "28"
+    ],
+    [
+     "Amoxicillin 125mg/5ml oral suspension",
+     "100"
+    ],
+    [
+     "Venlafaxine 75mg modified-release capsules",
+     "28"
+    ],
+    [
+     "Acamprosate 333mg gastro-resistant tablets",
+     "168"
+    ],
+    [
+     "Chloramphenicol 0.5% eye drops",
+     "10"
+    ],
+    [
+     "Co-codamol 8mg/500mg capsules",
+     "100"
+    ],
+    [
+     "Co-codamol 8mg/500mg capsules",
+     "32"
+    ],
+    [
+     "Dexamfetamine 5mg tablets",
+     "28"
+    ],
+    [
+     "Diclofenac 100mg suppositories",
+     "10"
+    ],
+    [
+     "Digoxin 62.5microgram tablets",
+     "28"
+    ],
+    [
+     "Fluoxetine 20mg capsules",
+     "30"
+    ],
+    [
+     "Gabapentin 50mg/ml oral solution sugar free",
+     "150"
+    ],
+    [
+     "Levothyroxine sodium 25microgram tablets",
+     "28"
+    ],
+    [
+     "Loratadine 5mg/5ml oral solution",
+     "100"
+    ],
+    [
+     "Lymecycline 408mg capsules",
+     "28"
+    ],
+    [
+     "Lymecycline 408mg capsules",
+     "56"
+    ],
+    [
+     "Metoclopramide 10mg tablets",
+     "28"
+    ],
+    [
+     "Mirtazapine 30mg orodispersible tablets",
+     "30"
+    ],
+    [
+     "Morphine sulfate 10mg/1ml solution for injection ampoules",
+     "10"
+    ],
+    [
+     "Naratriptan 2.5mg tablets",
+     "6"
+    ],
+    [
+     "Naratriptan 2.5mg tablets",
+     "12"
+    ],
+    [
+     "Olopatadine 1mg/ml eye drops",
+     "5"
+    ],
+    [
+     "Phenobarbital 60mg tablets",
+     "28"
+    ],
+    [
+     "Quetiapine 25mg tablets",
+     "60"
+    ],
+    [
+     "Tamsulosin 400microgram modified-release capsules",
+     "30"
+    ],
+    [
+     "Ticagrelor 60mg tablets",
+     "56"
+    ],
+    [
+     "Ticagrelor 90mg tablets",
+     "56"
+    ],
+    [
+     "Aceclofenac 100mg tablets",
+     "60"
+    ],
+    [
+     "Amoxicillin 250mg/5ml oral suspension",
+     "100"
+    ],
+    [
+     "Atorvastatin 40mg tablets",
+     "28"
+    ],
+    [
+     "Candesartan 32mg tablets",
+     "28"
+    ],
+    [
+     "Clotrimazole 500mg pessary and Clotrimazole 2% cream",
+     "1"
+    ],
+    [
+     "Co-amilofruse 2.5mg/20mg tablets",
+     "28"
+    ],
+    [
+     "Codeine 15mg tablets",
+     "28"
+    ],
+    [
+     "Codeine 15mg tablets",
+     "100"
+    ],
+    [
+     "Cyanocobalamin 50microgram tablets",
+     "50"
+    ],
+    [
+     "Dabigatran etexilate 150mg capsules",
+     "60"
+    ],
+    [
+     "Fluoxetine 20mg/5ml oral solution",
+     "70"
+    ],
+    [
+     "Lansoprazole 15mg orodispersible tablets",
+     "28"
+    ],
+    [
+     "Lansoprazole 30mg orodispersible tablets",
+     "28"
+    ],
+    [
+     "Levothyroxine sodium 75microgram tablets",
+     "28"
+    ],
+    [
+     "Mirtazapine 45mg orodispersible tablets",
+     "30"
+    ],
+    [
+     "Modafinil 100mg tablets",
+     "30"
+    ],
+    [
+     "Mometasone 0.1% cream",
+     "100"
+    ],
+    [
+     "Nortriptyline 10mg tablets",
+     "100"
+    ],
+    [
+     "Nortriptyline 25mg tablets",
+     "100"
+    ],
+    [
+     "Oxybutynin 5mg modified-release tablets",
+     "28"
+    ],
+    [
+     "Ramipril 2.5mg capsules",
+     "28"
+    ],
+    [
+     "Ramipril 5mg capsules",
+     "28"
+    ],
+    [
+     "Tamoxifen 20mg tablets",
+     "30"
+    ],
+    [
+     "Aciclovir 400mg tablets",
+     "56"
+    ],
+    [
+     "Alendronic acid 70mg tablets",
+     "4"
+    ],
+    [
+     "Amitriptyline 10mg tablets",
+     "28"
+    ],
+    [
+     "Amoxicillin 250mg capsules",
+     "15"
+    ],
+    [
+     "Amoxicillin 250mg capsules",
+     "21"
+    ],
+    [
+     "Amoxicillin 250mg/5ml oral suspension sugar free",
+     "100"
+    ],
+    [
+     "Amoxicillin 500mg capsules",
+     "15"
+    ],
+    [
+     "Amoxicillin 500mg capsules",
+     "21"
+    ],
+    [
+     "Aripiprazole 10mg tablets",
+     "28"
+    ],
+    [
+     "Ascorbic acid 500mg tablets",
+     "28"
+    ],
+    [
+     "Atorvastatin 30mg tablets",
+     "28"
+    ],
+    [
+     "Atorvastatin 60mg tablets",
+     "28"
+    ],
+    [
+     "Azelastine 0.05% eye drops",
+     "8"
+    ],
+    [
+     "Bendroflumethiazide 2.5mg tablets",
+     "28"
+    ],
+    [
+     "Bicalutamide 150mg tablets",
+     "28"
+    ],
+    [
+     "Bisoprolol 3.75mg tablets",
+     "28"
+    ],
+    [
+     "Bisoprolol 7.5mg tablets",
+     "28"
+    ],
+    [
+     "Candesartan 2mg tablets",
+     "7"
+    ],
+    [
+     "Candesartan 4mg tablets",
+     "7"
+    ],
+    [
+     "Cefalexin 500mg capsules",
+     "21"
+    ],
+    [
+     "Clarithromycin 125mg/5ml oral suspension",
+     "70"
+    ],
+    [
+     "Clarithromycin 250mg tablets",
+     "14"
+    ],
+    [
+     "Codeine 30mg tablets",
+     "28"
+    ],
+    [
+     "Codeine 30mg tablets",
+     "100"
+    ],
+    [
+     "Desogestrel 75microgram tablets",
+     "84"
+    ],
+    [
+     "Estriol 0.01% vaginal cream with applicator",
+     "1"
+    ],
+    [
+     "Ezetimibe 10mg tablets",
+     "28"
+    ],
+    [
+     "Fesoterodine 4mg modified-release tablets",
+     "28"
+    ],
+    [
+     "Flucloxacillin 125mg/5ml oral solution",
+     "100"
+    ],
+    [
+     "Flucloxacillin 250mg capsules",
+     "28"
+    ],
+    [
+     "Flucloxacillin 250mg/5ml oral solution",
+     "100"
+    ],
+    [
+     "Flucloxacillin 250mg/5ml oral solution sugar free",
+     "100"
+    ],
+    [
+     "Flucloxacillin 500mg capsules",
+     "28"
+    ],
+    [
+     "Fluoxetine 40mg capsules",
+     "30"
+    ],
+    [
+     "Gliclazide 80mg tablets",
+     "28"
+    ],
+    [
+     "Indapamide 2.5mg tablets",
+     "28"
+    ],
+    [
+     "Itraconazole 100mg capsules",
+     "15"
+    ],
+    [
+     "Lercanidipine 20mg tablets",
+     "28"
+    ],
+    [
+     "Levetiracetam 100mg/ml oral solution sugar free",
+     "300"
+    ],
+    [
+     "Levetiracetam 1g tablets",
+     "60"
+    ],
+    [
+     "Levetiracetam 500mg tablets",
+     "60"
+    ],
+    [
+     "Levetiracetam 750mg tablets",
+     "60"
+    ],
+    [
+     "Levomepromazine 25mg/1ml solution for injection ampoules",
+     "10"
+    ],
+    [
+     "Levothyroxine sodium 100microgram tablets",
+     "28"
+    ],
+    [
+     "Levothyroxine sodium 50microgram tablets",
+     "28"
+    ],
+    [
+     "Lisinopril 10mg / Hydrochlorothiazide 12.5mg tablets",
+     "28"
+    ],
+    [
+     "Lisinopril 20mg / Hydrochlorothiazide 12.5mg tablets",
+     "28"
+    ],
+    [
+     "Lofepramine 70mg tablets",
+     "56"
+    ],
+    [
+     "Metformin 1g modified-release tablets",
+     "56"
+    ],
+    [
+     "Mometasone 0.1% cream",
+     "30"
+    ],
+    [
+     "Oxycodone 5mg/5ml oral solution sugar free",
+     "250"
+    ],
+    [
+     "Paracetamol 500mg effervescent tablets",
+     "100"
+    ],
+    [
+     "Phenobarbital 30mg tablets",
+     "28"
+    ],
+    [
+     "Phenoxymethylpenicillin 250mg tablets",
+     "28"
+    ],
+    [
+     "Prasugrel 10mg tablets",
+     "28"
+    ],
+    [
+     "Pravastatin 40mg tablets",
+     "28"
+    ],
+    [
+     "Prednisolone 5mg tablets",
+     "28"
+    ],
+    [
+     "Prochlorperazine 3mg buccal tablets",
+     "50"
+    ],
+    [
+     "Promethazine hydrochloride 10mg tablets",
+     "56"
+    ],
+    [
+     "Promethazine hydrochloride 25mg tablets",
+     "56"
+    ],
+    [
+     "Ramipril 1.25mg capsules",
+     "28"
+    ],
+    [
+     "Ramipril 1.25mg tablets",
+     "28"
+    ],
+    [
+     "Ramipril 10mg capsules",
+     "28"
+    ],
+    [
+     "Ramipril 10mg tablets",
+     "28"
+    ],
+    [
+     "Ramipril 2.5mg tablets",
+     "28"
+    ],
+    [
+     "Ramipril 5mg tablets",
+     "28"
+    ],
+    [
+     "Rivastigmine 1.5mg capsules",
+     "28"
+    ],
+    [
+     "Rivastigmine 3mg capsules",
+     "28"
+    ],
+    [
+     "Rivastigmine 4.5mg capsules",
+     "28"
+    ],
+    [
+     "Rivastigmine 6mg capsules",
+     "28"
+    ],
+    [
+     "Sildenafil 25mg tablets",
+     "4"
+    ],
+    [
+     "Simvastatin 40mg tablets",
+     "28"
+    ],
+    [
+     "Sotalol 40mg tablets",
+     "28"
+    ],
+    [
+     "Sumatriptan 50mg tablets",
+     "6"
+    ],
+    [
+     "Travoprost 40micrograms/ml eye drops",
+     "2.5"
+    ],
+    [
+     "Venlafaxine 37.5mg tablets",
+     "56"
+    ],
+    [
+     "Venlafaxine 75mg tablets",
+     "56"
+    ],
+    [
+     "Warfarin 1mg tablets",
+     "28"
+    ],
+    [
+     "Aciclovir 200mg tablets",
+     "25"
+    ],
+    [
+     "Amitriptyline 50mg tablets",
+     "28"
+    ],
+    [
+     "Apixaban 2.5mg tablets",
+     "60"
+    ],
+    [
+     "Apixaban 5mg tablets",
+     "56"
+    ],
+    [
+     "Betahistine 16mg tablets",
+     "84"
+    ],
+    [
+     "Bicalutamide 50mg tablets",
+     "28"
+    ],
+    [
+     "Carbamazepine 100mg tablets",
+     "84"
+    ],
+    [
+     "Carbamazepine 200mg tablets",
+     "84"
+    ],
+    [
+     "Carbocisteine 375mg capsules",
+     "120"
+    ],
+    [
+     "Cefalexin 500mg tablets",
+     "21"
+    ],
+    [
+     "Clarithromycin 250mg/5ml oral suspension",
+     "70"
+    ],
+    [
+     "Clarithromycin 500mg tablets",
+     "14"
+    ],
+    [
+     "Co-amoxiclav 500mg/125mg tablets",
+     "21"
+    ],
+    [
+     "Cyclizine 50mg tablets",
+     "100"
+    ],
+    [
+     "Digoxin 250microgram tablets",
+     "28"
+    ],
+    [
+     "Doxazosin 4mg tablets",
+     "28"
+    ],
+    [
+     "Duloxetine 30mg gastro-resistant capsules",
+     "28"
+    ],
+    [
+     "Duloxetine 60mg gastro-resistant capsules",
+     "28"
+    ],
+    [
+     "Eplerenone 25mg tablets",
+     "28"
+    ],
+    [
+     "Esomeprazole 20mg gastro-resistant capsules",
+     "28"
+    ],
+    [
+     "Esomeprazole 40mg gastro-resistant tablets",
+     "28"
+    ],
+    [
+     "Fexofenadine 120mg tablets",
+     "30"
+    ],
+    [
+     "Fexofenadine 180mg tablets",
+     "30"
+    ],
+    [
+     "Lactulose 3.1-3.7g/5ml oral solution",
+     "500"
+    ],
+    [
+     "Lamotrigine 100mg tablets",
+     "56"
+    ],
+    [
+     "Lamotrigine 200mg tablets",
+     "56"
+    ],
+    [
+     "Lamotrigine 25mg tablets",
+     "56"
+    ],
+    [
+     "Lamotrigine 50mg tablets",
+     "56"
+    ],
+    [
+     "Lercanidipine 10mg tablets",
+     "28"
+    ],
+    [
+     "Levetiracetam 250mg tablets",
+     "60"
+    ],
+    [
+     "Metformin 500mg modified-release tablets",
+     "56"
+    ],
+    [
+     "Mirtazapine 15mg tablets",
+     "28"
+    ],
+    [
+     "Mirtazapine 30mg tablets",
+     "28"
+    ],
+    [
+     "Mirtazapine 45mg tablets",
+     "28"
+    ],
+    [
+     "Oxybutynin 5mg tablets",
+     "56"
+    ],
+    [
+     "Oxytetracycline 250mg tablets",
+     "28"
+    ],
+    [
+     "Phenoxymethylpenicillin 125mg/5ml oral solution",
+     "100"
+    ],
+    [
+     "Phenoxymethylpenicillin 125mg/5ml oral solution sugar free",
+     "100"
+    ],
+    [
+     "Phenoxymethylpenicillin 250mg/5ml oral solution",
+     "100"
+    ],
+    [
+     "Phenoxymethylpenicillin 250mg/5ml oral solution sugar free",
+     "100"
+    ],
+    [
+     "Propantheline bromide 15mg tablets",
+     "112"
+    ],
+    [
+     "Risperidone 500microgram orodispersible tablets sugar free",
+     "28"
+    ],
+    [
+     "Rivaroxaban 20mg tablets",
+     "28"
+    ],
+    [
+     "Senna 7.5mg tablets",
+     "60"
+    ],
+    [
+     "Sildenafil 100mg tablets",
+     "4"
+    ],
+    [
+     "Sotalol 80mg tablets",
+     "28"
+    ],
+    [
+     "Warfarin 3mg tablets",
+     "28"
+    ],
+    [
+     "Aspirin 75mg dispersible tablets",
+     "28"
+    ],
+    [
+     "Aspirin 75mg dispersible tablets",
+     "100"
+    ],
+    [
+     "Budesonide 1mg/2ml nebuliser liquid unit dose vials",
+     "20"
+    ],
+    [
+     "Cefalexin 250mg capsules",
+     "28"
+    ],
+    [
+     "Clobazam 10mg tablets",
+     "30"
+    ],
+    [
+     "Dapagliflozin 10mg tablets",
+     "28"
+    ],
+    [
+     "Desmopressin 120microgram sublingual tablets sugar free",
+     "30"
+    ],
+    [
+     "Dronedarone 400mg tablets",
+     "20"
+    ],
+    [
+     "Esomeprazole 40mg gastro-resistant capsules",
+     "28"
+    ],
+    [
+     "Fluoxetine 60mg capsules",
+     "30"
+    ],
+    [
+     "Gliclazide 40mg tablets",
+     "28"
+    ],
+    [
+     "Glimepiride 1mg tablets",
+     "30"
+    ],
+    [
+     "Glimepiride 2mg tablets",
+     "30"
+    ],
+    [
+     "Glimepiride 3mg tablets",
+     "30"
+    ],
+    [
+     "Glimepiride 4mg tablets",
+     "30"
+    ],
+    [
+     "Isotretinoin 20mg capsules",
+     "30"
+    ],
+    [
+     "Memantine 10mg/ml oral solution sugar free",
+     "50"
+    ],
+    [
+     "Mometasone 50micrograms/dose nasal spray",
+     "140"
+    ],
+    [
+     "Montelukast 10mg tablets",
+     "28"
+    ],
+    [
+     "Nizatidine 150mg capsules",
+     "30"
+    ],
+    [
+     "Orlistat 120mg capsules",
+     "84"
+    ],
+    [
+     "Pericyazine 2.5mg tablets",
+     "84"
+    ],
+    [
+     "Perindopril erbumine 2mg tablets",
+     "30"
+    ],
+    [
+     "Perindopril erbumine 4mg tablets",
+     "30"
+    ],
+    [
+     "Perindopril erbumine 8mg tablets",
+     "30"
+    ],
+    [
+     "Prasugrel 5mg tablets",
+     "28"
+    ],
+    [
+     "Pregabalin 300mg capsules",
+     "56"
+    ],
+    [
+     "Pregabalin 50mg capsules",
+     "84"
+    ],
+    [
+     "Propranolol 50mg/5ml oral solution sugar free",
+     "150"
+    ],
+    [
+     "Propranolol 80mg modified-release capsules",
+     "28"
+    ],
+    [
+     "Rabeprazole 20mg gastro-resistant tablets",
+     "28"
+    ],
+    [
+     "Riluzole 50mg tablets",
+     "56"
+    ],
+    [
+     "Sildenafil 50mg tablets",
+     "4"
+    ],
+    [
+     "Simvastatin 20mg tablets",
+     "28"
+    ],
+    [
+     "Venlafaxine 150mg modified-release capsules",
+     "28"
+    ],
+    [
+     "Zolmitriptan 2.5mg orodispersible tablets sugar free",
+     "6"
+    ],
+    [
+     "Alfacalcidol 250nanogram capsules",
+     "30"
+    ],
+    [
+     "Ranolazine 500mg modified-release tablets",
+     "60"
+    ],
+    [
+     "Ranolazine 750mg modified-release tablets",
+     "60"
+    ]
+   ]
+  },
+  "2026-11": {
+   "updates": [
+    {
+     "ord": 0,
+     "url": "",
+     "date": "2026-11-04",
+     "lines": [
+      [
+       "Alfacalcidol 250nanogram capsules",
+       "30",
+       "\u00a32.45"
+      ],
+      [
+       "Desmopressin 120microgram sublingual tablets sugar free",
+       "30",
+       "\u00a313.68"
+      ],
+      [
+       "Gliclazide 40mg tablets",
+       "28",
+       "\u00a31.30"
+      ],
+      [
+       "Glimepiride 1mg tablets",
+       "30",
+       "\u00a31.21"
+      ],
+      [
+       "Glimepiride 2mg tablets",
+       "30",
+       "\u00a32.17"
+      ],
+      [
+       "Glimepiride 3mg tablets",
+       "30",
+       "\u00a33.25"
+      ],
+      [
+       "Glimepiride 4mg tablets",
+       "30",
+       "\u00a32.91"
+      ],
+      [
+       "Isotretinoin 20mg capsules",
+       "30",
+       "\u00a343.91"
+      ],
+      [
+       "Montelukast 10mg tablets",
+       "28",
+       "\u00a30.98"
+      ],
+      [
+       "Nizatidine 150mg capsules",
+       "30",
+       "\u00a387.41"
+      ],
+      [
+       "Orlistat 120mg capsules",
+       "84",
+       "\u00a315.85"
+      ],
+      [
+       "Pregabalin 300mg capsules",
+       "56",
+       "\u00a32.85"
+      ],
+      [
+       "Pregabalin 50mg capsules",
+       "84",
+       "\u00a32.00"
+      ],
+      [
+       "Propranolol 50mg/5ml oral solution sugar free",
+       "150",
+       "\u00a325.26"
+      ],
+      [
+       "Rabeprazole 20mg gastro-resistant tablets",
+       "28",
+       "\u00a35.54"
+      ],
+      [
+       "Sildenafil 50mg tablets",
+       "4",
+       "\u00a30.77"
+      ],
+      [
+       "Venlafaxine 150mg modified-release capsules",
+       "28",
+       "\u00a33.88"
+      ],
+      [
+       "Zolmitriptan 2.5mg orodispersible tablets sugar free",
+       "6",
+       "\u00a37.30"
+      ]
+     ]
+    },
+    {
+     "ord": 1,
+     "url": "",
+     "date": "2026-11-11",
+     "lines": [
+      [
+       "Aciclovir 400mg tablets",
+       "56",
+       "\u00a34.40"
+      ],
+      [
+       "Alendronic acid 70mg tablets",
+       "4",
+       "\u00a32.95"
+      ],
+      [
+       "Amoxicillin 250mg/5ml oral suspension",
+       "100",
+       "\u00a32.44"
+      ],
+      [
+       "Apixaban 5mg tablets",
+       "56",
+       "\u00a33.91"
+      ],
+      [
+       "Azathioprine 50mg tablets",
+       "56",
+       "\u00a32.06"
+      ],
+      [
+       "Bicalutamide 150mg tablets",
+       "28",
+       "\u00a35.30"
+      ],
+      [
+       "Bicalutamide 50mg tablets",
+       "28",
+       "\u00a35.02"
+      ],
+      [
+       "Bisoprolol 3.75mg tablets",
+       "28",
+       "\u00a31.09"
+      ],
+      [
+       "Candesartan 2mg tablets",
+       "7",
+       "\u00a32.64"
+      ],
+      [
+       "Candesartan 32mg tablets",
+       "28",
+       "\u00a31.94"
+      ],
+      [
+       "Cefalexin 250mg tablets",
+       "28",
+       "\u00a34.88"
+      ],
+      [
+       "Chloramphenicol 0.5% eye drops",
+       "10",
+       "\u00a33.75"
+      ],
+      [
+       "Chloramphenicol 1% eye ointment",
+       "4",
+       "\u00a33.67"
+      ],
+      [
+       "Chlorpromazine 25mg tablets",
+       "28",
+       "\u00a342.00"
+      ],
+      [
+       "Chlorpromazine 50mg tablets",
+       "28",
+       "\u00a341.00"
+      ],
+      [
+       "Clarithromycin 500mg tablets",
+       "14",
+       "\u00a32.42"
+      ],
+      [
+       "Desogestrel 75microgram tablets",
+       "84",
+       "\u00a32.23"
+      ],
+      [
+       "Diclofenac 100mg suppositories",
+       "10",
+       "\u00a33.35"
+      ],
+      [
+       "Digoxin 125microgram tablets",
+       "28",
+       "\u00a34.34"
+      ],
+      [
+       "Digoxin 62.5microgram tablets",
+       "28",
+       "\u00a34.46"
+      ],
+      [
+       "Doxazosin 4mg tablets",
+       "28",
+       "\u00a31.60"
+      ],
+      [
+       "Fenofibrate micronised 200mg capsules",
+       "28",
+       "\u00a37.93"
+      ],
+      [
+       "Fesoterodine 4mg modified-release tablets",
+       "28",
+       "\u00a38.86"
+      ],
+      [
+       "Fesoterodine 8mg modified-release tablets",
+       "28",
+       "\u00a39.35"
+      ],
+      [
+       "Flucloxacillin 250mg capsules",
+       "28",
+       "\u00a33.31"
+      ],
+      [
+       "Fluoxetine 20mg capsules",
+       "30",
+       "\u00a31.83"
+      ],
+      [
+       "Fluoxetine 20mg/5ml oral solution",
+       "70",
+       "\u00a320.89"
+      ],
+      [
+       "Gliclazide 80mg tablets",
+       "28",
+       "\u00a31.04"
+      ],
+      [
+       "Labetalol 100mg tablets",
+       "56",
+       "\u00a313.95"
+      ],
+      [
+       "Lacidipine 4mg tablets",
+       "28",
+       "\u00a34.59"
+      ],
+      [
+       "Lacosamide 100mg tablets",
+       "56",
+       "\u00a34.00"
+      ],
+      [
+       "Lacosamide 200mg tablets",
+       "56",
+       "\u00a36.12"
+      ],
+      [
+       "Lamotrigine 100mg tablets",
+       "56",
+       "\u00a35.23"
+      ],
+      [
+       "Lamotrigine 200mg tablets",
+       "56",
+       "\u00a36.48"
+      ],
+      [
+       "Levothyroxine sodium 100microgram tablets",
+       "28",
+       "\u00a33.19"
+      ],
+      [
+       "Levothyroxine sodium 25microgram tablets",
+       "28",
+       "\u00a33.54"
+      ],
+      [
+       "Levothyroxine sodium 50microgram tablets",
+       "28",
+       "\u00a32.88"
+      ],
+      [
+       "Levothyroxine sodium 75microgram tablets",
+       "28",
+       "\u00a32.05"
+      ],
+      [
+       "Meloxicam 15mg tablets",
+       "30",
+       "\u00a32.65"
+      ],
+      [
+       "Meloxicam 7.5mg tablets",
+       "30",
+       "\u00a31.90"
+      ],
+      [
+       "Metoclopramide 10mg tablets",
+       "28",
+       "\u00a30.98"
+      ],
+      [
+       "Mirtazapine 15mg orodispersible tablets",
+       "30",
+       "\u00a32.45"
+      ],
+      [
+       "Morphine sulfate 10mg/1ml solution for injection ampoules",
+       "10",
+       "\u00a33.49"
+      ],
+      [
+       "Nicorandil 10mg tablets",
+       "60",
+       "\u00a32.25"
+      ],
+      [
+       "Nifedipine 10mg capsules",
+       "90",
+       "\u00a383.50"
+      ],
+      [
+       "Nifedipine 5mg capsules",
+       "90",
+       "\u00a366.95"
+      ],
+      [
+       "Nortriptyline 10mg tablets",
+       "100",
+       "\u00a317.99"
+      ],
+      [
+       "Nortriptyline 25mg tablets",
+       "100",
+       "\u00a311.54"
+      ],
+      [
+       "Oxybutynin 5mg modified-release tablets",
+       "28",
+       "\u00a325.75"
+      ],
+      [
+       "Oxytetracycline 250mg tablets",
+       "28",
+       "\u00a360.96"
+      ],
+      [
+       "Paracetamol 500mg effervescent tablets",
+       "100",
+       "\u00a36.87"
+      ],
+      [
+       "Perindopril erbumine 2mg tablets",
+       "30",
+       "\u00a32.50"
+      ],
+      [
+       "Perindopril erbumine 4mg tablets",
+       "30",
+       "\u00a34.93"
+      ],
+      [
+       "Perindopril erbumine 8mg tablets",
+       "30",
+       "\u00a35.70"
+      ],
+      [
+       "Phenobarbital 60mg tablets",
+       "28",
+       "\u00a34.38"
+      ],
+      [
+       "Phenoxymethylpenicillin 250mg tablets",
+       "28",
+       "\u00a31.76"
+      ],
+      [
+       "Prasugrel 10mg tablets",
+       "28",
+       "\u00a33.67"
+      ],
+      [
+       "Pravastatin 40mg tablets",
+       "28",
+       "\u00a31.66"
+      ],
+      [
+       "Progesterone micronised 100mg capsules",
+       "30",
+       "\u00a33.74"
+      ],
+      [
+       "Propantheline bromide 15mg tablets",
+       "112",
+       "\u00a3109.89"
+      ],
+      [
+       "Quetiapine 25mg tablets",
+       "60",
+       "\u00a31.78"
+      ],
+      [
+       "Quinine sulfate 300mg tablets",
+       "28",
+       "\u00a33.21"
+      ],
+      [
+       "Ramipril 10mg tablets",
+       "28",
+       "\u00a38.99"
+      ],
+      [
+       "Riluzole 50mg tablets",
+       "56",
+       "\u00a3234.18"
+      ],
+      [
+       "Risperidone 500microgram orodispersible tablets sugar free",
+       "28",
+       "\u00a321.99"
+      ],
+      [
+       "Rivaroxaban 20mg tablets",
+       "28",
+       "\u00a31.13"
+      ],
+      [
+       "Rivastigmine 6mg capsules",
+       "28",
+       "\u00a321.07"
+      ],
+      [
+       "Sildenafil 100mg tablets",
+       "4",
+       "\u00a31.24"
+      ],
+      [
+       "Sildenafil 25mg tablets",
+       "4",
+       "\u00a30.99"
+      ],
+      [
+       "Simvastatin 40mg tablets",
+       "28",
+       "\u00a32.62"
+      ],
+      [
+       "Sotalol 40mg tablets",
+       "28",
+       "\u00a37.84"
+      ],
+      [
+       "Sotalol 80mg tablets",
+       "28",
+       "\u00a312.55"
+      ],
+      [
+       "Sumatriptan 100mg tablets",
+       "6",
+       "\u00a32.69"
+      ],
+      [
+       "Sumatriptan 50mg tablets",
+       "6",
+       "\u00a36.32"
+      ],
+      [
+       "Tamoxifen 20mg tablets",
+       "30",
+       "\u00a33.48"
+      ],
+      [
+       "Tamsulosin 400microgram / Dutasteride 500microgram capsules",
+       "30",
+       "\u00a35.95"
+      ],
+      [
+       "Tamsulosin 400microgram modified-release capsules",
+       "30",
+       "\u00a31.37"
+      ],
+      [
+       "Ticagrelor 60mg tablets",
+       "56",
+       "\u00a33.63"
+      ],
+      [
+       "Venlafaxine 37.5mg tablets",
+       "56",
+       "\u00a39.58"
+      ],
+      [
+       "Venlafaxine 75mg tablets",
+       "56",
+       "\u00a317.40"
+      ],
+      [
+       "Warfarin 1mg tablets",
+       "28",
+       "\u00a31.48"
+      ]
+     ]
+    },
+    {
+     "ord": 2,
+     "url": "",
+     "date": "2026-11-18",
+     "lines": [
+      [
+       "Aceclofenac 100mg tablets",
+       "60",
+       "\u00a310.20"
+      ],
+      [
+       "Amitriptyline 10mg tablets",
+       "28",
+       "\u00a30.69"
+      ],
+      [
+       "Amoxicillin 125mg/5ml oral suspension sugar free",
+       "100",
+       "\u00a31.32"
+      ],
+      [
+       "Atorvastatin 40mg tablets",
+       "28",
+       "\u00a31.15"
+      ],
+      [
+       "Atorvastatin 60mg tablets",
+       "28",
+       "\u00a36.00"
+      ],
+      [
+       "Budesonide 500micrograms/2ml nebuliser liquid unit dose vials",
+       "20",
+       "\u00a320.50"
+      ],
+      [
+       "Carbamazepine 100mg tablets",
+       "84",
+       "\u00a33.09"
+      ],
+      [
+       "Carbamazepine 200mg tablets",
+       "84",
+       "\u00a35.55"
+      ],
+      [
+       "Co-amilofruse 2.5mg/20mg tablets",
+       "28",
+       "\u00a34.09"
+      ],
+      [
+       "Co-codamol 8mg/500mg capsules",
+       "100",
+       "\u00a325.90"
+      ],
+      [
+       "Co-codamol 8mg/500mg capsules",
+       "32",
+       "\u00a38.29"
+      ],
+      [
+       "Codeine 15mg tablets",
+       "28",
+       "\u00a31.47"
+      ],
+      [
+       "Codeine 15mg tablets",
+       "100",
+       "\u00a35.25"
+      ],
+      [
+       "Dabigatran etexilate 110mg capsules",
+       "10",
+       "\u00a31.17"
+      ],
+      [
+       "Dabigatran etexilate 110mg capsules",
+       "60",
+       "\u00a37.00"
+      ],
+      [
+       "Esomeprazole 20mg gastro-resistant tablets",
+       "28",
+       "\u00a33.94"
+      ],
+      [
+       "Esomeprazole 40mg gastro-resistant tablets",
+       "28",
+       "\u00a34.30"
+      ],
+      [
+       "Famotidine 20mg tablets",
+       "28",
+       "\u00a31.92"
+      ],
+      [
+       "Fluticasone 400microgram/unit dose nasal drops",
+       "30",
+       "\u00a324.37"
+      ],
+      [
+       "Lisinopril 10mg / Hydrochlorothiazide 12.5mg tablets",
+       "28",
+       "\u00a39.75"
+      ],
+      [
+       "Lisinopril 20mg / Hydrochlorothiazide 12.5mg tablets",
+       "28",
+       "\u00a311.24"
+      ],
+      [
+       "Loratadine 5mg/5ml oral solution",
+       "100",
+       "\u00a35.95"
+      ],
+      [
+       "Modafinil 100mg tablets",
+       "30",
+       "\u00a32.68"
+      ],
+      [
+       "Phenobarbital 30mg tablets",
+       "28",
+       "\u00a34.67"
+      ],
+      [
+       "Ramipril 10mg capsules",
+       "28",
+       "\u00a36.20"
+      ],
+      [
+       "Ramipril 2.5mg capsules",
+       "28",
+       "\u00a33.50"
+      ],
+      [
+       "Ramipril 5mg capsules",
+       "28",
+       "\u00a33.83"
+      ],
+      [
+       "Venlafaxine 75mg modified-release capsules",
+       "28",
+       "\u00a32.59"
+      ]
+     ]
+    },
+    {
+     "ord": 3,
+     "url": "",
+     "date": "2026-11-20",
+     "lines": [
+      [
+       "Acamprosate 333mg gastro-resistant tablets",
+       "168",
+       "\u00a343.19"
+      ],
+      [
+       "Amoxicillin 125mg/5ml oral suspension",
+       "100",
+       "\u00a31.49"
+      ],
+      [
+       "Ascorbic acid 500mg tablets",
+       "28",
+       "\u00a375.60"
+      ],
+      [
+       "Azelastine 0.05% eye drops",
+       "8",
+       "\u00a37.75"
+      ],
+      [
+       "Candesartan 4mg tablets",
+       "7",
+       "\u00a31.58"
+      ],
+      [
+       "Clotrimazole 500mg pessary and Clotrimazole 2% cream",
+       "1",
+       "\u00a39.80"
+      ],
+      [
+       "Cyclizine 50mg tablets",
+       "100",
+       "\u00a33.25"
+      ],
+      [
+       "Dapagliflozin 10mg tablets",
+       "28",
+       "\u00a32.99"
+      ],
+      [
+       "Degarelix 80mg powder and solvent for solution for injection vials",
+       "1",
+       "\u00a383.55"
+      ],
+      [
+       "Dipyridamole 200mg modified-release capsules",
+       "60",
+       "\u00a342.89"
+      ],
+      [
+       "Duloxetine 30mg gastro-resistant capsules",
+       "28",
+       "\u00a33.45"
+      ],
+      [
+       "Duloxetine 60mg gastro-resistant capsules",
+       "28",
+       "\u00a34.88"
+      ],
+      [
+       "Eplerenone 25mg tablets",
+       "28",
+       "\u00a32.49"
+      ],
+      [
+       "Gliclazide 160mg tablets",
+       "28",
+       "\u00a33.39"
+      ],
+      [
+       "Lansoprazole 15mg orodispersible tablets",
+       "28",
+       "\u00a37.79"
+      ],
+      [
+       "Lercanidipine 10mg tablets",
+       "28",
+       "\u00a31.59"
+      ],
+      [
+       "Lymecycline 408mg capsules",
+       "28",
+       "\u00a310.41"
+      ],
+      [
+       "Lymecycline 408mg capsules",
+       "56",
+       "\u00a320.82"
+      ],
+      [
+       "Metformin 1g modified-release tablets",
+       "56",
+       "\u00a33.60"
+      ],
+      [
+       "Mirtazapine 15mg tablets",
+       "28",
+       "\u00a31.30"
+      ],
+      [
+       "Mirtazapine 30mg tablets",
+       "28",
+       "\u00a31.40"
+      ],
+      [
+       "Mirtazapine 45mg tablets",
+       "28",
+       "\u00a31.55"
+      ],
+      [
+       "Nicorandil 20mg tablets",
+       "60",
+       "\u00a33.19"
+      ],
+      [
+       "Oxycodone 5mg/5ml oral solution sugar free",
+       "250",
+       "\u00a38.65"
+      ],
+      [
+       "Propranolol 10mg tablets",
+       "28",
+       "\u00a30.98"
+      ],
+      [
+       "Propranolol 40mg tablets",
+       "28",
+       "\u00a31.76"
+      ],
+      [
+       "Propylthiouracil 50mg tablets",
+       "56",
+       "\u00a314.22"
+      ],
+      [
+       "Rabeprazole 20mg gastro-resistant tablets",
+       "28",
+       "\u00a36.90"
+      ],
+      [
+       "Ticagrelor 90mg tablets",
+       "56",
+       "\u00a33.95"
+      ],
+      [
+       "Venlafaxine 75mg modified-release tablets",
+       "30",
+       "\u00a33.49"
+      ],
+      [
+       "Warfarin 3mg tablets",
+       "28",
+       "\u00a31.32"
+      ]
+     ]
+    },
+    {
+     "ord": 4,
+     "url": "",
+     "date": "2026-11-27",
+     "lines": [
+      [
+       "Aciclovir 200mg tablets",
+       "25",
+       "\u00a31.27"
+      ],
+      [
+       "Alfacalcidol 500nanogram capsules",
+       "30",
+       "\u00a34.43"
+      ],
+      [
+       "Amoxicillin 250mg/5ml oral suspension sugar free",
+       "100",
+       "\u00a32.70"
+      ],
+      [
+       "Amoxicillin 500mg capsules",
+       "15",
+       "\u00a31.59"
+      ],
+      [
+       "Amoxicillin 500mg capsules",
+       "21",
+       "\u00a32.23"
+      ],
+      [
+       "Apixaban 2.5mg tablets",
+       "60",
+       "\u00a33.10"
+      ],
+      [
+       "Atorvastatin 30mg tablets",
+       "28",
+       "\u00a36.17"
+      ],
+      [
+       "Cefalexin 250mg capsules",
+       "28",
+       "\u00a33.45"
+      ],
+      [
+       "Cefalexin 500mg capsules",
+       "21",
+       "\u00a35.40"
+      ],
+      [
+       "Cefalexin 500mg tablets",
+       "21",
+       "\u00a33.75"
+      ],
+      [
+       "Clarithromycin 125mg/5ml oral suspension",
+       "70",
+       "\u00a312.28"
+      ],
+      [
+       "Clarithromycin 250mg/5ml oral suspension",
+       "70",
+       "\u00a324.95"
+      ],
+      [
+       "Clobazam 10mg tablets",
+       "30",
+       "\u00a35.55"
+      ],
+      [
+       "Co-amoxiclav 500mg/125mg tablets",
+       "21",
+       "\u00a32.88"
+      ],
+      [
+       "Cyanocobalamin 50microgram tablets",
+       "50",
+       "\u00a37.58"
+      ],
+      [
+       "Dabigatran etexilate 150mg capsules",
+       "60",
+       "\u00a310.64"
+      ],
+      [
+       "Estriol 0.01% vaginal cream with applicator",
+       "1",
+       "\u00a347.40"
+      ],
+      [
+       "Flucloxacillin 125mg/5ml oral solution",
+       "100",
+       "\u00a319.94"
+      ],
+      [
+       "Flucloxacillin 250mg/5ml oral solution",
+       "100",
+       "\u00a319.00"
+      ],
+      [
+       "Flucloxacillin 250mg/5ml oral solution sugar free",
+       "100",
+       "\u00a320.45"
+      ],
+      [
+       "Flucloxacillin 500mg capsules",
+       "28",
+       "\u00a34.41"
+      ],
+      [
+       "Fluoxetine 40mg capsules",
+       "30",
+       "\u00a35.50"
+      ],
+      [
+       "Fluoxetine 60mg capsules",
+       "30",
+       "\u00a33.90"
+      ],
+      [
+       "Indapamide 2.5mg tablets",
+       "28",
+       "\u00a33.01"
+      ],
+      [
+       "Itraconazole 100mg capsules",
+       "15",
+       "\u00a322.98"
+      ],
+      [
+       "Lacidipine 2mg tablets",
+       "28",
+       "\u00a32.95"
+      ],
+      [
+       "Lamotrigine 25mg tablets",
+       "56",
+       "\u00a32.59"
+      ],
+      [
+       "Lamotrigine 50mg tablets",
+       "56",
+       "\u00a33.46"
+      ],
+      [
+       "Lansoprazole 30mg orodispersible tablets",
+       "28",
+       "\u00a312.96"
+      ],
+      [
+       "Levetiracetam 100mg/ml oral solution sugar free",
+       "300",
+       "\u00a36.95"
+      ],
+      [
+       "Levetiracetam 1g tablets",
+       "60",
+       "\u00a37.95"
+      ],
+      [
+       "Levetiracetam 250mg tablets",
+       "60",
+       "\u00a37.48"
+      ],
+      [
+       "Levetiracetam 500mg tablets",
+       "60",
+       "\u00a38.25"
+      ],
+      [
+       "Levetiracetam 750mg tablets",
+       "60",
+       "\u00a39.58"
+      ],
+      [
+       "Metformin 500mg modified-release tablets",
+       "56",
+       "\u00a32.04"
+      ],
+      [
+       "Mometasone 50micrograms/dose nasal spray",
+       "140",
+       "\u00a32.71"
+      ],
+      [
+       "Naratriptan 2.5mg tablets",
+       "6",
+       "\u00a33.81"
+      ],
+      [
+       "Naratriptan 2.5mg tablets",
+       "12",
+       "\u00a37.62"
+      ],
+      [
+       "Phenoxymethylpenicillin 125mg/5ml oral solution",
+       "100",
+       "\u00a33.20"
+      ],
+      [
+       "Phenoxymethylpenicillin 125mg/5ml oral solution sugar free",
+       "100",
+       "\u00a32.66"
+      ],
+      [
+       "Phenoxymethylpenicillin 250mg/5ml oral solution",
+       "100",
+       "\u00a34.48"
+      ],
+      [
+       "Phenoxymethylpenicillin 250mg/5ml oral solution sugar free",
+       "100",
+       "\u00a32.44"
+      ],
+      [
+       "Prednisolone 5mg tablets",
+       "28",
+       "\u00a30.86"
+      ],
+      [
+       "Prochlorperazine 3mg buccal tablets",
+       "50",
+       "\u00a318.03"
+      ],
+      [
+       "Promethazine hydrochloride 10mg tablets",
+       "56",
+       "\u00a313.41"
+      ],
+      [
+       "Promethazine hydrochloride 25mg tablets",
+       "56",
+       "\u00a314.68"
+      ],
+      [
+       "Ramipril 1.25mg capsules",
+       "28",
+       "\u00a33.99"
+      ],
+      [
+       "Ramipril 1.25mg tablets",
+       "28",
+       "\u00a34.00"
+      ],
+      [
+       "Ramipril 2.5mg tablets",
+       "28",
+       "\u00a33.45"
+      ],
+      [
+       "Ramipril 5mg tablets",
+       "28",
+       "\u00a33.46"
+      ],
+      [
+       "Ranolazine 500mg modified-release tablets",
+       "60",
+       "\u00a37.58"
+      ],
+      [
+       "Ranolazine 750mg modified-release tablets",
+       "60",
+       "\u00a39.98"
+      ],
+      [
+       "Rivastigmine 1.5mg capsules",
+       "28",
+       "\u00a38.35"
+      ],
+      [
+       "Rivastigmine 3mg capsules",
+       "28",
+       "\u00a323.75"
+      ],
+      [
+       "Rivastigmine 4.5mg capsules",
+       "28",
+       "\u00a316.00"
+      ],
+      [
+       "Travoprost 40micrograms/ml eye drops",
+       "2.5",
+       "\u00a33.49"
+      ]
+     ]
+    },
+    {
+     "ord": 9,
+     "url": "",
+     "date": "2026-12-02",
+     "lines": [
+      [
+       "Acetazolamide 250mg tablets",
+       "112",
+       "\u00a312.20"
+      ],
+      [
+       "Allopurinol 300mg tablets",
+       "28",
+       "\u00a30.95"
+      ],
+      [
+       "Amoxicillin 250mg capsules",
+       "15",
+       "\u00a31.39"
+      ],
+      [
+       "Amoxicillin 250mg capsules",
+       "21",
+       "\u00a31.94"
+      ],
+      [
+       "Bumetanide 5mg tablets",
+       "28",
+       "\u00a363.05"
+      ],
+      [
+       "Carbocisteine 375mg capsules",
+       "120",
+       "\u00a33.29"
+      ],
+      [
+       "Cefalexin 500mg tablets",
+       "21",
+       "\u00a34.90"
+      ],
+      [
+       "Chlordiazepoxide 10mg capsules",
+       "100",
+       "\u00a399.49"
+      ],
+      [
+       "Esomeprazole 20mg gastro-resistant capsules",
+       "28",
+       "\u00a32.08"
+      ],
+      [
+       "Famotidine 40mg tablets",
+       "28",
+       "\u00a33.15"
+      ],
+      [
+       "Flucloxacillin 250mg/5ml oral solution",
+       "100",
+       "\u00a319.71"
+      ],
+      [
+       "Flucloxacillin 250mg/5ml oral solution sugar free",
+       "100",
+       "\u00a322.71"
+      ],
+      [
+       "Fluoxetine 20mg/5ml oral solution sugar free",
+       "70",
+       "\u00a323.50"
+      ],
+      [
+       "Hyoscine butylbromide 20mg/1ml solution for injection ampoules",
+       "10",
+       "\u00a38.78"
+      ],
+      [
+       "Isosorbide mononitrate 20mg tablets",
+       "56",
+       "\u00a34.13"
+      ],
+      [
+       "Lacidipine 2mg tablets",
+       "28",
+       "\u00a33.18"
+      ],
+      [
+       "Levetiracetam 100mg/ml oral solution sugar free",
+       "300",
+       "\u00a314.96"
+      ],
+      [
+       "Levetiracetam 500mg tablets",
+       "60",
+       "\u00a39.97"
+      ],
+      [
+       "Levomepromazine 25mg/1ml solution for injection ampoules",
+       "10",
+       "\u00a328.88"
+      ],
+      [
+       "Levothyroxine sodium 25micrograms/5ml oral solution sugar free",
+       "100",
+       "\u00a323.20"
+      ],
+      [
+       "Levothyroxine sodium 50micrograms/5ml oral solution sugar free",
+       "100",
+       "\u00a321.47"
+      ],
+      [
+       "Lofepramine 70mg tablets",
+       "56",
+       "\u00a326.73"
+      ],
+      [
+       "Loprazolam 1mg tablets",
+       "28",
+       "\u00a317.10"
+      ],
+      [
+       "Losartan 12.5mg tablets",
+       "28",
+       "\u00a33.33"
+      ],
+      [
+       "Memantine 10mg tablets",
+       "28",
+       "\u00a31.41"
+      ],
+      [
+       "Memantine 20mg tablets",
+       "28",
+       "\u00a32.49"
+      ],
+      [
+       "Midazolam 10mg/2ml solution for injection ampoules",
+       "10",
+       "\u00a36.10"
+      ],
+      [
+       "Midodrine 2.5mg tablets",
+       "100",
+       "\u00a38.70"
+      ],
+      [
+       "Nortriptyline 50mg tablets",
+       "30",
+       "\u00a373.50"
+      ],
+      [
+       "Olopatadine 1mg/ml eye drops",
+       "5",
+       "\u00a33.95"
+      ],
+      [
+       "Pericyazine 2.5mg tablets",
+       "84",
+       "\u00a355.03"
+      ],
+      [
+       "Phenoxymethylpenicillin 125mg/5ml oral solution",
+       "100",
+       "\u00a33.68"
+      ],
+      [
+       "Phenoxymethylpenicillin 125mg/5ml oral solution sugar free",
+       "100",
+       "\u00a32.87"
+      ],
+      [
+       "Phenoxymethylpenicillin 250mg/5ml oral solution sugar free",
+       "100",
+       "\u00a34.23"
+      ],
+      [
+       "Pregabalin 20mg/ml oral solution sugar free",
+       "473",
+       "\u00a345.60"
+      ],
+      [
+       "Promethazine hydrochloride 25mg tablets",
+       "56",
+       "\u00a317.80"
+      ],
+      [
+       "Propranolol 80mg modified-release capsules",
+       "28",
+       "\u00a367.48"
+      ],
+      [
+       "Ramipril 1.25mg capsules",
+       "28",
+       "\u00a34.40"
+      ],
+      [
+       "Risperidone 1mg/ml oral solution sugar free",
+       "100",
+       "\u00a39.16"
+      ],
+      [
+       "Simvastatin 20mg tablets",
+       "28",
+       "\u00a31.25"
+      ],
+      [
+       "Sitagliptin 100mg tablets",
+       "28",
+       "\u00a32.10"
+      ],
+      [
+       "Topiramate 50mg tablets",
+       "60",
+       "\u00a33.71"
+      ],
+      [
+       "Venlafaxine 150mg modified-release tablets",
+       "30",
+       "\u00a39.10"
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "processed": [
+  "https://cpe.org.uk/our-news/november-2026-price-concessions-1st-update/",
+  "https://cpe.org.uk/our-news/november-2026-price-concessions-2nd-update/",
+  "https://cpe.org.uk/our-news/november-2026-price-concessions-3rd-update/",
+  "https://cpe.org.uk/our-news/november-2026-price-concessions-4th-update/",
+  "https://cpe.org.uk/our-news/november-2026-price-concessions-final-update-improved-prices/",
+  "https://cpe.org.uk/our-news/october-2026-price-concessions-1st-update/",
+  "https://cpe.org.uk/our-news/october-2026-price-concessions-2nd-update/",
+  "https://cpe.org.uk/our-news/october-2026-price-concessions-3rd-update/",
+  "https://cpe.org.uk/our-news/october-2026-price-concessions-4th-update/",
+  "https://cpe.org.uk/our-news/october-2026-price-concessions-5th-update/",
+  "https://cpe.org.uk/our-news/october-2026-price-concessions-6th-update/",
+  "https://cpe.org.uk/our-news/october-2026-price-concessions-final-update-improved-prices/"
+ ],
+ "warned": []
+}

@@ -18,7 +18,7 @@ def load(n,default):
     p=f'{STATE}/{n}.json'
     return json.load(open(p)) if os.path.exists(p) else default
 def save(n,d): json.dump(d,open(f'{STATE}/{n}.json','w'),indent=1,ensure_ascii=False)
-NOTIFY=[]; WARN=[]
+NOTIFY=[]; WARN=[]; BROWSER=[None]
 def wrap_page(block,title):
     head=open(f'{ROOT}/current.html').read(); head=head[:head.index('<body>')+len('<body>\n')]
     head=re.sub(r'<title>.*?</title>',f'<title>{html.escape(title)} | Cambrian Alliance</title>',head)
@@ -120,7 +120,7 @@ def build_ewni_update(st,ym,o,d,lines):
     slug=f'ewni-{ym}-{"rollover" if o==0 else label.split()[0].lower()}'
     pdfname=f"{M(m)} price concessions - {'rolled over from '+M(pm) if o==0 else label.lower()} ({d.day} {Mon(d.month)}).pdf"
     pdf=f'{ROOT}/out/{ym}/{pdfname}'
-    n=cards.build(gs,title,sub,pdf,f'{ROOT}/out/{ym}/{slug}-png',show_key=any(r['new'] for r in rows))
+    n=cards.build(gs,title,sub,pdf,f'{ROOT}/out/{ym}/{slug}-png',show_key=any(r['new'] for r in rows),browser=BROWSER[0])
     anynew=any(r['new'] for r in rows)
     key=f'{len(rows)} lines in this update · '+(f'{EB.NEWTAG} not on concession last month · ' if anynew else '')+'MR modified-release · GR gastro-resistant · SF sugar free'
     blk=EB.block(gs,title,sub,key)
@@ -214,7 +214,7 @@ def scotland(get):
         gs=group(rows); title=f'{M(m)} adjusted prices'; sub=f'Scotland · {label}'
         slug=f'scot-{ym}-{d.day:02d}'
         pdf=f'{ROOT}/out/{ym}/{M(m)} adjusted prices - Scotland ({d.day} {Mon(m)}).pdf'
-        n=cards.build(gs,title,sub,pdf,f'{ROOT}/out/{ym}/{slug}-png',show_key=False)
+        n=cards.build(gs,title,sub,pdf,f'{ROOT}/out/{ym}/{slug}-png',show_key=False,browser=BROWSER[0])
         blk=EB.block(gs,title,sub,f'{len(rows)} lines in this update · MR modified-release · GR gastro-resistant · SF sugar free')
         art='<a href="https://ecassweb.co.uk/news/article/981" style="color:#1e3958;">e-CASS Web article</a>'
         intro=f'New {M(m)} adjusted prices for lines in Scotland have been reported and are now available to view below or in our rolling monthly {art}, where you will see a full, searchable monthly A–Z list.'
@@ -248,7 +248,7 @@ def outbox(slug,region,subject,preview,html_):
 
 def main():
     with sync_playwright() as p:
-        b=p.chromium.launch(); ctx=b.new_context(user_agent='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36')
+        b=p.chromium.launch(); BROWSER[0]=b; ctx=b.new_context(user_agent='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36')
         pg=ctx.new_page()
         def get(url,wait=None):
             pg.goto(url,wait_until='domcontentloaded',timeout=90000)

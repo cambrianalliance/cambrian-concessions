@@ -41,10 +41,15 @@ def static(tpl,title,sub,pill,pag,groups,show_key,pad=8):
 MEASURE="""()=>{const root=[...document.body.children].find(e=>e.tagName=='DIV');const kids=[...root.children];const panel=kids[2];const next=kids[3];
 const all=kids.every(k=>k.scrollHeight<=k.clientHeight+1);return all && panel.getBoundingClientRect().bottom <= next.getBoundingClientRect().top-12 && root.scrollHeight<=1350 && document.documentElement.scrollHeight<=1350}"""
 def letter(g): return re.sub(r'[^A-Za-z]','',g['name'])[:1].upper()
-def build(groups,title,sub,pdf_path,png_dir=None,show_key=True):
+def build(groups,title,sub,pdf_path,png_dir=None,show_key=True,browser=None):
     """Pack groups onto cards so nothing overflows; write one PDF. Returns number of cards."""
-    with sync_playwright() as p:
-        b=p.chromium.launch(); pg=b.new_page(viewport={'width':1080,'height':1350})
+    if browser is None:
+        with sync_playwright() as p:
+            b=p.chromium.launch()
+            try: return build(groups,title,sub,pdf_path,png_dir,show_key,b)
+            finally: b.close()
+    if True:
+        b=browser; pg=b.new_page(viewport={'width':1080,'height':1350})
         def fits(kind,gs):
             pg.set_content(static(T[kind],title,sub,'A – Z','1 of 9 · Scroll for A – Z ↓',gs,show_key)); return pg.evaluate(MEASURE)
         cost=lambda gs: sum(1+(0.5 if it.get('was') else 0)+(0.4 if len(it['form'])>34 else 0) for g in gs for it in g['items'])
@@ -81,4 +86,4 @@ def build(groups,title,sub,pdf_path,png_dir=None,show_key=True):
             if png_dir: os.makedirs(png_dir,exist_ok=True); pg.screenshot(path=f'{png_dir}/card-{k}.png')
             w.append(PdfReader(io.BytesIO(pg.pdf(width='1080px',height='1350px',print_background=True,margin={'top':'0','right':'0','bottom':'0','left':'0'},page_ranges='1'))))
         w.add_metadata({'/Title':f'{title} – {sub}'}); os.makedirs(os.path.dirname(pdf_path),exist_ok=True); w.write(pdf_path)
-        b.close(); return n
+        pg.close(); return n

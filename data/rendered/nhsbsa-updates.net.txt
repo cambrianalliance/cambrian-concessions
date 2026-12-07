@@ -1,0 +1,14 @@
+document 200 https://www.nhsbsa.nhs.uk/pharmacies-gp-practices-and-appliance-contractors/drug-tariff/drug-tariff-updates
+xhr 200 https://apikeys.civiccomputing.com/c/v?d=www.nhsbsa.nhs.uk&p=CookieControl%20Multi-Site&v=9&k=7ae2775bc0129bd88661030848a2cf545d21fef2&format=json
+xhr 200 https://www.nhsbsa.nhs.uk/themes/contrib/stable/css/system/components/align.module.css?tpo6yy
+xhr 200 https://www.nhsbsa.nhs.uk/themes/contrib/stable/css/system/components/container-inline.module.css?tpo6yy
+xhr 200 https://www.nhsbsa.nhs.uk/themes/contrib/stable/css/system/components/clearfix.module.css?tpo6yy
+xhr 200 https://www.nhsbsa.nhs.uk/themes/contrib/stable/css/system/components/hidden.module.css?tpo6yy
+xhr 200 https://www.nhsbsa.nhs.uk/themes/contrib/stable/css/system/components/js.module.css?tpo6yy
+xhr 200 https://www.nhsbsa.nhs.uk/themes/contrib/stable/css/filter/filter.caption.css?tpo6yy
+xhr 200 https://www.nhsbsa.nhs.uk/modules/contrib/entity_embed/css/entity_embed.filter.caption.css?tpo6yy
+xhr 200 https://www.nhsbsa.nhs.uk/modules/contrib/video_embed_field/css/video_embed_field.responsive-video.css?tpo6yy
+xhr 200 https://www.nhsbsa.nhs.uk/themes/contrib/stable/css/views/views.module.css?tpo6yy
+xhr 200 https://www.nhsbsa.nhs.uk/modules/contrib/better_exposed_filters/css/better_exposed_filters.css?tpo6yy
+xhr 200 https://www.nhsbsa.nhs.uk/themes/custom/nhsbsa/assets/css/a.css
+xhr 200 https://www.nhsbsa.nhs.uk/cdn-cgi/challenge-platform/h/g/jsd/oneshot/8eb8d769d22a/0.3668804506921606:1796657721:pDMEKB6_6Do6Ikb4YiUM3AHiWnDNcR_BLOjkGgxZeNQ/a664f077ed4981d3

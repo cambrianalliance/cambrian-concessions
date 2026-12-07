@@ -1,3 +1,6 @@
 partviiia-2026-11.csv https://www.nhsbsa.nhs.uk/sites/default/files/2026-10/Part%20VIIIA%20Nov%202026.xls.csv
 partviiia-2026-12.csv https://www.nhsbsa.nhs.uk/sites/default/files/2026-11/Part%20VIIIA%20Dec%202026.csv
 cps-adjusted-20261207.html https://members.cps.scot/adjusted-prices/
+phs-part7-dec-2026.html https://publichealthscotland.scot/resources-and-tools/medical-practice-and-pharmaceuticals/scottish-drug-tariff/drugs-and-preparations/search-part-7/december-2026/
+phs-part7-nov-2026.html https://publichealthscotland.scot/resources-and-tools/medical-practice-and-pharmaceuticals/scottish-drug-tariff/drugs-and-preparations/search-part-7/november-2026/
+phs-download-part7.html https://publichealthscotland.scot/resources-and-tools/medical-practice-and-pharmaceuticals/scottish-drug-tariff/drugs-and-preparations/download-part-7/

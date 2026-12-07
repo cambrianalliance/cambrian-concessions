@@ -1,988 +1,1433 @@
 {
  "months": {
   "2026-10": {
-   "updates": [],
-   "keys": [
-    [
-     "Alfacalcidol 500nanogram capsules",
-     "30"
-    ],
-    [
-     "Azathioprine 50mg tablets",
-     "56"
-    ],
-    [
-     "Chloramphenicol 1% eye ointment",
-     "4"
-    ],
-    [
-     "Chlorpromazine 25mg tablets",
-     "28"
-    ],
-    [
-     "Chlorpromazine 50mg tablets",
-     "28"
-    ],
-    [
-     "Co-trimoxazole 80mg/400mg tablets",
-     "28"
-    ],
-    [
-     "Digoxin 125microgram tablets",
-     "28"
-    ],
-    [
-     "Dipyridamole 200mg modified-release capsules",
-     "60"
-    ],
-    [
-     "Esomeprazole 20mg gastro-resistant tablets",
-     "28"
-    ],
-    [
-     "Famotidine 20mg tablets",
-     "28"
-    ],
-    [
-     "Famotidine 40mg tablets",
-     "28"
-    ],
-    [
-     "Fenofibrate micronised 200mg capsules",
-     "28"
-    ],
-    [
-     "Fesoterodine 8mg modified-release tablets",
-     "28"
-    ],
-    [
-     "Fluticasone 400microgram/unit dose nasal drops",
-     "30"
-    ],
-    [
-     "Labetalol 100mg tablets",
-     "56"
-    ],
-    [
-     "Lacidipine 2mg tablets",
-     "28"
-    ],
-    [
-     "Lacidipine 4mg tablets",
-     "28"
-    ],
-    [
-     "Lacosamide 100mg tablets",
-     "56"
-    ],
-    [
-     "Lacosamide 200mg tablets",
-     "56"
-    ],
-    [
-     "Meloxicam 15mg tablets",
-     "30"
-    ],
-    [
-     "Meloxicam 7.5mg tablets",
-     "30"
-    ],
-    [
-     "Mirtazapine 15mg orodispersible tablets",
-     "30"
-    ],
-    [
-     "Nicorandil 10mg tablets",
-     "60"
-    ],
-    [
-     "Nicorandil 20mg tablets",
-     "60"
-    ],
-    [
-     "Nifedipine 10mg capsules",
-     "90"
-    ],
-    [
-     "Nifedipine 5mg capsules",
-     "90"
-    ],
-    [
-     "Progesterone micronised 100mg capsules",
-     "30"
-    ],
-    [
-     "Quinine sulfate 300mg tablets",
-     "28"
-    ],
-    [
-     "Sumatriptan 100mg tablets",
-     "6"
-    ],
-    [
-     "Tamsulosin 400microgram / Dutasteride 500microgram capsules",
-     "30"
-    ],
-    [
-     "Allopurinol 100mg tablets",
-     "28"
-    ],
-    [
-     "Allopurinol 300mg tablets",
-     "28"
-    ],
-    [
-     "Amoxicillin 125mg/5ml oral suspension",
-     "100"
-    ],
-    [
-     "Venlafaxine 75mg modified-release capsules",
-     "28"
-    ],
-    [
-     "Acamprosate 333mg gastro-resistant tablets",
-     "168"
-    ],
-    [
-     "Chloramphenicol 0.5% eye drops",
-     "10"
-    ],
-    [
-     "Co-codamol 8mg/500mg capsules",
-     "100"
-    ],
-    [
-     "Co-codamol 8mg/500mg capsules",
-     "32"
-    ],
-    [
-     "Dexamfetamine 5mg tablets",
-     "28"
-    ],
-    [
-     "Diclofenac 100mg suppositories",
-     "10"
-    ],
-    [
-     "Digoxin 62.5microgram tablets",
-     "28"
-    ],
-    [
-     "Fluoxetine 20mg capsules",
-     "30"
-    ],
-    [
-     "Gabapentin 50mg/ml oral solution sugar free",
-     "150"
-    ],
-    [
-     "Levothyroxine sodium 25microgram tablets",
-     "28"
-    ],
-    [
-     "Loratadine 5mg/5ml oral solution",
-     "100"
-    ],
-    [
-     "Lymecycline 408mg capsules",
-     "28"
-    ],
-    [
-     "Lymecycline 408mg capsules",
-     "56"
-    ],
-    [
-     "Metoclopramide 10mg tablets",
-     "28"
-    ],
-    [
-     "Mirtazapine 30mg orodispersible tablets",
-     "30"
-    ],
-    [
-     "Morphine sulfate 10mg/1ml solution for injection ampoules",
-     "10"
-    ],
-    [
-     "Naratriptan 2.5mg tablets",
-     "6"
-    ],
-    [
-     "Naratriptan 2.5mg tablets",
-     "12"
-    ],
-    [
-     "Olopatadine 1mg/ml eye drops",
-     "5"
-    ],
-    [
-     "Phenobarbital 60mg tablets",
-     "28"
-    ],
-    [
-     "Quetiapine 25mg tablets",
-     "60"
-    ],
-    [
-     "Tamsulosin 400microgram modified-release capsules",
-     "30"
-    ],
-    [
-     "Ticagrelor 60mg tablets",
-     "56"
-    ],
-    [
-     "Ticagrelor 90mg tablets",
-     "56"
-    ],
-    [
-     "Aceclofenac 100mg tablets",
-     "60"
-    ],
-    [
-     "Amoxicillin 250mg/5ml oral suspension",
-     "100"
-    ],
-    [
-     "Atorvastatin 40mg tablets",
-     "28"
-    ],
-    [
-     "Candesartan 32mg tablets",
-     "28"
-    ],
-    [
-     "Clotrimazole 500mg pessary and Clotrimazole 2% cream",
-     "1"
-    ],
-    [
-     "Co-amilofruse 2.5mg/20mg tablets",
-     "28"
-    ],
-    [
-     "Codeine 15mg tablets",
-     "28"
-    ],
-    [
-     "Codeine 15mg tablets",
-     "100"
-    ],
-    [
-     "Cyanocobalamin 50microgram tablets",
-     "50"
-    ],
-    [
-     "Dabigatran etexilate 150mg capsules",
-     "60"
-    ],
-    [
-     "Fluoxetine 20mg/5ml oral solution",
-     "70"
-    ],
-    [
-     "Lansoprazole 15mg orodispersible tablets",
-     "28"
-    ],
-    [
-     "Lansoprazole 30mg orodispersible tablets",
-     "28"
-    ],
-    [
-     "Levothyroxine sodium 75microgram tablets",
-     "28"
-    ],
-    [
-     "Mirtazapine 45mg orodispersible tablets",
-     "30"
-    ],
-    [
-     "Modafinil 100mg tablets",
-     "30"
-    ],
-    [
-     "Mometasone 0.1% cream",
-     "100"
-    ],
-    [
-     "Nortriptyline 10mg tablets",
-     "100"
-    ],
-    [
-     "Nortriptyline 25mg tablets",
-     "100"
-    ],
-    [
-     "Oxybutynin 5mg modified-release tablets",
-     "28"
-    ],
-    [
-     "Ramipril 2.5mg capsules",
-     "28"
-    ],
-    [
-     "Ramipril 5mg capsules",
-     "28"
-    ],
-    [
-     "Tamoxifen 20mg tablets",
-     "30"
-    ],
-    [
-     "Aciclovir 400mg tablets",
-     "56"
-    ],
-    [
-     "Alendronic acid 70mg tablets",
-     "4"
-    ],
-    [
-     "Amitriptyline 10mg tablets",
-     "28"
-    ],
-    [
-     "Amoxicillin 250mg capsules",
-     "15"
-    ],
-    [
-     "Amoxicillin 250mg capsules",
-     "21"
-    ],
-    [
-     "Amoxicillin 250mg/5ml oral suspension sugar free",
-     "100"
-    ],
-    [
-     "Amoxicillin 500mg capsules",
-     "15"
-    ],
-    [
-     "Amoxicillin 500mg capsules",
-     "21"
-    ],
-    [
-     "Aripiprazole 10mg tablets",
-     "28"
-    ],
-    [
-     "Ascorbic acid 500mg tablets",
-     "28"
-    ],
-    [
-     "Atorvastatin 30mg tablets",
-     "28"
-    ],
-    [
-     "Atorvastatin 60mg tablets",
-     "28"
-    ],
-    [
-     "Azelastine 0.05% eye drops",
-     "8"
-    ],
-    [
-     "Bendroflumethiazide 2.5mg tablets",
-     "28"
-    ],
-    [
-     "Bicalutamide 150mg tablets",
-     "28"
-    ],
-    [
-     "Bisoprolol 3.75mg tablets",
-     "28"
-    ],
-    [
-     "Bisoprolol 7.5mg tablets",
-     "28"
-    ],
-    [
-     "Candesartan 2mg tablets",
-     "7"
-    ],
-    [
-     "Candesartan 4mg tablets",
-     "7"
-    ],
-    [
-     "Cefalexin 500mg capsules",
-     "21"
-    ],
-    [
-     "Clarithromycin 125mg/5ml oral suspension",
-     "70"
-    ],
-    [
-     "Clarithromycin 250mg tablets",
-     "14"
-    ],
-    [
-     "Codeine 30mg tablets",
-     "28"
-    ],
-    [
-     "Codeine 30mg tablets",
-     "100"
-    ],
-    [
-     "Desogestrel 75microgram tablets",
-     "84"
-    ],
-    [
-     "Estriol 0.01% vaginal cream with applicator",
-     "1"
-    ],
-    [
-     "Ezetimibe 10mg tablets",
-     "28"
-    ],
-    [
-     "Fesoterodine 4mg modified-release tablets",
-     "28"
-    ],
-    [
-     "Flucloxacillin 125mg/5ml oral solution",
-     "100"
-    ],
-    [
-     "Flucloxacillin 250mg capsules",
-     "28"
-    ],
-    [
-     "Flucloxacillin 250mg/5ml oral solution",
-     "100"
-    ],
-    [
-     "Flucloxacillin 250mg/5ml oral solution sugar free",
-     "100"
-    ],
-    [
-     "Flucloxacillin 500mg capsules",
-     "28"
-    ],
-    [
-     "Fluoxetine 40mg capsules",
-     "30"
-    ],
-    [
-     "Gliclazide 80mg tablets",
-     "28"
-    ],
-    [
-     "Indapamide 2.5mg tablets",
-     "28"
-    ],
-    [
-     "Itraconazole 100mg capsules",
-     "15"
-    ],
-    [
-     "Lercanidipine 20mg tablets",
-     "28"
-    ],
-    [
-     "Levetiracetam 100mg/ml oral solution sugar free",
-     "300"
-    ],
-    [
-     "Levetiracetam 1g tablets",
-     "60"
-    ],
-    [
-     "Levetiracetam 500mg tablets",
-     "60"
-    ],
-    [
-     "Levetiracetam 750mg tablets",
-     "60"
-    ],
-    [
-     "Levomepromazine 25mg/1ml solution for injection ampoules",
-     "10"
-    ],
-    [
-     "Levothyroxine sodium 100microgram tablets",
-     "28"
-    ],
-    [
-     "Levothyroxine sodium 50microgram tablets",
-     "28"
-    ],
-    [
-     "Lisinopril 10mg / Hydrochlorothiazide 12.5mg tablets",
-     "28"
-    ],
-    [
-     "Lisinopril 20mg / Hydrochlorothiazide 12.5mg tablets",
-     "28"
-    ],
-    [
-     "Lofepramine 70mg tablets",
-     "56"
-    ],
-    [
-     "Metformin 1g modified-release tablets",
-     "56"
-    ],
-    [
-     "Mometasone 0.1% cream",
-     "30"
-    ],
-    [
-     "Oxycodone 5mg/5ml oral solution sugar free",
-     "250"
-    ],
-    [
-     "Paracetamol 500mg effervescent tablets",
-     "100"
-    ],
-    [
-     "Phenobarbital 30mg tablets",
-     "28"
-    ],
-    [
-     "Phenoxymethylpenicillin 250mg tablets",
-     "28"
-    ],
-    [
-     "Prasugrel 10mg tablets",
-     "28"
-    ],
-    [
-     "Pravastatin 40mg tablets",
-     "28"
-    ],
-    [
-     "Prednisolone 5mg tablets",
-     "28"
-    ],
-    [
-     "Prochlorperazine 3mg buccal tablets",
-     "50"
-    ],
-    [
-     "Promethazine hydrochloride 10mg tablets",
-     "56"
-    ],
-    [
-     "Promethazine hydrochloride 25mg tablets",
-     "56"
-    ],
-    [
-     "Ramipril 1.25mg capsules",
-     "28"
-    ],
-    [
-     "Ramipril 1.25mg tablets",
-     "28"
-    ],
-    [
-     "Ramipril 10mg capsules",
-     "28"
-    ],
-    [
-     "Ramipril 10mg tablets",
-     "28"
-    ],
-    [
-     "Ramipril 2.5mg tablets",
-     "28"
-    ],
-    [
-     "Ramipril 5mg tablets",
-     "28"
-    ],
-    [
-     "Rivastigmine 1.5mg capsules",
-     "28"
-    ],
-    [
-     "Rivastigmine 3mg capsules",
-     "28"
-    ],
-    [
-     "Rivastigmine 4.5mg capsules",
-     "28"
-    ],
-    [
-     "Rivastigmine 6mg capsules",
-     "28"
-    ],
-    [
-     "Sildenafil 25mg tablets",
-     "4"
-    ],
-    [
-     "Simvastatin 40mg tablets",
-     "28"
-    ],
-    [
-     "Sotalol 40mg tablets",
-     "28"
-    ],
-    [
-     "Sumatriptan 50mg tablets",
-     "6"
-    ],
-    [
-     "Travoprost 40micrograms/ml eye drops",
-     "2.5"
-    ],
-    [
-     "Venlafaxine 37.5mg tablets",
-     "56"
-    ],
-    [
-     "Venlafaxine 75mg tablets",
-     "56"
-    ],
-    [
-     "Warfarin 1mg tablets",
-     "28"
-    ],
-    [
-     "Aciclovir 200mg tablets",
-     "25"
-    ],
-    [
-     "Amitriptyline 50mg tablets",
-     "28"
-    ],
-    [
-     "Apixaban 2.5mg tablets",
-     "60"
-    ],
-    [
-     "Apixaban 5mg tablets",
-     "56"
-    ],
-    [
-     "Betahistine 16mg tablets",
-     "84"
-    ],
-    [
-     "Bicalutamide 50mg tablets",
-     "28"
-    ],
-    [
-     "Carbamazepine 100mg tablets",
-     "84"
-    ],
-    [
-     "Carbamazepine 200mg tablets",
-     "84"
-    ],
-    [
-     "Carbocisteine 375mg capsules",
-     "120"
-    ],
-    [
-     "Cefalexin 500mg tablets",
-     "21"
-    ],
-    [
-     "Clarithromycin 250mg/5ml oral suspension",
-     "70"
-    ],
-    [
-     "Clarithromycin 500mg tablets",
-     "14"
-    ],
-    [
-     "Co-amoxiclav 500mg/125mg tablets",
-     "21"
-    ],
-    [
-     "Cyclizine 50mg tablets",
-     "100"
-    ],
-    [
-     "Digoxin 250microgram tablets",
-     "28"
-    ],
-    [
-     "Doxazosin 4mg tablets",
-     "28"
-    ],
-    [
-     "Duloxetine 30mg gastro-resistant capsules",
-     "28"
-    ],
-    [
-     "Duloxetine 60mg gastro-resistant capsules",
-     "28"
-    ],
-    [
-     "Eplerenone 25mg tablets",
-     "28"
-    ],
-    [
-     "Esomeprazole 20mg gastro-resistant capsules",
-     "28"
-    ],
-    [
-     "Esomeprazole 40mg gastro-resistant tablets",
-     "28"
-    ],
-    [
-     "Fexofenadine 120mg tablets",
-     "30"
-    ],
-    [
-     "Fexofenadine 180mg tablets",
-     "30"
-    ],
-    [
-     "Lactulose 3.1-3.7g/5ml oral solution",
-     "500"
-    ],
-    [
-     "Lamotrigine 100mg tablets",
-     "56"
-    ],
-    [
-     "Lamotrigine 200mg tablets",
-     "56"
-    ],
-    [
-     "Lamotrigine 25mg tablets",
-     "56"
-    ],
-    [
-     "Lamotrigine 50mg tablets",
-     "56"
-    ],
-    [
-     "Lercanidipine 10mg tablets",
-     "28"
-    ],
-    [
-     "Levetiracetam 250mg tablets",
-     "60"
-    ],
-    [
-     "Metformin 500mg modified-release tablets",
-     "56"
-    ],
-    [
-     "Mirtazapine 15mg tablets",
-     "28"
-    ],
-    [
-     "Mirtazapine 30mg tablets",
-     "28"
-    ],
-    [
-     "Mirtazapine 45mg tablets",
-     "28"
-    ],
-    [
-     "Oxybutynin 5mg tablets",
-     "56"
-    ],
-    [
-     "Oxytetracycline 250mg tablets",
-     "28"
-    ],
-    [
-     "Phenoxymethylpenicillin 125mg/5ml oral solution",
-     "100"
-    ],
-    [
-     "Phenoxymethylpenicillin 125mg/5ml oral solution sugar free",
-     "100"
-    ],
-    [
-     "Phenoxymethylpenicillin 250mg/5ml oral solution",
-     "100"
-    ],
-    [
-     "Phenoxymethylpenicillin 250mg/5ml oral solution sugar free",
-     "100"
-    ],
-    [
-     "Propantheline bromide 15mg tablets",
-     "112"
-    ],
-    [
-     "Risperidone 500microgram orodispersible tablets sugar free",
-     "28"
-    ],
-    [
-     "Rivaroxaban 20mg tablets",
-     "28"
-    ],
-    [
-     "Senna 7.5mg tablets",
-     "60"
-    ],
-    [
-     "Sildenafil 100mg tablets",
-     "4"
-    ],
-    [
-     "Sotalol 80mg tablets",
-     "28"
-    ],
-    [
-     "Warfarin 3mg tablets",
-     "28"
-    ],
-    [
-     "Aspirin 75mg dispersible tablets",
-     "28"
-    ],
-    [
-     "Aspirin 75mg dispersible tablets",
-     "100"
-    ],
-    [
-     "Budesonide 1mg/2ml nebuliser liquid unit dose vials",
-     "20"
-    ],
-    [
-     "Cefalexin 250mg capsules",
-     "28"
-    ],
-    [
-     "Clobazam 10mg tablets",
-     "30"
-    ],
-    [
-     "Dapagliflozin 10mg tablets",
-     "28"
-    ],
-    [
-     "Desmopressin 120microgram sublingual tablets sugar free",
-     "30"
-    ],
-    [
-     "Dronedarone 400mg tablets",
-     "20"
-    ],
-    [
-     "Esomeprazole 40mg gastro-resistant capsules",
-     "28"
-    ],
-    [
-     "Fluoxetine 60mg capsules",
-     "30"
-    ],
-    [
-     "Gliclazide 40mg tablets",
-     "28"
-    ],
-    [
-     "Glimepiride 1mg tablets",
-     "30"
-    ],
-    [
-     "Glimepiride 2mg tablets",
-     "30"
-    ],
-    [
-     "Glimepiride 3mg tablets",
-     "30"
-    ],
-    [
-     "Glimepiride 4mg tablets",
-     "30"
-    ],
-    [
-     "Isotretinoin 20mg capsules",
-     "30"
-    ],
-    [
-     "Memantine 10mg/ml oral solution sugar free",
-     "50"
-    ],
-    [
-     "Mometasone 50micrograms/dose nasal spray",
-     "140"
-    ],
-    [
-     "Montelukast 10mg tablets",
-     "28"
-    ],
-    [
-     "Nizatidine 150mg capsules",
-     "30"
-    ],
-    [
-     "Orlistat 120mg capsules",
-     "84"
-    ],
-    [
-     "Pericyazine 2.5mg tablets",
-     "84"
-    ],
-    [
-     "Perindopril erbumine 2mg tablets",
-     "30"
-    ],
-    [
-     "Perindopril erbumine 4mg tablets",
-     "30"
-    ],
-    [
-     "Perindopril erbumine 8mg tablets",
-     "30"
-    ],
-    [
-     "Prasugrel 5mg tablets",
-     "28"
-    ],
-    [
-     "Pregabalin 300mg capsules",
-     "56"
-    ],
-    [
-     "Pregabalin 50mg capsules",
-     "84"
-    ],
-    [
-     "Propranolol 50mg/5ml oral solution sugar free",
-     "150"
-    ],
-    [
-     "Propranolol 80mg modified-release capsules",
-     "28"
-    ],
-    [
-     "Rabeprazole 20mg gastro-resistant tablets",
-     "28"
-    ],
-    [
-     "Riluzole 50mg tablets",
-     "56"
-    ],
-    [
-     "Sildenafil 50mg tablets",
-     "4"
-    ],
-    [
-     "Simvastatin 20mg tablets",
-     "28"
-    ],
-    [
-     "Venlafaxine 150mg modified-release capsules",
-     "28"
-    ],
-    [
-     "Zolmitriptan 2.5mg orodispersible tablets sugar free",
-     "6"
-    ],
-    [
-     "Alfacalcidol 250nanogram capsules",
-     "30"
-    ],
-    [
-     "Ranolazine 500mg modified-release tablets",
-     "60"
-    ],
-    [
-     "Ranolazine 750mg modified-release tablets",
-     "60"
-    ]
+   "updates": [
+    {
+     "ord": 0,
+     "url": "ro-october",
+     "date": "2026-10-05",
+     "lines": [
+      [
+       "Allopurinol 100mg tablets",
+       "28",
+       "£0.86"
+      ],
+      [
+       "Allopurinol 300mg tablets",
+       "28",
+       "£0.95"
+      ],
+      [
+       "Amoxicillin 125mg/5ml oral suspension",
+       "100",
+       "£1.39"
+      ],
+      [
+       "Venlafaxine 75mg modified-release capsules",
+       "28",
+       "£2.59"
+      ]
+     ]
+    },
+    {
+     "ord": 1,
+     "url": "october-1st",
+     "date": "2026-10-15",
+     "lines": [
+      [
+       "Alfacalcidol 500nanogram capsules",
+       "30",
+       "£3.52"
+      ],
+      [
+       "Azathioprine 50mg tablets",
+       "56",
+       "£2.15"
+      ],
+      [
+       "Chloramphenicol 1% eye ointment",
+       "4",
+       "£3.96"
+      ],
+      [
+       "Chlorpromazine 25mg tablets",
+       "28",
+       "£42.00"
+      ],
+      [
+       "Chlorpromazine 50mg tablets",
+       "28",
+       "£42.95"
+      ],
+      [
+       "Co-trimoxazole 80mg/400mg tablets",
+       "28",
+       "£2.39"
+      ],
+      [
+       "Digoxin 125microgram tablets",
+       "28",
+       "£4.12"
+      ],
+      [
+       "Dipyridamole 200mg modified-release capsules",
+       "60",
+       "£38.06"
+      ],
+      [
+       "Esomeprazole 20mg gastro-resistant tablets",
+       "28",
+       "£4.50"
+      ],
+      [
+       "Famotidine 20mg tablets",
+       "28",
+       "£1.92"
+      ],
+      [
+       "Famotidine 40mg tablets",
+       "28",
+       "£2.95"
+      ],
+      [
+       "Fenofibrate micronised 200mg capsules",
+       "28",
+       "£7.50"
+      ],
+      [
+       "Fesoterodine 8mg modified-release tablets",
+       "28",
+       "£8.95"
+      ],
+      [
+       "Fluticasone 400microgram/unit dose nasal drops",
+       "30",
+       "£25.00"
+      ],
+      [
+       "Labetalol 100mg tablets",
+       "56",
+       "£13.95"
+      ],
+      [
+       "Lacidipine 2mg tablets",
+       "28",
+       "£3.18"
+      ],
+      [
+       "Lacidipine 4mg tablets",
+       "28",
+       "£4.03"
+      ],
+      [
+       "Lacosamide 100mg tablets",
+       "56",
+       "£4.00"
+      ],
+      [
+       "Lacosamide 200mg tablets",
+       "56",
+       "£4.90"
+      ],
+      [
+       "Meloxicam 15mg tablets",
+       "30",
+       "£3.63"
+      ],
+      [
+       "Meloxicam 7.5mg tablets",
+       "30",
+       "£2.27"
+      ],
+      [
+       "Mirtazapine 15mg orodispersible tablets",
+       "30",
+       "£2.74"
+      ],
+      [
+       "Nicorandil 10mg tablets",
+       "60",
+       "£2.25"
+      ],
+      [
+       "Nicorandil 20mg tablets",
+       "60",
+       "£3.19"
+      ],
+      [
+       "Nifedipine 10mg capsules",
+       "90",
+       "£83.50"
+      ],
+      [
+       "Nifedipine 5mg capsules",
+       "90",
+       "£66.95"
+      ],
+      [
+       "Progesterone micronised 100mg capsules",
+       "30",
+       "£3.74"
+      ],
+      [
+       "Quinine sulfate 300mg tablets",
+       "28",
+       "£3.25"
+      ],
+      [
+       "Sumatriptan 100mg tablets",
+       "6",
+       "£2.45"
+      ],
+      [
+       "Tamsulosin 400microgram / Dutasteride 500microgram capsules",
+       "30",
+       "£5.81"
+      ],
+      [
+       "Allopurinol 100mg tablets",
+       "28",
+       "£0.86"
+      ],
+      [
+       "Allopurinol 300mg tablets",
+       "28",
+       "£0.95"
+      ],
+      [
+       "Amoxicillin 125mg/5ml oral suspension",
+       "100",
+       "£1.39"
+      ],
+      [
+       "Venlafaxine 75mg modified-release capsules",
+       "28",
+       "£2.59"
+      ]
+     ]
+    },
+    {
+     "ord": 2,
+     "url": "october-2nd",
+     "date": "2026-10-16",
+     "lines": [
+      [
+       "Acamprosate 333mg gastro-resistant tablets",
+       "168",
+       "£51.45"
+      ],
+      [
+       "Chloramphenicol 0.5% eye drops",
+       "10",
+       "£3.99"
+      ],
+      [
+       "Co-codamol 8mg/500mg capsules",
+       "100",
+       "£24.50"
+      ],
+      [
+       "Co-codamol 8mg/500mg capsules",
+       "32",
+       "£7.84"
+      ],
+      [
+       "Dexamfetamine 5mg tablets",
+       "28",
+       "£21.17"
+      ],
+      [
+       "Diclofenac 100mg suppositories",
+       "10",
+       "£3.47"
+      ],
+      [
+       "Digoxin 62.5microgram tablets",
+       "28",
+       "£4.46"
+      ],
+      [
+       "Fluoxetine 20mg capsules",
+       "30",
+       "£2.34"
+      ],
+      [
+       "Gabapentin 50mg/ml oral solution sugar free",
+       "150",
+       "£17.60"
+      ],
+      [
+       "Levothyroxine sodium 25microgram tablets",
+       "28",
+       "£2.95"
+      ],
+      [
+       "Loratadine 5mg/5ml oral solution",
+       "100",
+       "£5.95"
+      ],
+      [
+       "Lymecycline 408mg capsules",
+       "28",
+       "£9.00"
+      ],
+      [
+       "Lymecycline 408mg capsules",
+       "56",
+       "£18.00"
+      ],
+      [
+       "Metoclopramide 10mg tablets",
+       "28",
+       "£0.99"
+      ],
+      [
+       "Mirtazapine 30mg orodispersible tablets",
+       "30",
+       "£2.21"
+      ],
+      [
+       "Morphine sulfate 10mg/1ml solution for injection ampoules",
+       "10",
+       "£3.40"
+      ],
+      [
+       "Naratriptan 2.5mg tablets",
+       "6",
+       "£5.10"
+      ],
+      [
+       "Naratriptan 2.5mg tablets",
+       "12",
+       "£10.20"
+      ],
+      [
+       "Olopatadine 1mg/ml eye drops",
+       "5",
+       "£4.60"
+      ],
+      [
+       "Phenobarbital 60mg tablets",
+       "28",
+       "£4.38"
+      ],
+      [
+       "Quetiapine 25mg tablets",
+       "60",
+       "£2.50"
+      ],
+      [
+       "Tamsulosin 400microgram modified-release capsules",
+       "30",
+       "£1.39"
+      ],
+      [
+       "Ticagrelor 60mg tablets",
+       "56",
+       "£3.80"
+      ],
+      [
+       "Ticagrelor 90mg tablets",
+       "56",
+       "£3.99"
+      ]
+     ]
+    },
+    {
+     "ord": 3,
+     "url": "october-3rd",
+     "date": "2026-10-20",
+     "lines": [
+      [
+       "Aceclofenac 100mg tablets",
+       "60",
+       "£10.50"
+      ],
+      [
+       "Amoxicillin 250mg/5ml oral suspension",
+       "100",
+       "£2.09"
+      ],
+      [
+       "Atorvastatin 40mg tablets",
+       "28",
+       "£1.15"
+      ],
+      [
+       "Candesartan 32mg tablets",
+       "28",
+       "£1.94"
+      ],
+      [
+       "Clotrimazole 500mg pessary and Clotrimazole 2% cream",
+       "1",
+       "£10.76"
+      ],
+      [
+       "Co-amilofruse 2.5mg/20mg tablets",
+       "28",
+       "£4.25"
+      ],
+      [
+       "Codeine 15mg tablets",
+       "28",
+       "£1.47"
+      ],
+      [
+       "Codeine 15mg tablets",
+       "100",
+       "£5.25"
+      ],
+      [
+       "Cyanocobalamin 50microgram tablets",
+       "50",
+       "£5.99"
+      ],
+      [
+       "Dabigatran etexilate 150mg capsules",
+       "60",
+       "£5.50"
+      ],
+      [
+       "Fluoxetine 20mg/5ml oral solution",
+       "70",
+       "£20.89"
+      ],
+      [
+       "Lansoprazole 15mg orodispersible tablets",
+       "28",
+       "£4.50"
+      ],
+      [
+       "Lansoprazole 30mg orodispersible tablets",
+       "28",
+       "£12.96"
+      ],
+      [
+       "Levothyroxine sodium 75microgram tablets",
+       "28",
+       "£2.08"
+      ],
+      [
+       "Mirtazapine 45mg orodispersible tablets",
+       "30",
+       "£2.81"
+      ],
+      [
+       "Modafinil 100mg tablets",
+       "30",
+       "£2.68"
+      ],
+      [
+       "Mometasone 0.1% cream",
+       "100",
+       "£13.11"
+      ],
+      [
+       "Nortriptyline 10mg tablets",
+       "100",
+       "£17.99"
+      ],
+      [
+       "Nortriptyline 25mg tablets",
+       "100",
+       "£16.49"
+      ],
+      [
+       "Oxybutynin 5mg modified-release tablets",
+       "28",
+       "£25.25"
+      ],
+      [
+       "Ramipril 2.5mg capsules",
+       "28",
+       "£3.95"
+      ],
+      [
+       "Ramipril 5mg capsules",
+       "28",
+       "£4.30"
+      ],
+      [
+       "Tamoxifen 20mg tablets",
+       "30",
+       "£3.51"
+      ]
+     ]
+    },
+    {
+     "ord": 4,
+     "url": "october-4th",
+     "date": "2026-10-23",
+     "lines": [
+      [
+       "Aciclovir 400mg tablets",
+       "56",
+       "£4.00"
+      ],
+      [
+       "Alendronic acid 70mg tablets",
+       "4",
+       "£4.69"
+      ],
+      [
+       "Amitriptyline 10mg tablets",
+       "28",
+       "£0.70"
+      ],
+      [
+       "Amoxicillin 250mg capsules",
+       "15",
+       "£1.42"
+      ],
+      [
+       "Amoxicillin 250mg capsules",
+       "21",
+       "£1.98"
+      ],
+      [
+       "Amoxicillin 250mg/5ml oral suspension sugar free",
+       "100",
+       "£1.84"
+      ],
+      [
+       "Amoxicillin 500mg capsules",
+       "15",
+       "£1.21"
+      ],
+      [
+       "Amoxicillin 500mg capsules",
+       "21",
+       "£1.70"
+      ],
+      [
+       "Aripiprazole 10mg tablets",
+       "28",
+       "£1.99"
+      ],
+      [
+       "Ascorbic acid 500mg tablets",
+       "28",
+       "£59.77"
+      ],
+      [
+       "Atorvastatin 30mg tablets",
+       "28",
+       "£6.17"
+      ],
+      [
+       "Atorvastatin 60mg tablets",
+       "28",
+       "£5.69"
+      ],
+      [
+       "Azelastine 0.05% eye drops",
+       "8",
+       "£7.75"
+      ],
+      [
+       "Bendroflumethiazide 2.5mg tablets",
+       "28",
+       "£0.81"
+      ],
+      [
+       "Bicalutamide 150mg tablets",
+       "28",
+       "£5.94"
+      ],
+      [
+       "Bisoprolol 3.75mg tablets",
+       "28",
+       "£1.08"
+      ],
+      [
+       "Bisoprolol 7.5mg tablets",
+       "28",
+       "£0.97"
+      ],
+      [
+       "Candesartan 2mg tablets",
+       "7",
+       "£2.14"
+      ],
+      [
+       "Candesartan 4mg tablets",
+       "7",
+       "£1.58"
+      ],
+      [
+       "Cefalexin 500mg capsules",
+       "21",
+       "£4.64"
+      ],
+      [
+       "Clarithromycin 125mg/5ml oral suspension",
+       "70",
+       "£15.69"
+      ],
+      [
+       "Clarithromycin 250mg tablets",
+       "14",
+       "£1.68"
+      ],
+      [
+       "Codeine 30mg tablets",
+       "28",
+       "£1.32"
+      ],
+      [
+       "Codeine 30mg tablets",
+       "100",
+       "£4.71"
+      ],
+      [
+       "Desogestrel 75microgram tablets",
+       "84",
+       "£2.06"
+      ],
+      [
+       "Estriol 0.01% vaginal cream with applicator",
+       "1",
+       "£47.69"
+      ],
+      [
+       "Ezetimibe 10mg tablets",
+       "28",
+       "£1.30"
+      ],
+      [
+       "Fesoterodine 4mg modified-release tablets",
+       "28",
+       "£8.22"
+      ],
+      [
+       "Flucloxacillin 125mg/5ml oral solution",
+       "100",
+       "£2.57"
+      ],
+      [
+       "Flucloxacillin 250mg capsules",
+       "28",
+       "£3.12"
+      ],
+      [
+       "Flucloxacillin 250mg/5ml oral solution",
+       "100",
+       "£16.05"
+      ],
+      [
+       "Flucloxacillin 250mg/5ml oral solution sugar free",
+       "100",
+       "£12.50"
+      ],
+      [
+       "Flucloxacillin 500mg capsules",
+       "28",
+       "£5.42"
+      ],
+      [
+       "Fluoxetine 40mg capsules",
+       "30",
+       "£1.92"
+      ],
+      [
+       "Gliclazide 80mg tablets",
+       "28",
+       "£0.91"
+      ],
+      [
+       "Indapamide 2.5mg tablets",
+       "28",
+       "£3.01"
+      ],
+      [
+       "Itraconazole 100mg capsules",
+       "15",
+       "£25.38"
+      ],
+      [
+       "Lercanidipine 20mg tablets",
+       "28",
+       "£2.61"
+      ],
+      [
+       "Levetiracetam 100mg/ml oral solution sugar free",
+       "300",
+       "£6.95"
+      ],
+      [
+       "Levetiracetam 1g tablets",
+       "60",
+       "£4.30"
+      ],
+      [
+       "Levetiracetam 500mg tablets",
+       "60",
+       "£4.23"
+      ],
+      [
+       "Levetiracetam 750mg tablets",
+       "60",
+       "£5.74"
+      ],
+      [
+       "Levomepromazine 25mg/1ml solution for injection ampoules",
+       "10",
+       "£26.64"
+      ],
+      [
+       "Levothyroxine sodium 100microgram tablets",
+       "28",
+       "£3.29"
+      ],
+      [
+       "Levothyroxine sodium 50microgram tablets",
+       "28",
+       "£2.88"
+      ],
+      [
+       "Lisinopril 10mg / Hydrochlorothiazide 12.5mg tablets",
+       "28",
+       "£10.45"
+      ],
+      [
+       "Lisinopril 20mg / Hydrochlorothiazide 12.5mg tablets",
+       "28",
+       "£10.50"
+      ],
+      [
+       "Lofepramine 70mg tablets",
+       "56",
+       "£27.49"
+      ],
+      [
+       "Metformin 1g modified-release tablets",
+       "56",
+       "£2.82"
+      ],
+      [
+       "Mometasone 0.1% cream",
+       "30",
+       "£3.91"
+      ],
+      [
+       "Oxycodone 5mg/5ml oral solution sugar free",
+       "250",
+       "£8.65"
+      ],
+      [
+       "Paracetamol 500mg effervescent tablets",
+       "100",
+       "£6.87"
+      ],
+      [
+       "Phenobarbital 30mg tablets",
+       "28",
+       "£4.59"
+      ],
+      [
+       "Phenoxymethylpenicillin 250mg tablets",
+       "28",
+       "£1.68"
+      ],
+      [
+       "Prasugrel 10mg tablets",
+       "28",
+       "£3.25"
+      ],
+      [
+       "Pravastatin 40mg tablets",
+       "28",
+       "£1.58"
+      ],
+      [
+       "Prednisolone 5mg tablets",
+       "28",
+       "£0.95"
+      ],
+      [
+       "Prochlorperazine 3mg buccal tablets",
+       "50",
+       "£18.84"
+      ],
+      [
+       "Promethazine hydrochloride 10mg tablets",
+       "56",
+       "£3.45"
+      ],
+      [
+       "Promethazine hydrochloride 25mg tablets",
+       "56",
+       "£18.99"
+      ],
+      [
+       "Ramipril 1.25mg capsules",
+       "28",
+       "£4.40"
+      ],
+      [
+       "Ramipril 1.25mg tablets",
+       "28",
+       "£4.40"
+      ],
+      [
+       "Ramipril 10mg capsules",
+       "28",
+       "£5.80"
+      ],
+      [
+       "Ramipril 10mg tablets",
+       "28",
+       "£7.72"
+      ],
+      [
+       "Ramipril 2.5mg tablets",
+       "28",
+       "£3.94"
+      ],
+      [
+       "Ramipril 5mg tablets",
+       "28",
+       "£3.55"
+      ],
+      [
+       "Rivastigmine 1.5mg capsules",
+       "28",
+       "£6.47"
+      ],
+      [
+       "Rivastigmine 3mg capsules",
+       "28",
+       "£8.38"
+      ],
+      [
+       "Rivastigmine 4.5mg capsules",
+       "28",
+       "£7.27"
+      ],
+      [
+       "Rivastigmine 6mg capsules",
+       "28",
+       "£7.45"
+      ],
+      [
+       "Sildenafil 25mg tablets",
+       "4",
+       "£1.19"
+      ],
+      [
+       "Simvastatin 40mg tablets",
+       "28",
+       "£1.28"
+      ],
+      [
+       "Sotalol 40mg tablets",
+       "28",
+       "£7.10"
+      ],
+      [
+       "Sumatriptan 50mg tablets",
+       "6",
+       "£7.21"
+      ],
+      [
+       "Travoprost 40micrograms/ml eye drops",
+       "2.5",
+       "£3.49"
+      ],
+      [
+       "Venlafaxine 37.5mg tablets",
+       "56",
+       "£8.71"
+      ],
+      [
+       "Venlafaxine 75mg tablets",
+       "56",
+       "£15.58"
+      ],
+      [
+       "Warfarin 1mg tablets",
+       "28",
+       "£1.50"
+      ]
+     ]
+    },
+    {
+     "ord": 5,
+     "url": "october-5th",
+     "date": "2026-10-29",
+     "lines": [
+      [
+       "Aciclovir 200mg tablets",
+       "25",
+       "£1.09"
+      ],
+      [
+       "Amitriptyline 50mg tablets",
+       "28",
+       "£0.90"
+      ],
+      [
+       "Amoxicillin 125mg/5ml oral suspension",
+       "100",
+       "£1.52"
+      ],
+      [
+       "Apixaban 2.5mg tablets",
+       "60",
+       "£2.73"
+      ],
+      [
+       "Apixaban 5mg tablets",
+       "56",
+       "£3.90"
+      ],
+      [
+       "Betahistine 16mg tablets",
+       "84",
+       "£1.69"
+      ],
+      [
+       "Bicalutamide 50mg tablets",
+       "28",
+       "£9.24"
+      ],
+      [
+       "Carbamazepine 100mg tablets",
+       "84",
+       "£3.09"
+      ],
+      [
+       "Carbamazepine 200mg tablets",
+       "84",
+       "£5.55"
+      ],
+      [
+       "Carbocisteine 375mg capsules",
+       "120",
+       "£3.50"
+      ],
+      [
+       "Cefalexin 500mg tablets",
+       "21",
+       "£3.45"
+      ],
+      [
+       "Clarithromycin 250mg/5ml oral suspension",
+       "70",
+       "£26.30"
+      ],
+      [
+       "Clarithromycin 500mg tablets",
+       "14",
+       "£2.91"
+      ],
+      [
+       "Co-amoxiclav 500mg/125mg tablets",
+       "21",
+       "£2.43"
+      ],
+      [
+       "Cyclizine 50mg tablets",
+       "100",
+       "£3.34"
+      ],
+      [
+       "Digoxin 250microgram tablets",
+       "28",
+       "£2.24"
+      ],
+      [
+       "Doxazosin 4mg tablets",
+       "28",
+       "£1.60"
+      ],
+      [
+       "Duloxetine 30mg gastro-resistant capsules",
+       "28",
+       "£2.48"
+      ],
+      [
+       "Duloxetine 60mg gastro-resistant capsules",
+       "28",
+       "£3.07"
+      ],
+      [
+       "Eplerenone 25mg tablets",
+       "28",
+       "£2.35"
+      ],
+      [
+       "Esomeprazole 20mg gastro-resistant capsules",
+       "28",
+       "£2.08"
+      ],
+      [
+       "Esomeprazole 40mg gastro-resistant tablets",
+       "28",
+       "£3.53"
+      ],
+      [
+       "Fexofenadine 120mg tablets",
+       "30",
+       "£1.58"
+      ],
+      [
+       "Fexofenadine 180mg tablets",
+       "30",
+       "£2.75"
+      ],
+      [
+       "Lactulose 3.1-3.7g/5ml oral solution",
+       "500",
+       "£4.04"
+      ],
+      [
+       "Lamotrigine 100mg tablets",
+       "56",
+       "£4.22"
+      ],
+      [
+       "Lamotrigine 200mg tablets",
+       "56",
+       "£6.48"
+      ],
+      [
+       "Lamotrigine 25mg tablets",
+       "56",
+       "£2.05"
+      ],
+      [
+       "Lamotrigine 50mg tablets",
+       "56",
+       "£3.55"
+      ],
+      [
+       "Lercanidipine 10mg tablets",
+       "28",
+       "£1.59"
+      ],
+      [
+       "Levetiracetam 250mg tablets",
+       "60",
+       "£7.97"
+      ],
+      [
+       "Metformin 500mg modified-release tablets",
+       "56",
+       "£1.91"
+      ],
+      [
+       "Mirtazapine 15mg tablets",
+       "28",
+       "£1.32"
+      ],
+      [
+       "Mirtazapine 30mg tablets",
+       "28",
+       "£1.39"
+      ],
+      [
+       "Mirtazapine 45mg tablets",
+       "28",
+       "£1.56"
+      ],
+      [
+       "Oxybutynin 5mg tablets",
+       "56",
+       "£8.55"
+      ],
+      [
+       "Oxytetracycline 250mg tablets",
+       "28",
+       "£53.94"
+      ],
+      [
+       "Phenoxymethylpenicillin 125mg/5ml oral solution",
+       "100",
+       "£1.81"
+      ],
+      [
+       "Phenoxymethylpenicillin 125mg/5ml oral solution sugar free",
+       "100",
+       "£2.49"
+      ],
+      [
+       "Phenoxymethylpenicillin 250mg/5ml oral solution",
+       "100",
+       "£5.25"
+      ],
+      [
+       "Phenoxymethylpenicillin 250mg/5ml oral solution sugar free",
+       "100",
+       "£2.30"
+      ],
+      [
+       "Propantheline bromide 15mg tablets",
+       "112",
+       "£109.89"
+      ],
+      [
+       "Risperidone 500microgram orodispersible tablets sugar free",
+       "28",
+       "£21.99"
+      ],
+      [
+       "Rivaroxaban 20mg tablets",
+       "28",
+       "£1.13"
+      ],
+      [
+       "Senna 7.5mg tablets",
+       "60",
+       "£1.25"
+      ],
+      [
+       "Sildenafil 100mg tablets",
+       "4",
+       "£1.31"
+      ],
+      [
+       "Sotalol 80mg tablets",
+       "28",
+       "£12.00"
+      ],
+      [
+       "Warfarin 3mg tablets",
+       "28",
+       "£0.98"
+      ]
+     ]
+    },
+    {
+     "ord": 6,
+     "url": "october-6th",
+     "date": "2026-11-03",
+     "lines": [
+      [
+       "Aciclovir 200mg tablets",
+       "25",
+       "£1.35"
+      ],
+      [
+       "Alfacalcidol 250nanogram capsules",
+       "30",
+       "£2.45"
+      ],
+      [
+       "Aspirin 75mg dispersible tablets",
+       "28",
+       "£2.60"
+      ],
+      [
+       "Aspirin 75mg dispersible tablets",
+       "100",
+       "£9.29"
+      ],
+      [
+       "Budesonide 1mg/2ml nebuliser liquid unit dose vials",
+       "20",
+       "£19.86"
+      ],
+      [
+       "Cefalexin 250mg capsules",
+       "28",
+       "£3.28"
+      ],
+      [
+       "Clobazam 10mg tablets",
+       "30",
+       "£5.55"
+      ],
+      [
+       "Co-amoxiclav 500mg/125mg tablets",
+       "21",
+       "£3.59"
+      ],
+      [
+       "Dapagliflozin 10mg tablets",
+       "28",
+       "£4.78"
+      ],
+      [
+       "Desmopressin 120microgram sublingual tablets sugar free",
+       "30",
+       "£13.68"
+      ],
+      [
+       "Dronedarone 400mg tablets",
+       "20",
+       "£17.41"
+      ],
+      [
+       "Duloxetine 30mg gastro-resistant capsules",
+       "28",
+       "£3.03"
+      ],
+      [
+       "Esomeprazole 40mg gastro-resistant capsules",
+       "28",
+       "£3.33"
+      ],
+      [
+       "Fluoxetine 60mg capsules",
+       "30",
+       "£3.37"
+      ],
+      [
+       "Gliclazide 40mg tablets",
+       "28",
+       "£1.30"
+      ],
+      [
+       "Gliclazide 80mg tablets",
+       "28",
+       "£1.04"
+      ],
+      [
+       "Glimepiride 1mg tablets",
+       "30",
+       "£1.21"
+      ],
+      [
+       "Glimepiride 2mg tablets",
+       "30",
+       "£2.17"
+      ],
+      [
+       "Glimepiride 3mg tablets",
+       "30",
+       "£3.25"
+      ],
+      [
+       "Glimepiride 4mg tablets",
+       "30",
+       "£2.91"
+      ],
+      [
+       "Isotretinoin 20mg capsules",
+       "30",
+       "£43.91"
+      ],
+      [
+       "Memantine 10mg/ml oral solution sugar free",
+       "50",
+       "£7.83"
+      ],
+      [
+       "Metformin 500mg modified-release tablets",
+       "56",
+       "£2.04"
+      ],
+      [
+       "Mometasone 50micrograms/dose nasal spray",
+       "140",
+       "£2.55"
+      ],
+      [
+       "Montelukast 10mg tablets",
+       "28",
+       "£0.98"
+      ],
+      [
+       "Nizatidine 150mg capsules",
+       "30",
+       "£87.41"
+      ],
+      [
+       "Orlistat 120mg capsules",
+       "84",
+       "£15.85"
+      ],
+      [
+       "Pericyazine 2.5mg tablets",
+       "84",
+       "£55.03"
+      ],
+      [
+       "Perindopril erbumine 2mg tablets",
+       "30",
+       "£2.49"
+      ],
+      [
+       "Perindopril erbumine 4mg tablets",
+       "30",
+       "£5.04"
+      ],
+      [
+       "Perindopril erbumine 8mg tablets",
+       "30",
+       "£8.50"
+      ],
+      [
+       "Phenoxymethylpenicillin 125mg/5ml oral solution",
+       "100",
+       "£3.94"
+      ],
+      [
+       "Phenoxymethylpenicillin 250mg tablets",
+       "28",
+       "£2.71"
+      ],
+      [
+       "Prasugrel 5mg tablets",
+       "28",
+       "£24.73"
+      ],
+      [
+       "Pregabalin 300mg capsules",
+       "56",
+       "£2.85"
+      ],
+      [
+       "Pregabalin 50mg capsules",
+       "84",
+       "£2.00"
+      ],
+      [
+       "Propranolol 50mg/5ml oral solution sugar free",
+       "150",
+       "£25.26"
+      ],
+      [
+       "Propranolol 80mg modified-release capsules",
+       "28",
+       "£67.48"
+      ],
+      [
+       "Rabeprazole 20mg gastro-resistant tablets",
+       "28",
+       "£5.54"
+      ],
+      [
+       "Ramipril 5mg tablets",
+       "28",
+       "£3.95"
+      ],
+      [
+       "Ranolazine 500mg modified-release tablets",
+       "60",
+       "£7.58"
+      ],
+      [
+       "Ranolazine 750mg modified-release tablets",
+       "60",
+       "£9.98"
+      ],
+      [
+       "Riluzole 50mg tablets",
+       "56",
+       "£238.17"
+      ],
+      [
+       "Sildenafil 50mg tablets",
+       "4",
+       "£0.77"
+      ],
+      [
+       "Simvastatin 20mg tablets",
+       "28",
+       "£1.00"
+      ],
+      [
+       "Venlafaxine 150mg modified-release capsules",
+       "28",
+       "£3.88"
+      ],
+      [
+       "Zolmitriptan 2.5mg orodispersible tablets sugar free",
+       "6",
+       "£7.30"
+      ]
+     ]
+    },
+    {
+     "ord": 9,
+     "url": "october-final",
+     "date": "2026-11-04",
+     "lines": [
+      [
+       "Flucloxacillin 125mg/5ml oral solution",
+       "100",
+       "£8.71"
+      ],
+      [
+       "Flucloxacillin 250mg capsules",
+       "28",
+       "£4.01"
+      ],
+      [
+       "Flucloxacillin 250mg/5ml oral solution",
+       "100",
+       "£18.80"
+      ],
+      [
+       "Flucloxacillin 250mg/5ml oral solution sugar free",
+       "100",
+       "£19.50"
+      ],
+      [
+       "Levetiracetam 100mg/ml oral solution sugar free",
+       "300",
+       "£14.96"
+      ],
+      [
+       "Levetiracetam 1g tablets",
+       "60",
+       "£8.57"
+      ],
+      [
+       "Levetiracetam 500mg tablets",
+       "60",
+       "£8.50"
+      ],
+      [
+       "Levetiracetam 750mg tablets",
+       "60",
+       "£7.45"
+      ],
+      [
+       "Levothyroxine sodium 25microgram tablets",
+       "28",
+       "£3.45"
+      ],
+      [
+       "Metformin 1g modified-release tablets",
+       "56",
+       "£3.11"
+      ],
+      [
+       "Promethazine hydrochloride 10mg tablets",
+       "56",
+       "£10.39"
+      ],
+      [
+       "Promethazine hydrochloride 25mg tablets",
+       "56",
+       "£19.99"
+      ],
+      [
+       "Ramipril 10mg capsules",
+       "28",
+       "£6.29"
+      ],
+      [
+       "Rivastigmine 3mg capsules",
+       "28",
+       "£23.75"
+      ],
+      [
+       "Rivastigmine 4.5mg capsules",
+       "28",
+       "£36.42"
+      ],
+      [
+       "Rivastigmine 6mg capsules",
+       "28",
+       "£20.00"
+      ]
+     ]
+    }
    ]
   },
   "2026-11": {
@@ -2347,6 +2792,1401 @@
        "Nortriptyline 50mg tablets",
        "30",
        "£73.50"
+      ]
+     ]
+    }
+   ]
+  },
+  "2026-09": {
+   "updates": [
+    {
+     "ord": 0,
+     "url": "ro-september",
+     "date": "2026-09-04",
+     "lines": [
+      [
+       "Alfacalcidol 500nanogram capsules",
+       "30",
+       "£3.52"
+      ],
+      [
+       "Chlordiazepoxide 5mg capsules",
+       "100",
+       "£85.45"
+      ],
+      [
+       "Dabigatran etexilate 150mg capsules",
+       "60",
+       "£5.29"
+      ],
+      [
+       "Dexamfetamine 5mg tablets",
+       "28",
+       "£21.17"
+      ],
+      [
+       "Erythromycin ethyl succinate 125mg/5ml oral suspension sugar free",
+       "100",
+       "£7.99"
+      ],
+      [
+       "Erythromycin ethyl succinate 250mg/5ml oral suspension",
+       "100",
+       "£12.20"
+      ],
+      [
+       "Erythromycin ethyl succinate 250mg/5ml oral suspension sugar free",
+       "100",
+       "£13.39"
+      ],
+      [
+       "Flucloxacillin 125mg/5ml oral solution",
+       "100",
+       "£2.25"
+      ],
+      [
+       "Modafinil 100mg tablets",
+       "30",
+       "£2.80"
+      ]
+     ]
+    },
+    {
+     "ord": 1,
+     "url": "september-1st",
+     "date": "2026-09-16",
+     "lines": [
+      [
+       "Aciclovir 400mg tablets",
+       "56",
+       "£3.61"
+      ],
+      [
+       "Amoxicillin 250mg/5ml oral suspension",
+       "100",
+       "£1.62"
+      ],
+      [
+       "Aspirin 75mg gastro-resistant tablets",
+       "28",
+       "£1.69"
+      ],
+      [
+       "Aspirin 75mg tablets",
+       "28",
+       "£1.45"
+      ],
+      [
+       "Azathioprine 50mg tablets",
+       "56",
+       "£2.25"
+      ],
+      [
+       "Bicalutamide 150mg tablets",
+       "28",
+       "£4.75"
+      ],
+      [
+       "Bicalutamide 50mg tablets",
+       "28",
+       "£2.75"
+      ],
+      [
+       "Bisoprolol 2.5mg tablets",
+       "28",
+       "£1.00"
+      ],
+      [
+       "Bisoprolol 3.75mg tablets",
+       "28",
+       "£1.24"
+      ],
+      [
+       "Bisoprolol 5mg tablets",
+       "28",
+       "£0.89"
+      ],
+      [
+       "Bisoprolol 7.5mg tablets",
+       "28",
+       "£0.98"
+      ],
+      [
+       "Candesartan 8mg tablets",
+       "28",
+       "£1.17"
+      ],
+      [
+       "Carvedilol 3.125mg tablets",
+       "28",
+       "£1.50"
+      ],
+      [
+       "Clomipramine 25mg capsules",
+       "28",
+       "£4.50"
+      ],
+      [
+       "Clotrimazole 500mg pessaries",
+       "1",
+       "£9.19"
+      ],
+      [
+       "Co-amilofruse 5mg/40mg tablets",
+       "28",
+       "£4.95"
+      ],
+      [
+       "Co-codamol 15mg/500mg tablets",
+       "100",
+       "£3.25"
+      ],
+      [
+       "Codeine 15mg tablets",
+       "28",
+       "£1.34"
+      ],
+      [
+       "Codeine 15mg tablets",
+       "100",
+       "£4.78"
+      ],
+      [
+       "Co-trimoxazole 80mg/400mg tablets",
+       "28",
+       "£2.50"
+      ],
+      [
+       "Digoxin 125microgram tablets",
+       "28",
+       "£4.10"
+      ],
+      [
+       "Digoxin 250microgram tablets",
+       "28",
+       "£1.48"
+      ],
+      [
+       "Digoxin 62.5microgram tablets",
+       "28",
+       "£4.27"
+      ],
+      [
+       "Erythromycin 250mg gastro-resistant tablets",
+       "28",
+       "£7.55"
+      ],
+      [
+       "Fenofibrate micronised 200mg capsules",
+       "28",
+       "£7.50"
+      ],
+      [
+       "Fesoterodine 4mg modified-release tablets",
+       "28",
+       "£9.35"
+      ],
+      [
+       "Fluoxetine 20mg/5ml oral solution",
+       "70",
+       "£10.78"
+      ],
+      [
+       "Fluoxetine 20mg/5ml oral solution sugar free",
+       "70",
+       "£12.95"
+      ],
+      [
+       "Folic acid 400microgram tablets",
+       "90",
+       "£9.29"
+      ],
+      [
+       "Haloperidol 1.5mg tablets",
+       "28",
+       "£3.85"
+      ],
+      [
+       "Hydrocortisone 1% cream",
+       "30",
+       "£3.09"
+      ],
+      [
+       "Hydrocortisone 1% cream",
+       "50",
+       "£5.29"
+      ],
+      [
+       "Hydroxychloroquine 200mg tablets",
+       "60",
+       "£3.98"
+      ],
+      [
+       "Indapamide 1.5mg modified-release tablets",
+       "30",
+       "£1.63"
+      ],
+      [
+       "Indometacin 25mg capsules",
+       "28",
+       "£12.69"
+      ],
+      [
+       "Labetalol 100mg tablets",
+       "56",
+       "£13.95"
+      ],
+      [
+       "Lacidipine 4mg tablets",
+       "28",
+       "£4.03"
+      ],
+      [
+       "Lacosamide 200mg tablets",
+       "56",
+       "£4.24"
+      ],
+      [
+       "Lamotrigine 100mg tablets",
+       "56",
+       "£2.34"
+      ],
+      [
+       "Lamotrigine 25mg tablets",
+       "56",
+       "£1.66"
+      ],
+      [
+       "Lansoprazole 15mg orodispersible tablets",
+       "28",
+       "£3.25"
+      ],
+      [
+       "Lansoprazole 30mg orodispersible tablets",
+       "28",
+       "£6.55"
+      ],
+      [
+       "Lofepramine 70mg tablets",
+       "56",
+       "£27.49"
+      ],
+      [
+       "Lymecycline 408mg capsules",
+       "28",
+       "£6.50"
+      ],
+      [
+       "Lymecycline 408mg capsules",
+       "56",
+       "£13.00"
+      ],
+      [
+       "Meloxicam 15mg tablets",
+       "30",
+       "£3.63"
+      ],
+      [
+       "Meloxicam 7.5mg tablets",
+       "30",
+       "£2.50"
+      ],
+      [
+       "Mirtazapine 15mg tablets",
+       "28",
+       "£1.14"
+      ],
+      [
+       "Mirtazapine 30mg tablets",
+       "28",
+       "£1.29"
+      ],
+      [
+       "Nicorandil 20mg tablets",
+       "60",
+       "£3.21"
+      ],
+      [
+       "Nifedipine 10mg capsules",
+       "90",
+       "£83.50"
+      ],
+      [
+       "Nifedipine 5mg capsules",
+       "90",
+       "£65.70"
+      ],
+      [
+       "Orlistat 120mg capsules",
+       "84",
+       "£14.44"
+      ],
+      [
+       "Oxybutynin 10mg modified-release tablets",
+       "28",
+       "£26.31"
+      ],
+      [
+       "Oxybutynin 2.5mg tablets",
+       "56",
+       "£4.00"
+      ],
+      [
+       "Oxybutynin 5mg tablets",
+       "56",
+       "£8.05"
+      ],
+      [
+       "Phenobarbital 30mg tablets",
+       "28",
+       "£3.28"
+      ],
+      [
+       "Pyridostigmine bromide 60mg tablets",
+       "200",
+       "£14.94"
+      ],
+      [
+       "Quinine sulfate 300mg tablets",
+       "28",
+       "£3.40"
+      ],
+      [
+       "Rabeprazole 10mg gastro-resistant tablets",
+       "28",
+       "£2.15"
+      ],
+      [
+       "Rabeprazole 20mg gastro-resistant tablets",
+       "28",
+       "£5.10"
+      ],
+      [
+       "Sotalol 80mg tablets",
+       "28",
+       "£4.52"
+      ],
+      [
+       "Sumatriptan 100mg tablets",
+       "6",
+       "£2.51"
+      ],
+      [
+       "Sumatriptan 50mg tablets",
+       "6",
+       "£10.36"
+      ],
+      [
+       "Venlafaxine 75mg tablets",
+       "56",
+       "£15.97"
+      ],
+      [
+       "Verapamil 40mg tablets",
+       "84",
+       "£1.70"
+      ],
+      [
+       "Warfarin 1mg tablets",
+       "28",
+       "£1.85"
+      ],
+      [
+       "Alfacalcidol 500nanogram capsules",
+       "30",
+       "£3.52"
+      ],
+      [
+       "Chlordiazepoxide 5mg capsules",
+       "100",
+       "£85.45"
+      ],
+      [
+       "Dabigatran etexilate 150mg capsules",
+       "60",
+       "£5.29"
+      ],
+      [
+       "Dexamfetamine 5mg tablets",
+       "28",
+       "£21.17"
+      ],
+      [
+       "Erythromycin ethyl succinate 125mg/5ml oral suspension sugar free",
+       "100",
+       "£7.99"
+      ],
+      [
+       "Erythromycin ethyl succinate 250mg/5ml oral suspension",
+       "100",
+       "£12.20"
+      ],
+      [
+       "Erythromycin ethyl succinate 250mg/5ml oral suspension sugar free",
+       "100",
+       "£13.39"
+      ],
+      [
+       "Flucloxacillin 125mg/5ml oral solution",
+       "100",
+       "£2.25"
+      ],
+      [
+       "Modafinil 100mg tablets",
+       "30",
+       "£2.80"
+      ]
+     ]
+    },
+    {
+     "ord": 2,
+     "url": "september-2nd",
+     "date": "2026-09-17",
+     "lines": [
+      [
+       "Betahistine 16mg tablets",
+       "84",
+       "£1.69"
+      ],
+      [
+       "Co-codamol 8mg/500mg effervescent tablets",
+       "32",
+       "£2.70"
+      ],
+      [
+       "Co-codamol 8mg/500mg effervescent tablets",
+       "100",
+       "£8.44"
+      ],
+      [
+       "Ezetimibe 10mg tablets",
+       "28",
+       "£1.34"
+      ],
+      [
+       "Fesoterodine 8mg modified-release tablets",
+       "28",
+       "£9.35"
+      ],
+      [
+       "Flecainide 100mg tablets",
+       "60",
+       "£3.65"
+      ],
+      [
+       "Fluoxetine 10mg capsules",
+       "30",
+       "£2.41"
+      ],
+      [
+       "Gabapentin 300mg capsules",
+       "100",
+       "£1.85"
+      ],
+      [
+       "Gabapentin 50mg/ml oral solution sugar free",
+       "150",
+       "£13.63"
+      ],
+      [
+       "Hydrocortisone 1% cream",
+       "15",
+       "£1.84"
+      ],
+      [
+       "Indometacin 50mg capsules",
+       "28",
+       "£26.51"
+      ],
+      [
+       "Lisinopril 20mg tablets",
+       "28",
+       "£1.25"
+      ],
+      [
+       "Loratadine 5mg/5ml oral solution",
+       "100",
+       "£5.99"
+      ],
+      [
+       "Metformin 1g modified-release tablets",
+       "56",
+       "£4.84"
+      ],
+      [
+       "Mirtazapine 15mg orodispersible tablets",
+       "30",
+       "£3.15"
+      ],
+      [
+       "Mometasone 0.1% cream",
+       "100",
+       "£13.05"
+      ],
+      [
+       "Mometasone 0.1% cream",
+       "30",
+       "£4.07"
+      ],
+      [
+       "Morphine sulfate 10mg/1ml solution for injection ampoules",
+       "10",
+       "£5.76"
+      ],
+      [
+       "Nortriptyline 10mg tablets",
+       "100",
+       "£17.99"
+      ],
+      [
+       "Oxytetracycline 250mg tablets",
+       "28",
+       "£46.35"
+      ],
+      [
+       "Phenobarbital 15mg tablets",
+       "28",
+       "£6.48"
+      ],
+      [
+       "Phenobarbital 60mg tablets",
+       "28",
+       "£4.60"
+      ],
+      [
+       "Pregabalin 225mg capsules",
+       "56",
+       "£2.02"
+      ],
+      [
+       "Pregabalin 75mg capsules",
+       "56",
+       "£1.26"
+      ],
+      [
+       "Progesterone micronised 100mg capsules",
+       "30",
+       "£3.74"
+      ],
+      [
+       "Ramipril 5mg capsules",
+       "28",
+       "£3.40"
+      ],
+      [
+       "Ticagrelor 90mg tablets",
+       "56",
+       "£3.67"
+      ],
+      [
+       "Venlafaxine 37.5mg tablets",
+       "56",
+       "£7.50"
+      ]
+     ]
+    },
+    {
+     "ord": 3,
+     "url": "september-3rd",
+     "date": "2026-09-18",
+     "lines": [
+      [
+       "Aripiprazole 10mg tablets",
+       "28",
+       "£1.99"
+      ],
+      [
+       "Bisoprolol 10mg tablets",
+       "28",
+       "£0.95"
+      ],
+      [
+       "Candesartan 2mg tablets",
+       "7",
+       "£2.07"
+      ],
+      [
+       "Doxazosin 4mg tablets",
+       "28",
+       "£1.19"
+      ],
+      [
+       "Levetiracetam 1g tablets",
+       "60",
+       "£4.17"
+      ],
+      [
+       "Mirtazapine 30mg orodispersible tablets",
+       "30",
+       "£2.20"
+      ],
+      [
+       "Mirtazapine 45mg orodispersible tablets",
+       "30",
+       "£2.90"
+      ],
+      [
+       "Mirtazapine 45mg tablets",
+       "28",
+       "£1.56"
+      ],
+      [
+       "Pregabalin 100mg capsules",
+       "84",
+       "£1.82"
+      ],
+      [
+       "Pregabalin 150mg capsules",
+       "56",
+       "£2.02"
+      ],
+      [
+       "Pregabalin 200mg capsules",
+       "84",
+       "£2.48"
+      ],
+      [
+       "Pregabalin 50mg capsules",
+       "84",
+       "£2.00"
+      ],
+      [
+       "Ranolazine 375mg modified-release tablets",
+       "60",
+       "£5.88"
+      ],
+      [
+       "Simvastatin 40mg tablets",
+       "28",
+       "£1.04"
+      ],
+      [
+       "Timolol 0.5% eye drops",
+       "5",
+       "£2.26"
+      ]
+     ]
+    },
+    {
+     "ord": 4,
+     "url": "september-4th",
+     "date": "2026-09-22",
+     "lines": [
+      [
+       "Acamprosate 333mg gastro-resistant tablets",
+       "168",
+       "£43.28"
+      ],
+      [
+       "Apixaban 2.5mg tablets",
+       "60",
+       "£1.53"
+      ],
+      [
+       "Ascorbic acid 100mg tablets",
+       "28",
+       "£75.93"
+      ],
+      [
+       "Ascorbic acid 200mg tablets",
+       "28",
+       "£94.58"
+      ],
+      [
+       "Ascorbic acid 500mg tablets",
+       "28",
+       "£66.99"
+      ],
+      [
+       "Atomoxetine 40mg capsules",
+       "28",
+       "£5.89"
+      ],
+      [
+       "Atomoxetine 80mg capsules",
+       "28",
+       "£7.92"
+      ],
+      [
+       "Atorvastatin 60mg tablets",
+       "28",
+       "£5.71"
+      ],
+      [
+       "Candesartan 32mg tablets",
+       "28",
+       "£1.95"
+      ],
+      [
+       "Candesartan 4mg tablets",
+       "7",
+       "£1.61"
+      ],
+      [
+       "Capsaicin 0.025% cream",
+       "45",
+       "£24.95"
+      ],
+      [
+       "Capsaicin 0.075% cream",
+       "45",
+       "£24.95"
+      ],
+      [
+       "Carvedilol 25mg tablets",
+       "28",
+       "£2.84"
+      ],
+      [
+       "Carvedilol 6.25mg tablets",
+       "28",
+       "£4.45"
+      ],
+      [
+       "Chloramphenicol 0.5% eye drops",
+       "10",
+       "£3.59"
+      ],
+      [
+       "Chlordiazepoxide 10mg capsules",
+       "100",
+       "£92.86"
+      ],
+      [
+       "Chlorpromazine 100mg tablets",
+       "28",
+       "£41.00"
+      ],
+      [
+       "Chlorpromazine 25mg tablets",
+       "28",
+       "£42.00"
+      ],
+      [
+       "Chlorpromazine 50mg tablets",
+       "28",
+       "£47.66"
+      ],
+      [
+       "Co-amilozide 2.5mg/25mg tablets",
+       "28",
+       "£75.18"
+      ],
+      [
+       "Co-amilozide 5mg/50mg tablets",
+       "28",
+       "£18.47"
+      ],
+      [
+       "Co-codamol 8mg/500mg capsules",
+       "100",
+       "£25.65"
+      ],
+      [
+       "Co-codamol 8mg/500mg capsules",
+       "32",
+       "£8.21"
+      ],
+      [
+       "Cyanocobalamin 50microgram tablets",
+       "50",
+       "£6.05"
+      ],
+      [
+       "Diclofenac 100mg suppositories",
+       "10",
+       "£3.73"
+      ],
+      [
+       "Eplerenone 25mg tablets",
+       "28",
+       "£2.35"
+      ],
+      [
+       "Eplerenone 50mg tablets",
+       "28",
+       "£4.12"
+      ],
+      [
+       "Fluoxetine 40mg capsules",
+       "30",
+       "£1.92"
+      ],
+      [
+       "Hydrocortisone 1% ointment",
+       "15",
+       "£1.35"
+      ],
+      [
+       "Labetalol 200mg tablets",
+       "56",
+       "£19.25"
+      ],
+      [
+       "Lacidipine 2mg tablets",
+       "28",
+       "£2.65"
+      ],
+      [
+       "Leflunomide 20mg tablets",
+       "30",
+       "£6.09"
+      ],
+      [
+       "Levetiracetam 750mg tablets",
+       "60",
+       "£4.11"
+      ],
+      [
+       "Levothyroxine sodium 100microgram tablets",
+       "28",
+       "£0.93"
+      ],
+      [
+       "Levothyroxine sodium 25microgram tablets",
+       "28",
+       "£1.59"
+      ],
+      [
+       "Levothyroxine sodium 50microgram tablets",
+       "28",
+       "£1.11"
+      ],
+      [
+       "Nortriptyline 25mg tablets",
+       "100",
+       "£11.30"
+      ],
+      [
+       "Nortriptyline 50mg tablets",
+       "30",
+       "£50.85"
+      ],
+      [
+       "Prochlorperazine 3mg buccal tablets",
+       "50",
+       "£20.99"
+      ],
+      [
+       "Ramipril 10mg capsules",
+       "28",
+       "£4.65"
+      ],
+      [
+       "Ranolazine 500mg modified-release tablets",
+       "60",
+       "£6.21"
+      ],
+      [
+       "Rivaroxaban 15mg tablets",
+       "28",
+       "£0.95"
+      ],
+      [
+       "Rivaroxaban 20mg tablets",
+       "28",
+       "£1.10"
+      ],
+      [
+       "Ropinirole 250microgram tablets",
+       "12",
+       "£3.94"
+      ],
+      [
+       "Tamsulosin 400microgram / Dutasteride 500microgram capsules",
+       "30",
+       "£4.86"
+      ],
+      [
+       "Venlafaxine 75mg modified-release tablets",
+       "30",
+       "£3.18"
+      ]
+     ]
+    },
+    {
+     "ord": 6,
+     "url": "september-6th",
+     "date": "2026-09-25",
+     "lines": [
+      [
+       "Aqueous cream",
+       "500",
+       "£5.82"
+      ],
+      [
+       "Aspirin 75mg dispersible tablets",
+       "28",
+       "£2.76"
+      ],
+      [
+       "Aspirin 75mg dispersible tablets",
+       "100",
+       "£9.86"
+      ],
+      [
+       "Atomoxetine 25mg capsules",
+       "28",
+       "£7.78"
+      ],
+      [
+       "Bisoprolol 1.25mg tablets",
+       "28",
+       "£1.82"
+      ],
+      [
+       "Carvedilol 12.5mg tablets",
+       "28",
+       "£2.71"
+      ],
+      [
+       "Chlordiazepoxide 5mg capsules",
+       "100",
+       "£92.86"
+      ],
+      [
+       "Clotrimazole 500mg pessary and Clotrimazole 2% cream",
+       "1",
+       "£10.22"
+      ],
+      [
+       "Doxazosin 4mg modified-release tablets",
+       "28",
+       "£3.29"
+      ],
+      [
+       "Erythromycin ethyl succinate 125mg/5ml oral suspension sugar free",
+       "100",
+       "£8.38"
+      ],
+      [
+       "Indapamide 2.5mg tablets",
+       "28",
+       "£3.96"
+      ],
+      [
+       "Lacosamide 100mg tablets",
+       "56",
+       "£3.97"
+      ],
+      [
+       "Lamotrigine 200mg tablets",
+       "56",
+       "£3.03"
+      ],
+      [
+       "Levetiracetam 100mg/ml oral solution sugar free",
+       "300",
+       "£5.31"
+      ],
+      [
+       "Levomepromazine 25mg/1ml solution for injection ampoules",
+       "10",
+       "£26.64"
+      ],
+      [
+       "Levothyroxine sodium 12.5microgram tablets",
+       "28",
+       "£10.31"
+      ],
+      [
+       "Levothyroxine sodium 75microgram tablets",
+       "28",
+       "£1.91"
+      ],
+      [
+       "Melatonin 2mg modified-release tablets",
+       "30",
+       "£2.62"
+      ],
+      [
+       "Midodrine 2.5mg tablets",
+       "100",
+       "£6.72"
+      ],
+      [
+       "Naftidrofuryl 100mg capsules",
+       "84",
+       "£10.71"
+      ],
+      [
+       "Oxybutynin 5mg modified-release tablets",
+       "28",
+       "£20.86"
+      ],
+      [
+       "Perindopril erbumine 8mg tablets",
+       "30",
+       "£2.39"
+      ],
+      [
+       "Promethazine hydrochloride 10mg tablets",
+       "56",
+       "£7.35"
+      ],
+      [
+       "Promethazine hydrochloride 25mg tablets",
+       "56",
+       "£4.22"
+      ],
+      [
+       "Prucalopride 2mg tablets",
+       "28",
+       "£6.50"
+      ],
+      [
+       "Quetiapine 25mg tablets",
+       "60",
+       "£1.92"
+      ],
+      [
+       "Ranolazine 750mg modified-release tablets",
+       "60",
+       "£8.85"
+      ],
+      [
+       "Risperidone 2mg orodispersible tablets sugar free",
+       "28",
+       "£10.15"
+      ],
+      [
+       "Rivastigmine 3mg capsules",
+       "28",
+       "£3.15"
+      ],
+      [
+       "Rivastigmine 4.5mg capsules",
+       "28",
+       "£4.22"
+      ],
+      [
+       "Rivastigmine 6mg capsules",
+       "28",
+       "£4.34"
+      ],
+      [
+       "Tamoxifen 20mg tablets",
+       "30",
+       "£3.44"
+      ],
+      [
+       "Tamsulosin 400microgram modified-release capsules",
+       "30",
+       "£1.33"
+      ],
+      [
+       "Travoprost 40micrograms/ml eye drops",
+       "2.5",
+       "£2.61"
+      ],
+      [
+       "Trihexyphenidyl 2mg tablets",
+       "84",
+       "£134.84"
+      ],
+      [
+       "Zolpidem 10mg tablets",
+       "28",
+       "£1.18"
+      ]
+     ]
+    },
+    {
+     "ord": 7,
+     "url": "september-7th",
+     "date": "2026-09-29",
+     "lines": [
+      [
+       "Aceclofenac 100mg tablets",
+       "60",
+       "£11.26"
+      ],
+      [
+       "Aspirin 300mg dispersible tablets",
+       "32",
+       "£1.09"
+      ],
+      [
+       "Atorvastatin 20mg tablets",
+       "28",
+       "£0.76"
+      ],
+      [
+       "Atorvastatin 30mg tablets",
+       "28",
+       "£3.05"
+      ],
+      [
+       "Atorvastatin 40mg tablets",
+       "28",
+       "£0.99"
+      ],
+      [
+       "Atorvastatin 80mg tablets",
+       "28",
+       "£1.41"
+      ],
+      [
+       "Clobazam 10mg tablets",
+       "30",
+       "£5.35"
+      ],
+      [
+       "Co-amilofruse 2.5mg/20mg tablets",
+       "28",
+       "£4.13"
+      ],
+      [
+       "Dabigatran etexilate 110mg capsules",
+       "60",
+       "£5.08"
+      ],
+      [
+       "Dabigatran etexilate 110mg capsules",
+       "10",
+       "£0.85"
+      ],
+      [
+       "Dipyridamole 200mg modified-release capsules",
+       "60",
+       "£38.06"
+      ],
+      [
+       "Erythromycin ethyl succinate 125mg/5ml oral suspension",
+       "100",
+       "£7.65"
+      ],
+      [
+       "Esomeprazole 20mg gastro-resistant tablets",
+       "28",
+       "£2.10"
+      ],
+      [
+       "Esomeprazole 40mg gastro-resistant tablets",
+       "28",
+       "£2.03"
+      ],
+      [
+       "Fexofenadine 120mg tablets",
+       "30",
+       "£1.19"
+      ],
+      [
+       "Flucloxacillin 250mg capsules",
+       "28",
+       "£2.99"
+      ],
+      [
+       "Fluoxetine 20mg capsules",
+       "30",
+       "£2.34"
+      ],
+      [
+       "Gliclazide 40mg tablets",
+       "28",
+       "£0.83"
+      ],
+      [
+       "Memantine 10mg/ml oral solution sugar free",
+       "50",
+       "£7.55"
+      ],
+      [
+       "Olopatadine 1mg/ml eye drops",
+       "5",
+       "£4.68"
+      ],
+      [
+       "Pregabalin 300mg capsules",
+       "56",
+       "£2.85"
+      ],
+      [
+       "Ramipril 1.25mg capsules",
+       "28",
+       "£5.30"
+      ],
+      [
+       "Ramipril 1.25mg tablets",
+       "28",
+       "£4.40"
+      ],
+      [
+       "Ramipril 10mg tablets",
+       "28",
+       "£6.39"
+      ],
+      [
+       "Ramipril 2.5mg capsules",
+       "28",
+       "£3.95"
+      ],
+      [
+       "Ramipril 2.5mg tablets",
+       "28",
+       "£3.94"
+      ],
+      [
+       "Ramipril 5mg capsules",
+       "28",
+       "£4.30"
+      ],
+      [
+       "Ramipril 5mg tablets",
+       "28",
+       "£3.55"
+      ],
+      [
+       "Rivastigmine 1.5mg capsules",
+       "28",
+       "£5.19"
+      ],
+      [
+       "Sertraline 100mg tablets",
+       "28",
+       "£1.19"
+      ],
+      [
+       "Sertraline 50mg tablets",
+       "28",
+       "£1.00"
+      ],
+      [
+       "Sotalol 40mg tablets",
+       "28",
+       "£4.64"
+      ],
+      [
+       "Ticagrelor 60mg tablets",
+       "56",
+       "£3.80"
+      ]
+     ]
+    },
+    {
+     "ord": 9,
+     "url": "september-final2",
+     "date": "2026-10-02",
+     "lines": [
+      [
+       "Alendronic acid 70mg tablets",
+       "4",
+       "£6.50"
+      ],
+      [
+       "Allopurinol 100mg tablets",
+       "28",
+       "£0.86"
+      ],
+      [
+       "Allopurinol 300mg tablets",
+       "28",
+       "£0.95"
+      ],
+      [
+       "Amiodarone 200mg tablets",
+       "28",
+       "£4.76"
+      ],
+      [
+       "Amoxicillin 125mg/5ml oral suspension",
+       "100",
+       "£1.39"
+      ],
+      [
+       "Amoxicillin 125mg/5ml oral suspension sugar free",
+       "100",
+       "£0.98"
+      ],
+      [
+       "Amoxicillin 250mg capsules",
+       "15",
+       "£1.12"
+      ],
+      [
+       "Amoxicillin 250mg capsules",
+       "21",
+       "£1.56"
+      ],
+      [
+       "Amoxicillin 250mg/5ml oral suspension sugar free",
+       "100",
+       "£1.90"
+      ],
+      [
+       "Amoxicillin 500mg capsules",
+       "15",
+       "£1.07"
+      ],
+      [
+       "Amoxicillin 500mg capsules",
+       "21",
+       "£1.50"
+      ],
+      [
+       "Atomoxetine 10mg capsules",
+       "28",
+       "£6.69"
+      ],
+      [
+       "Famotidine 20mg tablets",
+       "28",
+       "£1.71"
+      ],
+      [
+       "Famotidine 40mg tablets",
+       "28",
+       "£4.71"
+      ],
+      [
+       "Flucloxacillin 250mg/5ml oral solution",
+       "100",
+       "£16.05"
+      ],
+      [
+       "Mometasone 50micrograms/dose nasal spray",
+       "140",
+       "£2.55"
+      ],
+      [
+       "Promethazine hydrochloride 10mg tablets",
+       "56",
+       "£10.39"
+      ],
+      [
+       "Promethazine hydrochloride 25mg tablets",
+       "56",
+       "£6.06"
+      ],
+      [
+       "Rivaroxaban 10mg tablets",
+       "30",
+       "£1.45"
+      ],
+      [
+       "Ropinirole 2mg tablets",
+       "28",
+       "£11.74"
+      ],
+      [
+       "Sotalol 40mg tablets",
+       "28",
+       "£5.62"
+      ],
+      [
+       "Sotalol 80mg tablets",
+       "28",
+       "£5.49"
+      ],
+      [
+       "Venlafaxine 75mg modified-release capsules",
+       "28",
+       "£2.59"
+      ],
+      [
+       "Vitamins A and D capsules BPC 1973",
+       "84",
+       "£19.95"
       ]
      ]
     }

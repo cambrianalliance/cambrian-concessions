@@ -1,8 +1,9 @@
 """Searchable A–Z block (England or Scotland). Ported from the hand-built November page."""
 import html
-def page(groups, order, title, sub, colname, key_html, src_html, pink_html, heads=None):
+def page(groups, order, title, sub, colname, key_html, src_html, pink_html, heads=None, tabs=None):
     heads=heads or {}
     e=html.escape
+    tabs_html=('<nav class="ca-months" aria-label="Month">'+''.join(f'<a href="{h}" target="_self"'+(' class="on" aria-current="page"' if on else '')+f'>{e(l)}</a>' for l,h,on in tabs)+'</nav>') if tabs else ''
     letters=[]; body=[]
     for gi,g in enumerate(groups):
         L=g['name'][0].upper()
@@ -87,11 +88,13 @@ def page(groups, order, title, sub, colname, key_html, src_html, pink_html, head
     .ca-conc .ca-key{{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:18px;font-size:15px;font-weight:600;align-items:center}}
     .ca-conc .ca-key span{{display:inline-flex;align-items:center;gap:6px}}
     .ca-conc .ca-src{{margin:12px 0 0;font-size:14px;line-height:1.5;font-weight:500}}
-    @media (max-width:640px){{.ca-conc{{padding:24px 12px 30px;border-radius:0}}.ca-conc table{{width:100%;table-layout:fixed;font-size:14px}}.ca-conc col.c-name{{width:31%}}.ca-conc col.c-pack{{width:42px}}.ca-conc col.c-price{{width:66px}}.ca-conc col.c-form{{width:auto}}.ca-conc col.c-added,.ca-conc .ca-added,.ca-conc thead th:last-child{{display:none}}.ca-conc td,.ca-conc tbody th,.ca-conc thead th{{padding-left:8px;padding-right:8px}}.ca-conc thead th{{font-size:13px}}.ca-conc .ca-sub{{font-size:16px}}.ca-conc .ca-sortm{{display:flex}}}}
+    .ca-conc .ca-months{{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 16px}}.ca-conc .ca-months a{{background:#fff;color:var(--navy);text-decoration:none;font-weight:700;font-size:15px;padding:9px 16px;border-radius:8px;box-shadow:0 1px 2px rgba(30,57,88,.08)}}.ca-conc .ca-months a:hover{{color:var(--blue)}}.ca-conc .ca-months a.on{{background:var(--blue);color:#fff}}
+@media (max-width:640px){{.ca-conc{{padding:24px 12px 30px;border-radius:0}}.ca-conc table{{width:100%;table-layout:fixed;font-size:14px}}.ca-conc col.c-name{{width:31%}}.ca-conc col.c-pack{{width:42px}}.ca-conc col.c-price{{width:66px}}.ca-conc col.c-form{{width:auto}}.ca-conc col.c-added,.ca-conc .ca-added,.ca-conc thead th:last-child{{display:none}}.ca-conc td,.ca-conc tbody th,.ca-conc thead th{{padding-left:8px;padding-right:8px}}.ca-conc thead th{{font-size:13px}}.ca-conc .ca-sub{{font-size:16px}}.ca-conc .ca-sortm{{display:flex}}}}
     </style>
     <section class="ca-conc" aria-labelledby="ca-conc-title">
     <h2 id="ca-conc-title">{e(title)}</h2>
     <p class="ca-sub">{e(sub)}</p>
+{tabs_html}
     <div class="ca-tools">
     <label style="flex:1 1 260px;max-width:360px;display:flex"><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Search medicines</span><input class="ca-search" type="search" placeholder="Search a medicine…" style="max-width:none"></label>
     <div class="ca-sortm" role="group" aria-label="Sort"><button type="button" class="ca-sort" data-v="az">A–Z</button><button type="button" class="ca-sort" data-v="u">Latest update first</button></div>

@@ -57,9 +57,9 @@ def parse_article(src):
         if not rows or not rows[0] or 'drug' not in rows[0][0].lower(): continue
         for c in rows[1:]:
             if len(c)<3 or not c[0]: continue
-            price=[x for x in c[1:] if re.match(r'£\s?[\d,.]+$',x)]
+            price=[m.group(1) for x in c[1:] for m in [re.match(r'£\s?([\d,]+\.\d\d)',x)] if m]
             if not price: continue
-            lines.append((c[0],c[1],price[-1].replace(' ','')))
+            lines.append((c[0],c[1],'£'+price[-1].replace(',','')))
     return lines
 def ewni(get, feed_items, page_links):
     st=load('ewni',{'months':{},'processed':[],'warned':[]})
@@ -77,7 +77,8 @@ def ewni(get, feed_items, page_links):
             if url not in st['warned']:
                 WARN.append(f'Could not read a concessions table from {url}. Nothing was built for it.'); st['warned'].append(url)
             continue
-        d=datetime.datetime.strptime(date,'%a, %d %b %Y %H:%M:%S %z').date() if date else datetime.date.today()
+        pub=re.search(r'"datePublished":"(\d{4}-\d\d-\d\d)',src)
+        d=datetime.datetime.strptime(date,'%a, %d %b %Y %H:%M:%S %z').date() if date else (datetime.date.fromisoformat(pub.group(1)) if pub else datetime.date.today())
         mon=st['months'].setdefault(ym,{'updates':[]})
         mon['updates']=[u for u in mon['updates'] if u['ord']!=o]+[{'ord':o,'url':url,'date':d.isoformat(),'lines':lines}]
         mon['updates'].sort(key=lambda u:u['ord'])
@@ -132,7 +133,7 @@ def build_ewni_update(st,ym,o,d,lines):
     NOTIFY.append({'region':'England, Wales & N. Ireland','title':f'{M(m)} {"rollovers" if o==0 else label.lower()} ({d.day} {Mon(d.month)})','lines':len(rows),'cards':n,'pdf':pdf,'png':f'{ROOT}/out/{ym}/{slug}-png/card-1.png','email':slug,'az':PAGES+'current.html'})
 def build_ewni_az(st):
     yms=sorted(st['months'])
-    for ym in yms[-2:]:
+    for ym in yms[-3:]:
         y,m=map(int,ym.split('-')); pm=int(prev_ym(ym)[5:]); prev=prev_keys(st,ym)
         mon=st['months'][ym]
         if not mon.get('updates'): continue
@@ -142,11 +143,14 @@ def build_ewni_az(st):
             rows.append({'name':n,'form':f,'pack':p,'price':v['price'],'was':v['was'],'added':LABEL[o],'ro':o==0,'new':o!=0 and prev is not None and (dr,p) not in prev})
         gs=group(rows); last=max(datetime.date.fromisoformat(u['date']) for u in mon['updates'])
         order=[LABEL[k] for k in (9,7,6,5,4,3,2,1,0)]
-        key=(f'<span style="font-weight:800">{len(rows)} concessions this month</span>\n<span><span class="ca-new" style="margin:0">NEW</span> Not on concession in {M(pm)}</span>\n'
+        key=(f'<span style="font-weight:800">{len(rows)} concessions this month</span>\n'+(f'<span><span class="ca-new" style="margin:0">NEW</span> Not on concession in {M(pm)}</span>\n' if any(r['new'] for r in rows) else '')+
              f'<span><span class="ca-ro" style="font-size:13px">Rolled over</span> Granted in {M(pm)}, carried into {M(m)}</span>\n<span>MR modified-release · GR gastro-resistant · SF sugar free</span>')
         src=f'Source: Community Pharmacy England, from DHSC price concession announcements. Concession prices apply to {M(m)} {y} only. Prices are also shown live on e-CASS Web, in searches and on your order pad.'
         pink='<div class="ca-pink"><b>How did concessions affect your profit?</b> Your purchasing profit report is out on the 7th. Chat to your Business Manager to go through it.</div>'
-        blk=az.page(gs,order,f'{M(m)} {y} price concessions',f'England, Wales & N. Ireland · All concessions A–Z · Last update – {ordn(last.day)} {Mon(last.month)}','Update #',key,src,pink,heads={'Rolled over':f'Rolled over from {M(pm)}'})
+        tabs=[]
+        for t in yms[-3:][::-1]:
+            ty,tm=map(int,t.split('-')); tabs.append((f'{M(tm)} {ty}','current.html' if t==yms[-1] else f'concessions-{t}.html',t==ym))
+        blk=az.page(gs,order,f'{M(m)} {y} price concessions',f'England, Wales & N. Ireland · All concessions A–Z · Last update – {ordn(last.day)} {Mon(last.month)}','Update #',key,src,pink,heads={'Rolled over':f'Rolled over from {M(pm)}'},tabs=tabs)
         page=wrap_page(blk,'Price concessions A–Z')
         open(f'{ROOT}/concessions-{ym}.html','w').write(page)
         if ym==yms[-1]:

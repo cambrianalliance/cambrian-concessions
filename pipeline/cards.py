@@ -41,12 +41,12 @@ def static(tpl,title,sub,pill,pag,groups,show_key,pad=8):
 MEASURE="""()=>{const root=[...document.body.children].find(e=>e.tagName=='DIV');const kids=[...root.children];const panel=kids[2];const next=kids[3];
 const all=kids.every(k=>k.scrollHeight<=k.clientHeight+1);return all && panel.getBoundingClientRect().bottom <= next.getBoundingClientRect().top-12 && root.scrollHeight<=1350 && document.documentElement.scrollHeight<=1350}"""
 def letter(g): return re.sub(r'[^A-Za-z]','',g['name'])[:1].upper()
-def build(groups,title,sub,pdf_path,png_dir=None,show_key=True,browser=None):
+def build(groups,title,sub,pdf_path,png_dir=None,show_key=True,browser=None,extra=None):
     """Pack groups onto cards so nothing overflows; write one PDF. Returns number of cards."""
     if browser is None:
         with sync_playwright() as p:
             b=p.chromium.launch()
-            try: return build(groups,title,sub,pdf_path,png_dir,show_key,b)
+            try: return build(groups,title,sub,pdf_path,png_dir,show_key,b,extra)
             finally: b.close()
     if True:
         b=browser; pg=b.new_page(viewport={'width':1080,'height':1350})
@@ -84,6 +84,13 @@ def build(groups,title,sub,pdf_path,png_dir=None,show_key=True,browser=None):
             html=static(T[kind],title,sub,rng(c),pag,c,show_key and k==1)
             pg.set_content(html); pg.wait_for_timeout(150)
             if png_dir: os.makedirs(png_dir,exist_ok=True); pg.screenshot(path=f'{png_dir}/card-{k}.png')
+            w.append(PdfReader(io.BytesIO(pg.pdf(width='1080px',height='1350px',print_background=True,margin={'top':'0','right':'0','bottom':'0','left':'0'},page_ranges='1'))))
+        for j,(heading,xsub,xg,note) in enumerate(extra or [],1):
+            html=static(T['mid'],heading,xsub,'Amended','',xg,False)
+            html=html.replace('font-size: 56px; line-height: 1.08','font-size: 46px; line-height: 1.08',1)
+            if note: html=html.replace('<div style="margin-top: auto','<div style="margin: 22px 50px 0; font-size: 23px; line-height: 1.45; font-weight: 500">'+esc(note)+'</div><div style="margin-top: auto',1)
+            pg.set_content(html); pg.wait_for_timeout(150)
+            if png_dir: pg.screenshot(path=f'{png_dir}/card-{n+j}.png')
             w.append(PdfReader(io.BytesIO(pg.pdf(width='1080px',height='1350px',print_background=True,margin={'top':'0','right':'0','bottom':'0','left':'0'},page_ranges='1'))))
         w.add_metadata({'/Title':f'{title} – {sub}'}); os.makedirs(os.path.dirname(pdf_path),exist_ok=True); w.write(pdf_path)
         pg.close(); return n

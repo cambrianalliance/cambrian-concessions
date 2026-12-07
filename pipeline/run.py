@@ -121,7 +121,8 @@ def build_ewni_update(st,ym,o,d,lines):
     slug=f'ewni-{ym}-{"rollover" if o==0 else label.split()[0].lower()}'
     pdfname=f"{M(m)} price concessions - {'rolled over from '+M(pm) if o==0 else label.lower()} ({d.day} {Mon(d.month)}).pdf"
     pdf=f'{ROOT}/out/{ym}/{pdfname}'
-    n=cards.build(gs,title,sub,pdf,f'{ROOT}/out/{ym}/{slug}-png',show_key=any(r['new'] for r in rows),browser=BROWSER[0])
+    mx=st['months'][ym]; xtra=[(x['heading'],x.get('sub',f'England, Wales & N. Ireland · {x["rows"][0].get("added","Amended")}'),group([dict(r,new=False) for r in x['rows']]),(mx.get('notes') or [''])[0]) for x in mx.get('extra',[])]
+    n=cards.build(gs,title,sub,pdf,f'{ROOT}/out/{ym}/{slug}-png',show_key=any(r['new'] for r in rows),browser=BROWSER[0],extra=xtra)
     anynew=any(r['new'] for r in rows)
     key=f'{len(rows)} lines in this update · '+(f'{EB.NEWTAG} not on concession last month · ' if anynew else '')+'MR modified-release · GR gastro-resistant · SF sugar free'
     blk=EB.block(gs,title,sub,key)
@@ -130,7 +131,9 @@ def build_ewni_update(st,ym,o,d,lines):
     else: intro=f'The {label.split()[0].lower()} {M(m)} price concessions update for lines in England, Wales &amp; Northern Ireland has been reported and is now available to view below or in our rolling monthly {art}, where you will see a full, searchable monthly A–Z list.'
     subj=f'❗Price Concessions - {Mon(m)} rollovers - Eng, Wales & N. Ireland' if o==0 else f'❗Price Concessions - {label.split()[0].lower()} {Mon(m)} update - Eng, Wales & N. Ireland'
     preview=f'{len(rows)} lines have had concessions rolled over to {M(m)}' if o==0 else f'{len(rows)} lines in the {label.split()[0].lower()} {M(m)} update'
-    outbox(slug,'ewni',subj,preview,EB.shell(blk,intro))
+    em=EB.shell(blk,intro)
+    for hd,_,xg,note in xtra: em=em.replace('<!-- footer banner slot -->','<tr><td style="padding:0;">'+EB.amended_block(hd,[i for g in xg for i in g['items']],note)+'</td></tr>\n<!-- footer banner slot -->')
+    outbox(slug,'ewni',subj,preview,em)
     NOTIFY.append({'region':'England, Wales & N. Ireland','title':f'{M(m)} {"rollovers" if o==0 else label.lower()} ({d.day} {Mon(d.month)})','lines':len(rows),'cards':n,'pdf':pdf,'png':f'{ROOT}/out/{ym}/{slug}-png/card-1.png','email':slug,'az':PAGES+'current.html'})
 def build_ewni_az(st):
     yms=sorted(st['months'])

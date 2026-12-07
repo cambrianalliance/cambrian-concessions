@@ -1,0 +1,331 @@
+{
+ "campaign": {
+  "id": "990e5d9a01",
+  "status": "save",
+  "recipients": {
+   "list_id": "3d4dd953ed",
+   "list_is_active": true,
+   "list_name": "Active Members - USE & UPDATE MONTHLY",
+   "segment_text": "",
+   "recipient_count": 1531,
+   "segments": {
+    "targets": [],
+    "excluded": []
+   }
+  },
+  "settings": {
+   "title": "test-ewni-final-nov"
+  }
+ },
+ "tag_id": 3321332,
+ "list": {
+  "name": "Active Members - USE & UPDATE MONTHLY",
+  "stats": {
+   "member_count": 1531
+  }
+ },
+ "segments": {
+  "segments": [
+   {
+    "id": 3321148,
+    "name": "Active Member",
+    "member_count": 1523,
+    "type": "static"
+   },
+   {
+    "id": 3321152,
+    "name": "2022",
+    "member_count": 385,
+    "type": "static"
+   },
+   {
+    "id": 3321192,
+    "name": "Customer",
+    "member_count": 3,
+    "type": "static"
+   },
+   {
+    "id": 3321196,
+    "name": "Campaign Pasted Segment - 11 Aug 2022 04:37:18 pm",
+    "member_count": 39,
+    "type": "campaign_static"
+   },
+   {
+    "id": 3321204,
+    "name": "Campaign Pasted Segment - 11 Aug 2022 04:44:18 pm",
+    "member_count": 39,
+    "type": "campaign_static"
+   },
+   {
+    "id": 3321208,
+    "name": "Campaign Pasted Segment - 11 Aug 2022 04:45:48 pm",
+    "member_count": 39,
+    "type": "campaign_static"
+   },
+   {
+    "id": 3321236,
+    "name": "Campaign Pasted Segment - 01 Sep 2022 04:53:34 pm",
+    "member_count": 1,
+    "type": "campaign_static"
+   },
+   {
+    "id": 3321240,
+    "name": "Campaign Pasted Segment - 01 Sep 2022 04:56:42 pm",
+    "member_count": 1,
+    "type": "campaign_static"
+   },
+   {
+    "id": 3321244,
+    "name": "Campaign Pasted Segment - 01 Sep 2022 05:06:27 pm",
+    "member_count": 0,
+    "type": "campaign_static"
+   },
+   {
+    "id": 3321256,
+    "name": "Campaign Pasted Segment - 01 Sep 2022 05:09:55 pm",
+    "member_count": 1,
+    "type": "campaign_static"
+   },
+   {
+    "id": 3321260,
+    "name": "Campaign Pasted Segment - 07 Sep 2022 11:08:25 am",
+    "member_count": 51,
+    "type": "campaign_static"
+   },
+   {
+    "id": 3321268,
+    "name": "Campaign Pasted Segment - 08 Sep 2022 03:25:07 pm",
+    "member_count": 10,
+    "type": "campaign_static"
+   },
+   {
+    "id": 3321272,
+    "name": "Member",
+    "member_count": 925,
+    "type": "static"
+   },
+   {
+    "id": 3321276,
+    "name": "Campaign Pasted Segment - 18 Oct 2022 05:15:03 pm",
+    "member_count": 304,
+    "type": "campaign_static"
+   },
+   {
+    "id": 3321280,
+    "name": "Campaign Pasted Segment - 03 Nov 2022 09:23:54 am",
+    "member_count": 41,
+    "type": "campaign_static"
+   },
+   {
+    "id": 3321284,
+    "name": "Campaign Pasted Segment - 03 Nov 2022 09:24:46 am",
+    "member_count": 352,
+    "type": "campaign_static"
+   },
+   {
+    "id": 3321288,
+    "name": "Campaign Pasted Segment - 23 Nov 2022 01:58:27 pm",
+    "member_count": 47,
+    "type": "campaign_static"
+   },
+   {
+    "id": 3321292,
+    "name": "Campaign Pasted Segment - 30 Nov 2022 10:30:39 am",
+    "member_count": 343,
+    "type": "campaign_static"
+   },
+   {
+    "id": 3321308,
+    "name": "Northern Ireland Member",
+    "member_count": 56,
+    "type": "static"
+   },
+   {
+    "id": 3321312,
+    "name": "Wales Member",
+    "member_count": 127,
+    "type": "static"
+   },
+   {
+    "id": 3321316,
+    "name": "England Member",
+    "member_count": 744,
+    "type": "static"
+   },
+   {
+    "id": 3321320,
+    "name": "1-2-23",
+    "member_count": 1531,
+    "type": "saved"
+   },
+   {
+    "id": 3321324,
+    "name": "GSK Brand deal",
+    "member_count": 246,
+    "type": "static"
+   },
+   {
+    "id": 3321332,
+    "name": "Scotland Member",
+    "member_count": 38,
+    "type": "static"
+   },
+   {
+    "id": 3321340,
+    "name": "Isle of Man Member",
+    "member_count": 3,
+    "type": "static"
+   },
+   {
+    "id": 3321344,
+    "name": "Campaign Pasted Segment - 04 Apr 2023 12:42:38 pm",
+    "member_count": 481,
+    "type": "campaign_static"
+   },
+   {
+    "id": 3321348,
+    "name": "Feb Profit report - non openers",
+    "member_count": 272,
+    "type": "static"
+   },
+   {
+    "id": 3321352,
+    "name": "Staff",
+    "member_count": 15,
+    "type": "static"
+   },
+   {
+    "id": 3321356,
+    "name": "Dawn Munn Members",
+    "member_count": 91,
+    "type": "static"
+   },
+   {
+    "id": 3321360,
+    "name": "Vicki Hutchinson Members",
+    "member_count": 70,
+    "type": "static"
+   },
+   {
+    "id": 3321363,
+    "name": "19-6-23",
+    "member_count": 11,
+    "type": "static"
+   },
+   {
+    "id": 3321367,
+    "name": "19-6-23b",
+    "member_count": 5,
+    "type": "static"
+   },
+   {
+    "id": 3321371,
+    "name": "Dispensing Doctors",
+    "member_count": 121,
+    "type": "static"
+   },
+   {
+    "id": 3321375,
+    "name": "Profitability Report Access",
+    "member_count": 750,
+    "type": "static"
+   },
+   {
+    "id": 3321379,
+    "name": "Bestway NO Wardles",
+    "member_count": 108,
+    "type": "static"
+   },
+   {
+    "id": 3321383,
+    "name": "e-CASS",
+    "member_count": 685,
+    "type": "static"
+   },
+   {
+    "id": 3321523,
+    "name": "1st rollout e-CASS",
+    "member_count": 58,
+    "type": "static"
+   },
+   {
+    "id": 3321527,
+    "name": "1st rollout e-CASS b",
+    "member_count": 2,
+    "type": "static"
+   },
+   {
+    "id": 3321531,
+    "name": "Cavendish",
+    "member_count": 68,
+    "type": "static"
+   },
+   {
+    "id": 3321535,
+    "name": "TEST 101",
+    "member_count": 39,
+    "type": "static"
+   },
+   {
+    "id": 3321539,
+    "name": "Target marked",
+    "member_count": 200,
+    "type": "static"
+   },
+   {
+    "id": 3321543,
+    "name": "Dawn Allison Member",
+    "member_count": 55,
+    "type": "static"
+   },
+   {
+    "id": 3321547,
+    "name": "Derek Thompson Member",
+    "member_count": 67,
+    "type": "static"
+   },
+   {
+    "id": 3321551,
+    "name": "Dan Warner Member",
+    "member_count": 73,
+    "type": "static"
+   },
+   {
+    "id": 3321555,
+    "name": "Ula Member",
+    "member_count": 83,
+    "type": "static"
+   },
+   {
+    "id": 3321559,
+    "name": "Debra Member",
+    "member_count": 25,
+    "type": "static"
+   },
+   {
+    "id": 3321563,
+    "name": "Rachael Member",
+    "member_count": 22,
+    "type": "static"
+   },
+   {
+    "id": 3321571,
+    "name": "e-CASS member (No DD)",
+    "member_count": 343,
+    "type": "static"
+   },
+   {
+    "id": 3321575,
+    "name": "Clarity Email",
+    "member_count": 219,
+    "type": "static"
+   },
+   {
+    "id": 3321579,
+    "name": "Dec 23 profit report - NON OPENER",
+    "member_count": 308,
+    "type": "static"
+   }
+  ]
+ }
+}

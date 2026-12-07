@@ -58,7 +58,8 @@
     .ca-conc .ca-key span{display:inline-flex;align-items:center;gap:6px}
     .ca-conc .ca-src{margin:12px 0 0;font-size:14px;line-height:1.5;font-weight:500}
     .ca-conc .ca-months{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 16px}.ca-conc .ca-months a{background:#fff;color:var(--navy);text-decoration:none;font-weight:700;font-size:15px;padding:9px 16px;border-radius:8px;box-shadow:0 1px 2px rgba(30,57,88,.08)}.ca-conc .ca-months a:hover{color:var(--blue)}.ca-conc .ca-months a.on{background:var(--blue);color:#fff}
-@media (max-width:640px){.ca-conc{padding:24px 12px 30px;border-radius:0}.ca-conc table{width:100%;table-layout:fixed;font-size:14px}.ca-conc col.c-name{width:31%}.ca-conc col.c-pack{width:42px}.ca-conc col.c-price{width:66px}.ca-conc col.c-form{width:auto}.ca-conc col.c-added,.ca-conc .ca-added,.ca-conc thead th:last-child{display:none}.ca-conc td,.ca-conc tbody th,.ca-conc thead th{padding-left:8px;padding-right:8px}.ca-conc thead th{font-size:13px}.ca-conc .ca-sub{font-size:16px}.ca-conc .ca-sortm{display:flex}}
+.ca-conc .ca-h3{margin:28px 0 12px;font-size:clamp(20px,2.6vw,26px);line-height:1.15;font-weight:800;letter-spacing:-.015em;color:var(--navy)}
+@media (max-width:640px){.ca-conc{padding:24px 12px 30px;border-radius:0}.ca-conc table{width:100%;table-layout:fixed;font-size:14px}.ca-conc col.c-name{width:31%}.ca-conc col.c-pack{width:42px}.ca-conc col.c-price{width:74px}.ca-conc col.c-form{width:auto}.ca-conc col.c-added,.ca-conc .ca-added,.ca-conc thead th:last-child{display:none}.ca-conc td,.ca-conc tbody th,.ca-conc thead th{padding-left:8px;padding-right:8px}.ca-conc thead th{font-size:13px}.ca-conc .ca-sub{font-size:16px}.ca-conc .ca-sortm{display:flex}}
     </style>
     <section class="ca-conc" aria-labelledby="ca-conc-title">
     <h2 id="ca-conc-title">December 2026 price concessions</h2>
@@ -78,9 +79,10 @@
     </table>
     <p class="ca-empty">No medicines match that search.</p>
     </div>
+    <h3 class="ca-h3">November price concessions (amended price)</h3><div class="ca-wrap ca-xwrap"><table><colgroup><col class="c-name"><col class="c-form"><col class="c-pack"><col class="c-price"><col class="c-added"></colgroup><thead><tr><th scope="col">Medicine</th><th scope="col">Strength &amp; form</th><th scope="col" class="ca-num">Pack</th><th scope="col" class="ca-num">Price</th><th scope="col">Update #</th></tr></thead><tbody class="ca-g0 ca-x"><tr><th scope="row">Aceclofenac</th><td>100mg tablets</td><td class="ca-num">60</td><td class="ca-num ca-price">£13.80<span class="ca-was">was £10.20</span></td><td class="ca-added">Amended 7 Dec</td></tr></tbody></table></div>
     <div class="ca-pink"><b>How did concessions affect your profit?</b> Your purchasing profit report is out on the 7th. Chat to your Business Manager to go through it.</div>
     <div class="ca-key">
-    <span style="flex-basis:100%;font-weight:600">Aceclofenac 100mg tablets (60): December prescriptions will be paid at the new NHS list price of £13.80, not the £9.50 in the December Drug Tariff. It isn’t a concession, so it’s not in the list above.</span>
+    <span style="flex-basis:100%;font-weight:600">Aceclofenac 100mg tablets (60): the manufacturer’s NHS list price went up to £13.80 from 1 November, so November prescriptions are paid at £13.80 and the £10.20 concession no longer applies. December prescriptions are also paid at £13.80, not the £9.50 in the December Drug Tariff.</span>
 <span style="font-weight:800">5 concessions this month</span>
 <span><span class="ca-ro" style="font-size:13px">Rolled over</span> Granted in November, carried into December</span>
 <span>MR modified-release · GR gastro-resistant · SF sugar free</span>
@@ -91,7 +93,7 @@
     (function(){var r=document.currentScript.previousElementSibling,i=r.querySelector('.ca-search'),m=r.querySelector('.ca-empty'),v='az';
     function q(x){return r.querySelectorAll(x)}
     function filter(){var t=i.value.trim().toLowerCase(),n=0,sec={};
-    q('tbody').forEach(function(b){if(b.classList.contains('ca-uh'))return;var mine=v=='az'?b.classList.contains('ca-az'):b.classList.contains('ca-ug');var s=mine&&(!t||(' '+b.textContent.toLowerCase().replace(/[^a-z0-9.%]+/g,' ')).indexOf(' '+t)>-1);b.hidden=!s;if(s){n++;if(b.dataset.u)sec[b.dataset.u]=1}});
+    q('tbody').forEach(function(b){if(b.classList.contains('ca-uh')||b.classList.contains('ca-x'))return;var mine=v=='az'?b.classList.contains('ca-az'):b.classList.contains('ca-ug');var s=mine&&(!t||(' '+b.textContent.toLowerCase().replace(/[^a-z0-9.%]+/g,' ')).indexOf(' '+t)>-1);b.hidden=!s;if(s){n++;if(b.dataset.u)sec[b.dataset.u]=1}});
     q('tbody.ca-uh').forEach(function(b){b.hidden=!(v=='u'&&sec[b.dataset.u])});m.style.display=n?'none':'block'}
     function setv(x){v=x;q('.ca-sort').forEach(function(b){var on=b.dataset.v==v;b.classList.toggle('on',on);var ic=b.querySelector('i');if(ic)ic.textContent=on?'↓':'↕';b.setAttribute('aria-pressed',on);var th=b.closest('th');if(th)th.setAttribute('aria-sort',on?(v=='az'?'ascending':'descending'):'none')});filter()}
     q('.ca-sort').forEach(function(b){b.addEventListener('click',function(){setv(b.dataset.v)})});

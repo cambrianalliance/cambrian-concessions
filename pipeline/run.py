@@ -151,7 +151,7 @@ def build_ewni_az(st):
         tabs=[]
         for t in yms[-3:][::-1]:
             ty,tm=map(int,t.split('-')); tabs.append((f'{M(tm)} {ty}','current.html' if t==yms[-1] else f'concessions-{t}.html',t==ym))
-        blk=az.page(gs,order,f'{M(m)} {y} price concessions',f'England, Wales & N. Ireland · All concessions A–Z · Last update – {ordn(last.day)} {Mon(last.month)}','Update #',key,src,pink,heads={'Rolled over':f'Rolled over from {M(pm)}'},tabs=tabs)
+        blk=az.page(gs,order,f'{M(m)} {y} price concessions',f'England, Wales & N. Ireland · All concessions A–Z · Last update – {ordn(last.day)} {Mon(last.month)}','Update #',key,src,pink,heads={'Rolled over':f'Rolled over from {M(pm)}'},tabs=tabs,extra=mon.get('extra'))
         page=wrap_page(blk,'Price concessions A–Z')
         open(f'{ROOT}/concessions-{ym}.html','w').write(page)
         if ym==yms[-1]:

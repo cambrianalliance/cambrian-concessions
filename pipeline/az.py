@@ -1,8 +1,15 @@
 """Searchable A–Z block (England or Scotland). Ported from the hand-built November page."""
 import html
-def page(groups, order, title, sub, colname, key_html, src_html, pink_html, heads=None, tabs=None):
+def page(groups, order, title, sub, colname, key_html, src_html, pink_html, heads=None, tabs=None, extra=None):
     heads=heads or {}
     e=html.escape
+    def _xrows(rows):
+        out=[]
+        for gi,r in enumerate(rows):
+            was=f'<span class="ca-was">was {e(r["was"])}</span>' if r.get('was') else ''
+            out.append(f'<tbody class="ca-g{gi%2} ca-x"><tr><th scope="row">{e(r["name"])}</th><td>{e(r["form"])}</td><td class="ca-num">{e(r["pack"])}</td><td class="ca-num ca-price">{e(r["price"])}{was}</td><td class="ca-added">{e(r.get("added",""))}</td></tr></tbody>')
+        return ''.join(out)
+    extra_html=''.join(f'<h3 class="ca-h3">{e(x["heading"])}</h3><div class="ca-wrap ca-xwrap"><table><colgroup><col class="c-name"><col class="c-form"><col class="c-pack"><col class="c-price"><col class="c-added"></colgroup><thead><tr><th scope="col">Medicine</th><th scope="col">Strength &amp; form</th><th scope="col" class="ca-num">Pack</th><th scope="col" class="ca-num">Price</th><th scope="col">{e(colname)}</th></tr></thead>{_xrows(x["rows"])}</table></div>' for x in (extra or []))
     tabs_html=('<nav class="ca-months" aria-label="Month">'+''.join(f'<a href="{h}" target="_self"'+(' class="on" aria-current="page"' if on else '')+f'>{e(l)}</a>' for l,h,on in tabs)+'</nav>') if tabs else ''
     letters=[]; body=[]
     for gi,g in enumerate(groups):
@@ -89,7 +96,8 @@ def page(groups, order, title, sub, colname, key_html, src_html, pink_html, head
     .ca-conc .ca-key span{{display:inline-flex;align-items:center;gap:6px}}
     .ca-conc .ca-src{{margin:12px 0 0;font-size:14px;line-height:1.5;font-weight:500}}
     .ca-conc .ca-months{{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 16px}}.ca-conc .ca-months a{{background:#fff;color:var(--navy);text-decoration:none;font-weight:700;font-size:15px;padding:9px 16px;border-radius:8px;box-shadow:0 1px 2px rgba(30,57,88,.08)}}.ca-conc .ca-months a:hover{{color:var(--blue)}}.ca-conc .ca-months a.on{{background:var(--blue);color:#fff}}
-@media (max-width:640px){{.ca-conc{{padding:24px 12px 30px;border-radius:0}}.ca-conc table{{width:100%;table-layout:fixed;font-size:14px}}.ca-conc col.c-name{{width:31%}}.ca-conc col.c-pack{{width:42px}}.ca-conc col.c-price{{width:66px}}.ca-conc col.c-form{{width:auto}}.ca-conc col.c-added,.ca-conc .ca-added,.ca-conc thead th:last-child{{display:none}}.ca-conc td,.ca-conc tbody th,.ca-conc thead th{{padding-left:8px;padding-right:8px}}.ca-conc thead th{{font-size:13px}}.ca-conc .ca-sub{{font-size:16px}}.ca-conc .ca-sortm{{display:flex}}}}
+.ca-conc .ca-h3{{margin:28px 0 12px;font-size:clamp(20px,2.6vw,26px);line-height:1.15;font-weight:800;letter-spacing:-.015em;color:var(--navy)}}
+@media (max-width:640px){{.ca-conc{{padding:24px 12px 30px;border-radius:0}}.ca-conc table{{width:100%;table-layout:fixed;font-size:14px}}.ca-conc col.c-name{{width:31%}}.ca-conc col.c-pack{{width:42px}}.ca-conc col.c-price{{width:74px}}.ca-conc col.c-form{{width:auto}}.ca-conc col.c-added,.ca-conc .ca-added,.ca-conc thead th:last-child{{display:none}}.ca-conc td,.ca-conc tbody th,.ca-conc thead th{{padding-left:8px;padding-right:8px}}.ca-conc thead th{{font-size:13px}}.ca-conc .ca-sub{{font-size:16px}}.ca-conc .ca-sortm{{display:flex}}}}
     </style>
     <section class="ca-conc" aria-labelledby="ca-conc-title">
     <h2 id="ca-conc-title">{e(title)}</h2>
@@ -109,6 +117,7 @@ def page(groups, order, title, sub, colname, key_html, src_html, pink_html, head
     </table>
     <p class="ca-empty">No medicines match that search.</p>
     </div>
+    {extra_html}
     {pink_html}
     <div class="ca-key">
     {key_html}
@@ -119,7 +128,7 @@ def page(groups, order, title, sub, colname, key_html, src_html, pink_html, head
     (function(){{var r=document.currentScript.previousElementSibling,i=r.querySelector('.ca-search'),m=r.querySelector('.ca-empty'),v='az';
     function q(x){{return r.querySelectorAll(x)}}
     function filter(){{var t=i.value.trim().toLowerCase(),n=0,sec={{}};
-    q('tbody').forEach(function(b){{if(b.classList.contains('ca-uh'))return;var mine=v=='az'?b.classList.contains('ca-az'):b.classList.contains('ca-ug');var s=mine&&(!t||(' '+b.textContent.toLowerCase().replace(/[^a-z0-9.%]+/g,' ')).indexOf(' '+t)>-1);b.hidden=!s;if(s){{n++;if(b.dataset.u)sec[b.dataset.u]=1}}}});
+    q('tbody').forEach(function(b){{if(b.classList.contains('ca-uh')||b.classList.contains('ca-x'))return;var mine=v=='az'?b.classList.contains('ca-az'):b.classList.contains('ca-ug');var s=mine&&(!t||(' '+b.textContent.toLowerCase().replace(/[^a-z0-9.%]+/g,' ')).indexOf(' '+t)>-1);b.hidden=!s;if(s){{n++;if(b.dataset.u)sec[b.dataset.u]=1}}}});
     q('tbody.ca-uh').forEach(function(b){{b.hidden=!(v=='u'&&sec[b.dataset.u])}});m.style.display=n?'none':'block'}}
     function setv(x){{v=x;q('.ca-sort').forEach(function(b){{var on=b.dataset.v==v;b.classList.toggle('on',on);var ic=b.querySelector('i');if(ic)ic.textContent=on?'↓':'↕';b.setAttribute('aria-pressed',on);var th=b.closest('th');if(th)th.setAttribute('aria-sort',on?(v=='az'?'ascending':'descending'):'none')}});filter()}}
     q('.ca-sort').forEach(function(b){{b.addEventListener('click',function(){{setv(b.dataset.v)}})}});

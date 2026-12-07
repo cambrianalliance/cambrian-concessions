@@ -1,4 +1,3 @@
-september-5th https://cpe.org.uk/our-news/september-2026-price-concessions-5th-update
-numark-oct https://numarknet.com/news/2026-11/october-2026-adjusted-prices-scotland
 numark-nov https://numarknet.com/news/2026-12/november-2026-adjusted-prices-scotland
-numark-list https://numarknet.com/news?category=adjusted-prices
+numark-dec https://numarknet.com/news/2026-12/december-2026-adjusted-prices-scotland
+numark-sep https://numarknet.com/news/2026-10/september-2026-adjusted-prices-scotland

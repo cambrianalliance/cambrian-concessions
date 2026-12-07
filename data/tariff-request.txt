@@ -6,3 +6,4 @@ phs-part7-nov-2026.html https://publichealthscotland.scot/resources-and-tools/me
 phs-download-part7.html https://publichealthscotland.scot/resources-and-tools/medical-practice-and-pharmaceuticals/scottish-drug-tariff/drugs-and-preparations/download-part-7/
 cpe-feed.xml https://cpe.org.uk/feed/?post_type=our-latest-news
 cpe-concessions.html https://cpe.org.uk/funding-and-reimbursement/reimbursement/price-concessions/
+sco-az5.png https://websitefilehosting.blob.core.windows.net/public/website-media/Sco%20-%20AZ5.png

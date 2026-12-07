@@ -1,0 +1,32 @@
+Aciclovir Tabs 400mg | 56 | 4.40
+Amoxicillin Susp 250mg/5ml | 100ml | 2.44
+Apixaban Tabs 5mg | 56 | 3.91
+Bisoprolol Tabs 3.75mg | 28 | 1.09
+Candesartan Tabs 2mg | 7 | 2.64
+Carbamazepine Tabs 200mg | 84 | 5.55
+Cefalexin Tabs 250mg | 28 | 4.88
+Digoxin Tabs 125mcg | 28 | 4.34
+Esomeprazole GR Tabs 40mg | 28 | 4.30
+Famotidine Tabs 20mg | 28 | 1.92
+Fenofibrate micronised Caps 200mg | 28 | 7.93
+Fesoterodine MR Tabs 4mg | 28 | 8.86
+Fesoterodine MR Tabs 8mg | 28 | 9.35
+Lacidipine Tabs 4mg | 28 | 4.59
+Lacosamide Tabs 100mg | 56 | 4.00
+Lamotrigine Tabs 100mg | 56 | 5.23
+Levothyroxine sodium Tabs 25mcg | 28 | 3.54
+Lisinopril/Hydrochorothiazide Tabs 20mg/12.5mg | 28 | 11.24
+Morphine sulfate Amps 10mg/1ml | 10 | 3.49
+Oxybutynin MR Tabs 5mg | 28 | 25.75
+Oxytetracycline Tabs 250mg | 28 | 60.96
+Perindopril erbumine Tabs 2mg | 30 | 2.50
+Phenobarbital Tabs 30mg | 28 | 4.67
+Ramipril Tabs 10mg | 28 | 8.99
+Sildenafil Tabs 25mg | 4 | 0.99
+Simvastatin Tabs 40mg | 28 | 2.62
+Sotalol Tabs 40mg | 28 | 7.84
+Sotalol Tabs 80mg | 28 | 12.55
+Sumatriptan Tabs 100mg | 6 | 2.69
+Venlafaxine Tabs 37.5mg | 56 | 9.58
+Venlafaxine Tabs 75mg | 56 | 17.40
+Venlafaxine MR Caps 75mg | 28 | 2.59

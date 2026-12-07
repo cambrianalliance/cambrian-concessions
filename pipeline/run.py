@@ -96,7 +96,7 @@ def month_lines(st,ym,upto=None):
     return merged
 def prev_keys(st,ym):
     p=st['months'].get(prev_ym(ym))
-    if not p: return None
+    if not p or p.get('incomplete'): return None
     return {(d,pk_) for u in p['updates'] for d,pk_,_ in u['lines']}|{tuple(x) for x in p.get('keys',[])}
 def card_split(d):
     w=d.split(' '); return w[0], short(' '.join(w[1:]))
@@ -209,41 +209,54 @@ def scotland(get):
         if ln['pence']>b[1]: adj[ln['raw']+'|'+ln['pack']]=ln
     mon=st['months'].setdefault(ym,{'published':{},'updates':[]})
     changed=[k for k,v in adj.items() if mon['published'].get(k,{}).get('pence')!=v['pence']]
-    removed=[k for k in mon['published'] if k not in adj]
+    removed=[k for k in mon['published'] if k not in adj and mon['published'][k].get('live',True)]
     if changed:
-        label=f'{d.day} {M(m)} update'
+        n=len(mon['updates'])+1; label=f'{ordn(n)} update'
         rows=[]
         for k in changed:
-            n,f=SP.parse(adj[k]['raw']); rows.append({'name':n,'form':f,'pack':adj[k]['pack'],'price':f"£{adj[k]['pence']/100:,.2f}",'was':'','new':False})
-        gs=group(rows); title=f'{M(m)} adjusted prices'; sub=f'Scotland · {label}'
+            nm,f=SP.parse(adj[k]['raw']); rows.append({'name':nm,'form':f,'pack':adj[k]['pack'],'price':f"£{adj[k]['pence']/100:,.2f}",'was':'','new':False})
+        gs=group(rows); title=f'{M(m)} adjusted prices'; sub=f'Scotland · {label} · {d.day} {M(m)}'
         slug=f'scot-{ym}-{d.day:02d}'
-        pdf=f'{ROOT}/out/{ym}/{M(m)} adjusted prices - Scotland ({d.day} {Mon(m)}).pdf'
-        n=cards.build(gs,title,sub,pdf,f'{ROOT}/out/{ym}/{slug}-png',show_key=False,browser=BROWSER[0])
+        pdf=f'{ROOT}/out/{ym}/{M(m)} adjusted prices - Scotland - {label} ({d.day} {Mon(m)}).pdf'
+        cn=cards.build(gs,title,sub,pdf,f'{ROOT}/out/{ym}/{slug}-png',show_key=False,browser=BROWSER[0])
         blk=EB.block(gs,title,sub,f'{len(rows)} lines in this update · MR modified-release · GR gastro-resistant · SF sugar free')
         art='<a href="https://ecassweb.co.uk/news/article/981" style="color:#1e3958;">e-CASS Web article</a>'
-        intro=f'New {M(m)} adjusted prices for lines in Scotland have been reported and are now available to view below or in our rolling monthly {art}, where you will see a full, searchable monthly A–Z list.'
-        outbox(slug,'scot',f'❗Adjusted Prices - {d.day} {Mon(m)} update - Scotland',f'{len(rows)} lines',EB.shell(blk,intro))
-        NOTIFY.append({'region':'Scotland','title':f'{M(m)} adjusted prices ({d.day} {Mon(m)})','lines':len(rows),'cards':n,'pdf':pdf,'png':f'{ROOT}/out/{ym}/{slug}-png/card-1.png','email':slug,'az':PAGES+'scotland.html'})
-        for k in changed: mon['published'][k]={'pence':adj[k]['pence'],'label':label}
-        mon['updates'].append({'date':d.isoformat(),'keys':changed})
+        intro=f'The {label} for {M(m)} adjusted prices for lines in Scotland has been reported and is now available to view below or in our rolling monthly {art}, where you will see a full, searchable monthly A–Z list.'
+        outbox(slug,'scot',f'❗Adjusted Prices - {ordn(n)} {Mon(m)} update - Scotland',f'{len(rows)} lines',EB.shell(blk,intro))
+        NOTIFY.append({'region':'Scotland','title':f'{M(m)} adjusted prices, {label} ({d.day} {Mon(m)})','lines':len(rows),'cards':cn,'pdf':pdf,'png':f'{ROOT}/out/{ym}/{slug}-png/card-1.png','email':slug,'az':PAGES+'scotland.html'})
+        for k in changed: mon['published'][k]={'pence':adj[k]['pence'],'label':label,'raw':adj[k]['raw'],'pack':adj[k]['pack']}
+        mon['updates'].append({'date':d.isoformat(),'label':label,'keys':changed})
     for k in removed: mon['published'].pop(k,None)
-    if changed or removed or not os.path.exists(f'{ROOT}/scotland.html'): build_scot_az(st,ym,adj,d)
+    if changed or removed or not os.path.exists(f'{ROOT}/scotland.html'): build_scot_az(st)
     save('scot',st)
-def build_scot_az(st,ym,adj,d):
-    y,m=map(int,ym.split('-')); mon=st['months'][ym]
-    if not mon['published']:
-        blk=f'<section style="font-family:Inter,Arial,sans-serif;color:#1e3958;background:#eef2f6;padding:32px 24px;"><h2 style="margin:0 0 8px;font-size:28px;">{M(m)} {y} adjusted prices</h2><p style="margin:0;font-weight:600;">Scotland · No adjusted prices for {M(m)} yet. This list updates as soon as they come in.</p></section>'
-    else:
+def build_scot_az(st):
+    yms=sorted(st['months'])[-3:]
+    for ym in yms:
+        y,m=map(int,ym.split('-')); mon=st['months'][ym]
+        tabs=[(f'{M(int(t[5:]))} {t[:4]}','scotland.html' if t==yms[-1] else f'scotland-{t}.html',t==ym) for t in yms[::-1]]
         rows=[]
         for k,v in mon['published'].items():
-            n,f=SP.parse(adj[k]['raw'] if k in adj else k.split('|')[0])
-            rows.append({'name':n,'form':f,'pack':k.split('|')[1],'price':f"£{v['pence']/100:,.2f}",'was':'','added':v['label'],'ro':False,'new':False})
-        gs=group(rows); order=[f"{datetime.date.fromisoformat(u['date']).day} {M(m)} update" for u in reversed(mon['updates'])]
-        key=f'<span style="font-weight:800">{len(rows)} adjusted prices this month</span>\n<span>MR modified-release · GR gastro-resistant · SF sugar free</span>'
+            nm,f=SP.parse(v['raw'])
+            rows.append({'name':nm,'form':f,'pack':v['pack'],'price':f"£{v['pence']/100:,.2f}",'was':'','added':v['label'],'ro':False,'new':False})
+        gs=group(rows)
+        ups=mon['updates']; order=[u['label'] for u in reversed(ups)]
+        heads={u['label']:(f"{u['label']} · {datetime.date.fromisoformat(u['date']).day} {Mon(datetime.date.fromisoformat(u['date']).month)}" if u.get('date') else u['label']) for u in ups}
+        dates=[datetime.date.fromisoformat(u['date']) for u in ups if u.get('date')]
+        last=f' · Last update – {ordn(max(dates).day)} {Mon(max(dates).month)}' if dates else ''
+        if rows:
+            key=f'<span style="font-weight:800">{len(rows)} adjusted prices this month</span>\n<span>MR modified-release · GR gastro-resistant · SF sugar free</span>'
+        else:
+            key=f'<span style="font-weight:800">No adjusted prices for {M(m)} yet. This list updates as soon as they come in.</span>'
         src=f'Source: Community Pharmacy Scotland. Adjusted prices apply to {M(m)} {y} only.'
         pink='<div class="ca-pink"><b>How did adjusted prices affect your profit?</b> Your purchasing profit report is out on the 7th. Chat to your Business Manager to go through it.</div>'
-        blk=az.page(gs,list(dict.fromkeys(order)),f'{M(m)} {y} adjusted prices',f'Scotland · All adjusted prices A–Z · Last update – {ordn(d.day)} {Mon(d.month)}','Updated',key,src,pink)
-    open(f'{ROOT}/scotland.html','w').write(wrap_page(blk,'Adjusted prices A–Z (Scotland)'))
+        blk=az.page(gs,order,f'{M(m)} {y} adjusted prices',f'Scotland · All adjusted prices A–Z{last}','Update #',key,src,pink,heads=heads,tabs=tabs)
+        if not rows:
+            i=blk.index('<div class="ca-tools">'); j=blk.index('<div class="ca-pink">')
+            blk=blk[:i]+f'<div class="ca-wrap" style="padding:28px 24px;font-size:17px;font-weight:600;">No adjusted prices for {M(m)} yet. This list updates as soon as CPS confirms them.</div>\n'+blk[j:]
+            blk=blk.replace(key,'')
+        page=wrap_page(blk,'Adjusted prices A–Z (Scotland)')
+        open(f'{ROOT}/scotland-{ym}.html','w').write(page)
+        if ym==yms[-1]: open(f'{ROOT}/scotland.html','w').write(page)
 
 def outbox(slug,region,subject,preview,html_):
     os.makedirs(f'{ROOT}/emails/outbox',exist_ok=True)

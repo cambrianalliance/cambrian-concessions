@@ -1,0 +1,77 @@
+Aciclovir Tabs 400mg | 56 | 4.00
+Amoxicillin Caps 250mg | 21 | 1.98
+Amoxicillin Caps 500mg | 21 | 1.70
+Amoxicillin Susp 125mg/5ml | 100ml | 1.52
+Apixaban Tabs 2.5mg | 60 | 2.73
+Apixaban Tabs 5mg | 56 | 3.90
+Bicalutamide Tabs 50mg | 28 | 9.24
+Bicalutamide Tabs 150mg | 28 | 5.94
+Candesartan Tabs 2mg | 7 | 2.14
+Carbamazepine Tabs 100mg | 84 | 3.09
+Carbocisteine Caps 375mg | 120 | 3.50
+Cefalexin Tabs 500mg | 21 | 3.45
+Cefalexin Caps 500mg | 21 | 4.64
+Chlordiazepoxide Caps 5mg | 100 | 106.00
+Chlordiazepoxide Caps 10mg | 100 | 106.00
+Clarithromycin Susp 125mg/5ml | 70ml | 15.69
+Clarithromycin Susp 250mg/5ml | 70ml | 26.30
+Co-amoxiclav Tabs 500mg/125mg | 21 | 2.43
+Dapagliflozin Tabs 10mg | 28 | 3.75
+Digoxin Tabs 250mcg | 28 | 2.24
+Doxazosin Tabs 4mg | 28 | 1.60
+Doxazosin Tabs 8mg | 28 | 39.41
+Duloxetine GR Caps 30mg | 28 | 2.48
+Duloxetine GR Caps 60mg | 28 | 3.07
+Esomeprazole GR Tabs 40mg | 28 | 3.53
+Flucloxacillin Caps 250mg | 28 | 3.12
+Flucloxacillin Soln 125mg/5ml | 100ml | 2.57
+Flucloxacillin SF Soln 125mg/5ml | 100ml | 24.86
+Fluoxetine Caps 60mg | 30 | 5.40
+Galantamine MR Caps 8mg | 28 | 33.84
+Galantamine MR Caps 16mg | 28 | 42.10
+Galantamine MR Caps 24mg | 28 | 48.88
+Isosorbide Mononitrate MR Tabs 60mg | 28 | 4.30
+Ketoprofen Gel 2.5% | 100g | 9.90
+Lamotrigine Tabs 25mg | 56 | 2.05
+Lamotrigine Tabs 50mg | 56 | 3.55
+Lamotrigine Tabs 100mg | 56 | 4.22
+Lamotrigine Tabs 200mg | 56 | 6.48
+Lercanidipine Tabs 10mg | 28 | 1.59
+Levetiracetam SF Soln 100mg/ml | 300ml | 6.95
+Levetiracetam Tabs 250mg | 60 | 7.97
+Levetiracetam Tabs 500mg | 60 | 4.23
+Levetiracetam Tabs 750mg | 60 | 5.74
+Levothyroxine sodium Tabs 50mcg | 28 | 2.88
+Levothyroxine sodium Tabs 100mcg | 28 | 3.29
+Lisinopril/Hydrochlorothiazide Tabs 10mg/12.5mg | 28 | 10.45
+Metformin MR Tabs 500mg | 56 | 1.91
+Mirtazapine Tabs 15mg | 28 | 1.32
+Mirtazapine Tabs 30mg | 28 | 1.39
+Nabumetone Tabs 500mg | 56 | 103.25
+Nitrazepam Soln 2.5mg/5ml | 70ml | 170.47
+Nizatidine Caps 150mg | 30 | 76.41
+Nizatidine Caps 300mg | 30 | 105.78
+Ondansetron Tabs 4mg | 10 | 6.35
+Oxazepam Tabs 15mg | 28 | 7.75
+Oxybutynin Tabs 5mg | 56 | 8.55
+Oxytetracycline Tabs 250mg | 28 | 53.94
+Perindopril erbumine Tabs 2mg | 30 | 3.49
+Perindopril erbumine Tabs 4mg | 30 | 6.66
+Perindopril erbumine Tabs 8mg | 30 | 10.29
+Phenobarbital Tabs 30mg | 28 | 4.59
+Phenoxymethylpenicillin Tabs 250mg | 28 | 1.68
+Phenoxymethylpenicillin Soln 125mg/5ml | 100ml | 7.99
+Phenoxymethylpenicillin Soln 250mg/5ml | 100ml | 9.36
+Phenoxymethylpenicillin SF Soln 250mg/5ml | 100ml | 7.99
+Promethazine hydrochloride Tabs 25mg | 56 | 18.99
+Ramipril Tabs 10mg | 28 | 7.72
+Ramipril Caps 10mg | 28 | 5.80
+Rivaroxaban Tabs 20mg | 28 | 1.13
+Rivastigmine Caps 1.5mg | 28 | 6.47
+Rivastigmine Caps 3mg | 28 | 8.38
+Simvastatin Tabs 40mg | 28 | 1.28
+Sotalol Tabs 80mg | 28 | 12.00
+Timolol maleate Eye drops 0.25% | 5ml | 3.74
+Travoprost Eye drops 40mcg/ml | 2.5ml | 3.49
+Venlafaxine Tabs 37.5mg | 56 | 8.71
+Venlafaxine MR Caps 225mg | 28 | 13.98

@@ -1,5 +1,1803 @@
 {
  "months": {
+  "2026-10": {
+   "published": {
+    "Alendronic acid Tabs 70mg|4": {
+     "pence": 650,
+     "label": "1st update",
+     "raw": "Alendronic acid Tabs 70mg",
+     "pack": "4",
+     "live": false
+    },
+    "Amoxicillin Caps 250mg|21": {
+     "pence": 198,
+     "label": "Final update",
+     "raw": "Amoxicillin Caps 250mg",
+     "pack": "21",
+     "live": false
+    },
+    "Amoxicillin Caps 500mg|21": {
+     "pence": 170,
+     "label": "Final update",
+     "raw": "Amoxicillin Caps 500mg",
+     "pack": "21",
+     "live": false
+    },
+    "Famotidine Tabs 20mg|28": {
+     "pence": 171,
+     "label": "1st update",
+     "raw": "Famotidine Tabs 20mg",
+     "pack": "28",
+     "live": false
+    },
+    "Flucloxacillin Soln 250mg/5ml|100ml": {
+     "pence": 1605,
+     "label": "1st update",
+     "raw": "Flucloxacillin Soln 250mg/5ml",
+     "pack": "100ml",
+     "live": false
+    },
+    "Promethazine hydrochloride Tabs 10mg|56": {
+     "pence": 1039,
+     "label": "1st update",
+     "raw": "Promethazine hydrochloride Tabs 10mg",
+     "pack": "56",
+     "live": false
+    },
+    "Promethazine hydrochloride Tabs 25mg|56": {
+     "pence": 1899,
+     "label": "Final update",
+     "raw": "Promethazine hydrochloride Tabs 25mg",
+     "pack": "56",
+     "live": false
+    },
+    "Sotalol Tabs 80mg|28": {
+     "pence": 1200,
+     "label": "Final update",
+     "raw": "Sotalol Tabs 80mg",
+     "pack": "28",
+     "live": false
+    },
+    "Acamprosate GR Tabs 333mg|168": {
+     "pence": 5145,
+     "label": "2nd update",
+     "raw": "Acamprosate GR Tabs 333mg",
+     "pack": "168",
+     "live": false
+    },
+    "Amoxicillin Susp 250mg/5ml|100ml": {
+     "pence": 209,
+     "label": "2nd update",
+     "raw": "Amoxicillin Susp 250mg/5ml",
+     "pack": "100ml",
+     "live": false
+    },
+    "Atorvastatin Tabs 40mg|28": {
+     "pence": 115,
+     "label": "2nd update",
+     "raw": "Atorvastatin Tabs 40mg",
+     "pack": "28",
+     "live": false
+    },
+    "Chloramphenicol Eye drops 0.5%|10ml": {
+     "pence": 399,
+     "label": "2nd update",
+     "raw": "Chloramphenicol Eye drops 0.5%",
+     "pack": "10ml",
+     "live": false
+    },
+    "Co-amilofruse Tabs 2.5mg/20mg|28": {
+     "pence": 425,
+     "label": "2nd update",
+     "raw": "Co-amilofruse Tabs 2.5mg/20mg",
+     "pack": "28",
+     "live": false
+    },
+    "Codeine Tabs 15mg|28": {
+     "pence": 147,
+     "label": "2nd update",
+     "raw": "Codeine Tabs 15mg",
+     "pack": "28",
+     "live": false
+    },
+    "Digoxin Tabs 62.5mcg|28": {
+     "pence": 446,
+     "label": "2nd update",
+     "raw": "Digoxin Tabs 62.5mcg",
+     "pack": "28",
+     "live": false
+    },
+    "Digoxin Tabs 125mcg|28": {
+     "pence": 412,
+     "label": "2nd update",
+     "raw": "Digoxin Tabs 125mcg",
+     "pack": "28",
+     "live": false
+    },
+    "Fluoxetine Soln 20mg/5ml|70ml": {
+     "pence": 2089,
+     "label": "2nd update",
+     "raw": "Fluoxetine Soln 20mg/5ml",
+     "pack": "70ml",
+     "live": false
+    },
+    "Gabapentin SF Soln 50mg/ml|150ml": {
+     "pence": 1760,
+     "label": "2nd update",
+     "raw": "Gabapentin SF Soln 50mg/ml",
+     "pack": "150ml",
+     "live": false
+    },
+    "Lansoprazole Orodispersible Tabs 15mg|28": {
+     "pence": 450,
+     "label": "2nd update",
+     "raw": "Lansoprazole Orodispersible Tabs 15mg",
+     "pack": "28",
+     "live": false
+    },
+    "Lansoprazole Orodispersible Tabs 30mg|28": {
+     "pence": 1296,
+     "label": "2nd update",
+     "raw": "Lansoprazole Orodispersible Tabs 30mg",
+     "pack": "28",
+     "live": false
+    },
+    "Levothyroxine sodium Tabs 25mcg|28": {
+     "pence": 295,
+     "label": "2nd update",
+     "raw": "Levothyroxine sodium Tabs 25mcg",
+     "pack": "28",
+     "live": false
+    },
+    "Lymecycline Caps 408mg|28": {
+     "pence": 900,
+     "label": "2nd update",
+     "raw": "Lymecycline Caps 408mg",
+     "pack": "28",
+     "live": false
+    },
+    "Lymecycline Caps 408mg|56": {
+     "pence": 1800,
+     "label": "2nd update",
+     "raw": "Lymecycline Caps 408mg",
+     "pack": "56",
+     "live": false
+    },
+    "Mometasone Furoate Cream 0.1%|100g": {
+     "pence": 1311,
+     "label": "2nd update",
+     "raw": "Mometasone Furoate Cream 0.1%",
+     "pack": "100g",
+     "live": false
+    },
+    "Naratriptan Tabs 2.5mg|6": {
+     "pence": 510,
+     "label": "2nd update",
+     "raw": "Naratriptan Tabs 2.5mg",
+     "pack": "6",
+     "live": false
+    },
+    "Naratriptan Tabs 2.5mg|12": {
+     "pence": 1020,
+     "label": "2nd update",
+     "raw": "Naratriptan Tabs 2.5mg",
+     "pack": "12",
+     "live": false
+    },
+    "Nifedipine Caps 5mg|90": {
+     "pence": 6695,
+     "label": "2nd update",
+     "raw": "Nifedipine Caps 5mg",
+     "pack": "90",
+     "live": false
+    },
+    "Nortriptyline Tabs 25mg|100": {
+     "pence": 1649,
+     "label": "2nd update",
+     "raw": "Nortriptyline Tabs 25mg",
+     "pack": "100",
+     "live": false
+    },
+    "Oxybutynin MR Tabs 5mg|28": {
+     "pence": 2525,
+     "label": "2nd update",
+     "raw": "Oxybutynin MR Tabs 5mg",
+     "pack": "28",
+     "live": false
+    },
+    "Quetiapine Tabs 25mg|60": {
+     "pence": 250,
+     "label": "2nd update",
+     "raw": "Quetiapine Tabs 25mg",
+     "pack": "60",
+     "live": false
+    },
+    "Tamoxifen Tabs 20mg|30": {
+     "pence": 351,
+     "label": "2nd update",
+     "raw": "Tamoxifen Tabs 20mg",
+     "pack": "30",
+     "live": false
+    },
+    "Ticagrelor Tabs 90mg|56": {
+     "pence": 399,
+     "label": "2nd update",
+     "raw": "Ticagrelor Tabs 90mg",
+     "pack": "56",
+     "live": false
+    },
+    "Aciclovir Tabs 400mg|56": {
+     "pence": 400,
+     "label": "Final update",
+     "raw": "Aciclovir Tabs 400mg",
+     "pack": "56",
+     "live": false
+    },
+    "Amoxicillin Susp 125mg/5ml|100ml": {
+     "pence": 152,
+     "label": "Final update",
+     "raw": "Amoxicillin Susp 125mg/5ml",
+     "pack": "100ml",
+     "live": false
+    },
+    "Apixaban Tabs 2.5mg|60": {
+     "pence": 273,
+     "label": "Final update",
+     "raw": "Apixaban Tabs 2.5mg",
+     "pack": "60",
+     "live": false
+    },
+    "Apixaban Tabs 5mg|56": {
+     "pence": 390,
+     "label": "Final update",
+     "raw": "Apixaban Tabs 5mg",
+     "pack": "56",
+     "live": false
+    },
+    "Bicalutamide Tabs 50mg|28": {
+     "pence": 924,
+     "label": "Final update",
+     "raw": "Bicalutamide Tabs 50mg",
+     "pack": "28",
+     "live": false
+    },
+    "Bicalutamide Tabs 150mg|28": {
+     "pence": 594,
+     "label": "Final update",
+     "raw": "Bicalutamide Tabs 150mg",
+     "pack": "28",
+     "live": false
+    },
+    "Candesartan Tabs 2mg|7": {
+     "pence": 214,
+     "label": "Final update",
+     "raw": "Candesartan Tabs 2mg",
+     "pack": "7",
+     "live": false
+    },
+    "Carbamazepine Tabs 100mg|84": {
+     "pence": 309,
+     "label": "Final update",
+     "raw": "Carbamazepine Tabs 100mg",
+     "pack": "84",
+     "live": false
+    },
+    "Carbocisteine Caps 375mg|120": {
+     "pence": 350,
+     "label": "Final update",
+     "raw": "Carbocisteine Caps 375mg",
+     "pack": "120",
+     "live": false
+    },
+    "Cefalexin Tabs 500mg|21": {
+     "pence": 345,
+     "label": "Final update",
+     "raw": "Cefalexin Tabs 500mg",
+     "pack": "21",
+     "live": false
+    },
+    "Cefalexin Caps 500mg|21": {
+     "pence": 464,
+     "label": "Final update",
+     "raw": "Cefalexin Caps 500mg",
+     "pack": "21",
+     "live": false
+    },
+    "Chlordiazepoxide Caps 5mg|100": {
+     "pence": 10600,
+     "label": "Final update",
+     "raw": "Chlordiazepoxide Caps 5mg",
+     "pack": "100",
+     "live": false
+    },
+    "Chlordiazepoxide Caps 10mg|100": {
+     "pence": 10600,
+     "label": "Final update",
+     "raw": "Chlordiazepoxide Caps 10mg",
+     "pack": "100",
+     "live": false
+    },
+    "Clarithromycin Susp 125mg/5ml|70ml": {
+     "pence": 1569,
+     "label": "Final update",
+     "raw": "Clarithromycin Susp 125mg/5ml",
+     "pack": "70ml",
+     "live": false
+    },
+    "Clarithromycin Susp 250mg/5ml|70ml": {
+     "pence": 2630,
+     "label": "Final update",
+     "raw": "Clarithromycin Susp 250mg/5ml",
+     "pack": "70ml",
+     "live": false
+    },
+    "Co-amoxiclav Tabs 500mg/125mg|21": {
+     "pence": 243,
+     "label": "Final update",
+     "raw": "Co-amoxiclav Tabs 500mg/125mg",
+     "pack": "21",
+     "live": false
+    },
+    "Dapagliflozin Tabs 10mg|28": {
+     "pence": 375,
+     "label": "Final update",
+     "raw": "Dapagliflozin Tabs 10mg",
+     "pack": "28",
+     "live": false
+    },
+    "Digoxin Tabs 250mcg|28": {
+     "pence": 224,
+     "label": "Final update",
+     "raw": "Digoxin Tabs 250mcg",
+     "pack": "28",
+     "live": false
+    },
+    "Doxazosin Tabs 4mg|28": {
+     "pence": 160,
+     "label": "Final update",
+     "raw": "Doxazosin Tabs 4mg",
+     "pack": "28",
+     "live": false
+    },
+    "Doxazosin Tabs 8mg|28": {
+     "pence": 3941,
+     "label": "Final update",
+     "raw": "Doxazosin Tabs 8mg",
+     "pack": "28",
+     "live": false
+    },
+    "Duloxetine GR Caps 30mg|28": {
+     "pence": 248,
+     "label": "Final update",
+     "raw": "Duloxetine GR Caps 30mg",
+     "pack": "28",
+     "live": false
+    },
+    "Duloxetine GR Caps 60mg|28": {
+     "pence": 307,
+     "label": "Final update",
+     "raw": "Duloxetine GR Caps 60mg",
+     "pack": "28",
+     "live": false
+    },
+    "Esomeprazole GR Tabs 40mg|28": {
+     "pence": 353,
+     "label": "Final update",
+     "raw": "Esomeprazole GR Tabs 40mg",
+     "pack": "28",
+     "live": false
+    },
+    "Flucloxacillin Caps 250mg|28": {
+     "pence": 312,
+     "label": "Final update",
+     "raw": "Flucloxacillin Caps 250mg",
+     "pack": "28",
+     "live": false
+    },
+    "Flucloxacillin Soln 125mg/5ml|100ml": {
+     "pence": 257,
+     "label": "Final update",
+     "raw": "Flucloxacillin Soln 125mg/5ml",
+     "pack": "100ml",
+     "live": false
+    },
+    "Flucloxacillin SF Soln 125mg/5ml|100ml": {
+     "pence": 2486,
+     "label": "Final update",
+     "raw": "Flucloxacillin SF Soln 125mg/5ml",
+     "pack": "100ml",
+     "live": false
+    },
+    "Fluoxetine Caps 60mg|30": {
+     "pence": 540,
+     "label": "Final update",
+     "raw": "Fluoxetine Caps 60mg",
+     "pack": "30",
+     "live": false
+    },
+    "Galantamine MR Caps 8mg|28": {
+     "pence": 3384,
+     "label": "Final update",
+     "raw": "Galantamine MR Caps 8mg",
+     "pack": "28",
+     "live": false
+    },
+    "Galantamine MR Caps 16mg|28": {
+     "pence": 4210,
+     "label": "Final update",
+     "raw": "Galantamine MR Caps 16mg",
+     "pack": "28",
+     "live": false
+    },
+    "Galantamine MR Caps 24mg|28": {
+     "pence": 4888,
+     "label": "Final update",
+     "raw": "Galantamine MR Caps 24mg",
+     "pack": "28",
+     "live": false
+    },
+    "Isosorbide Mononitrate MR Tabs 60mg|28": {
+     "pence": 430,
+     "label": "Final update",
+     "raw": "Isosorbide Mononitrate MR Tabs 60mg",
+     "pack": "28",
+     "live": false
+    },
+    "Ketoprofen Gel 2.5%|100g": {
+     "pence": 990,
+     "label": "Final update",
+     "raw": "Ketoprofen Gel 2.5%",
+     "pack": "100g",
+     "live": false
+    },
+    "Lamotrigine Tabs 25mg|56": {
+     "pence": 205,
+     "label": "Final update",
+     "raw": "Lamotrigine Tabs 25mg",
+     "pack": "56",
+     "live": false
+    },
+    "Lamotrigine Tabs 50mg|56": {
+     "pence": 355,
+     "label": "Final update",
+     "raw": "Lamotrigine Tabs 50mg",
+     "pack": "56",
+     "live": false
+    },
+    "Lamotrigine Tabs 100mg|56": {
+     "pence": 422,
+     "label": "Final update",
+     "raw": "Lamotrigine Tabs 100mg",
+     "pack": "56",
+     "live": false
+    },
+    "Lamotrigine Tabs 200mg|56": {
+     "pence": 648,
+     "label": "Final update",
+     "raw": "Lamotrigine Tabs 200mg",
+     "pack": "56",
+     "live": false
+    },
+    "Lercanidipine Tabs 10mg|28": {
+     "pence": 159,
+     "label": "Final update",
+     "raw": "Lercanidipine Tabs 10mg",
+     "pack": "28",
+     "live": false
+    },
+    "Levetiracetam SF Soln 100mg/ml|300ml": {
+     "pence": 695,
+     "label": "Final update",
+     "raw": "Levetiracetam SF Soln 100mg/ml",
+     "pack": "300ml",
+     "live": false
+    },
+    "Levetiracetam Tabs 250mg|60": {
+     "pence": 797,
+     "label": "Final update",
+     "raw": "Levetiracetam Tabs 250mg",
+     "pack": "60",
+     "live": false
+    },
+    "Levetiracetam Tabs 500mg|60": {
+     "pence": 423,
+     "label": "Final update",
+     "raw": "Levetiracetam Tabs 500mg",
+     "pack": "60",
+     "live": false
+    },
+    "Levetiracetam Tabs 750mg|60": {
+     "pence": 574,
+     "label": "Final update",
+     "raw": "Levetiracetam Tabs 750mg",
+     "pack": "60",
+     "live": false
+    },
+    "Levothyroxine sodium Tabs 50mcg|28": {
+     "pence": 288,
+     "label": "Final update",
+     "raw": "Levothyroxine sodium Tabs 50mcg",
+     "pack": "28",
+     "live": false
+    },
+    "Levothyroxine sodium Tabs 100mcg|28": {
+     "pence": 329,
+     "label": "Final update",
+     "raw": "Levothyroxine sodium Tabs 100mcg",
+     "pack": "28",
+     "live": false
+    },
+    "Lisinopril/Hydrochlorothiazide Tabs 10mg/12.5mg|28": {
+     "pence": 1045,
+     "label": "Final update",
+     "raw": "Lisinopril/Hydrochlorothiazide Tabs 10mg/12.5mg",
+     "pack": "28",
+     "live": false
+    },
+    "Metformin MR Tabs 500mg|56": {
+     "pence": 191,
+     "label": "Final update",
+     "raw": "Metformin MR Tabs 500mg",
+     "pack": "56",
+     "live": false
+    },
+    "Mirtazapine Tabs 15mg|28": {
+     "pence": 132,
+     "label": "Final update",
+     "raw": "Mirtazapine Tabs 15mg",
+     "pack": "28",
+     "live": false
+    },
+    "Mirtazapine Tabs 30mg|28": {
+     "pence": 139,
+     "label": "Final update",
+     "raw": "Mirtazapine Tabs 30mg",
+     "pack": "28",
+     "live": false
+    },
+    "Nabumetone Tabs 500mg|56": {
+     "pence": 10325,
+     "label": "Final update",
+     "raw": "Nabumetone Tabs 500mg",
+     "pack": "56",
+     "live": false
+    },
+    "Nitrazepam Soln 2.5mg/5ml|70ml": {
+     "pence": 17047,
+     "label": "Final update",
+     "raw": "Nitrazepam Soln 2.5mg/5ml",
+     "pack": "70ml",
+     "live": false
+    },
+    "Nizatidine Caps 150mg|30": {
+     "pence": 7641,
+     "label": "Final update",
+     "raw": "Nizatidine Caps 150mg",
+     "pack": "30",
+     "live": false
+    },
+    "Nizatidine Caps 300mg|30": {
+     "pence": 10578,
+     "label": "Final update",
+     "raw": "Nizatidine Caps 300mg",
+     "pack": "30",
+     "live": false
+    },
+    "Ondansetron Tabs 4mg|10": {
+     "pence": 635,
+     "label": "Final update",
+     "raw": "Ondansetron Tabs 4mg",
+     "pack": "10",
+     "live": false
+    },
+    "Oxazepam Tabs 15mg|28": {
+     "pence": 775,
+     "label": "Final update",
+     "raw": "Oxazepam Tabs 15mg",
+     "pack": "28",
+     "live": false
+    },
+    "Oxybutynin Tabs 5mg|56": {
+     "pence": 855,
+     "label": "Final update",
+     "raw": "Oxybutynin Tabs 5mg",
+     "pack": "56",
+     "live": false
+    },
+    "Oxytetracycline Tabs 250mg|28": {
+     "pence": 5394,
+     "label": "Final update",
+     "raw": "Oxytetracycline Tabs 250mg",
+     "pack": "28",
+     "live": false
+    },
+    "Perindopril erbumine Tabs 2mg|30": {
+     "pence": 349,
+     "label": "Final update",
+     "raw": "Perindopril erbumine Tabs 2mg",
+     "pack": "30",
+     "live": false
+    },
+    "Perindopril erbumine Tabs 4mg|30": {
+     "pence": 666,
+     "label": "Final update",
+     "raw": "Perindopril erbumine Tabs 4mg",
+     "pack": "30",
+     "live": false
+    },
+    "Perindopril erbumine Tabs 8mg|30": {
+     "pence": 1029,
+     "label": "Final update",
+     "raw": "Perindopril erbumine Tabs 8mg",
+     "pack": "30",
+     "live": false
+    },
+    "Phenobarbital Tabs 30mg|28": {
+     "pence": 459,
+     "label": "Final update",
+     "raw": "Phenobarbital Tabs 30mg",
+     "pack": "28",
+     "live": false
+    },
+    "Phenoxymethylpenicillin Tabs 250mg|28": {
+     "pence": 168,
+     "label": "Final update",
+     "raw": "Phenoxymethylpenicillin Tabs 250mg",
+     "pack": "28",
+     "live": false
+    },
+    "Phenoxymethylpenicillin Soln 125mg/5ml|100ml": {
+     "pence": 799,
+     "label": "Final update",
+     "raw": "Phenoxymethylpenicillin Soln 125mg/5ml",
+     "pack": "100ml",
+     "live": false
+    },
+    "Phenoxymethylpenicillin Soln 250mg/5ml|100ml": {
+     "pence": 936,
+     "label": "Final update",
+     "raw": "Phenoxymethylpenicillin Soln 250mg/5ml",
+     "pack": "100ml",
+     "live": false
+    },
+    "Phenoxymethylpenicillin SF Soln 250mg/5ml|100ml": {
+     "pence": 799,
+     "label": "Final update",
+     "raw": "Phenoxymethylpenicillin SF Soln 250mg/5ml",
+     "pack": "100ml",
+     "live": false
+    },
+    "Ramipril Tabs 10mg|28": {
+     "pence": 772,
+     "label": "Final update",
+     "raw": "Ramipril Tabs 10mg",
+     "pack": "28",
+     "live": false
+    },
+    "Ramipril Caps 10mg|28": {
+     "pence": 580,
+     "label": "Final update",
+     "raw": "Ramipril Caps 10mg",
+     "pack": "28",
+     "live": false
+    },
+    "Rivaroxaban Tabs 20mg|28": {
+     "pence": 113,
+     "label": "Final update",
+     "raw": "Rivaroxaban Tabs 20mg",
+     "pack": "28",
+     "live": false
+    },
+    "Rivastigmine Caps 1.5mg|28": {
+     "pence": 647,
+     "label": "Final update",
+     "raw": "Rivastigmine Caps 1.5mg",
+     "pack": "28",
+     "live": false
+    },
+    "Rivastigmine Caps 3mg|28": {
+     "pence": 838,
+     "label": "Final update",
+     "raw": "Rivastigmine Caps 3mg",
+     "pack": "28",
+     "live": false
+    },
+    "Simvastatin Tabs 40mg|28": {
+     "pence": 128,
+     "label": "Final update",
+     "raw": "Simvastatin Tabs 40mg",
+     "pack": "28",
+     "live": false
+    },
+    "Timolol maleate Eye drops 0.25%|5ml": {
+     "pence": 374,
+     "label": "Final update",
+     "raw": "Timolol maleate Eye drops 0.25%",
+     "pack": "5ml",
+     "live": false
+    },
+    "Travoprost Eye drops 40mcg/ml|2.5ml": {
+     "pence": 349,
+     "label": "Final update",
+     "raw": "Travoprost Eye drops 40mcg/ml",
+     "pack": "2.5ml",
+     "live": false
+    },
+    "Venlafaxine Tabs 37.5mg|56": {
+     "pence": 871,
+     "label": "Final update",
+     "raw": "Venlafaxine Tabs 37.5mg",
+     "pack": "56",
+     "live": false
+    },
+    "Venlafaxine MR Caps 225mg|28": {
+     "pence": 1398,
+     "label": "Final update",
+     "raw": "Venlafaxine MR Caps 225mg",
+     "pack": "28",
+     "live": false
+    }
+   },
+   "updates": [
+    {
+     "date": null,
+     "label": "1st update",
+     "keys": [
+      "Alendronic acid Tabs 70mg|4",
+      "Amoxicillin Caps 250mg|21",
+      "Amoxicillin Caps 500mg|21",
+      "Famotidine Tabs 20mg|28",
+      "Flucloxacillin Soln 250mg/5ml|100ml",
+      "Promethazine hydrochloride Tabs 10mg|56",
+      "Promethazine hydrochloride Tabs 25mg|56",
+      "Sotalol Tabs 80mg|28"
+     ]
+    },
+    {
+     "date": "2026-10-28",
+     "label": "2nd update",
+     "keys": [
+      "Acamprosate GR Tabs 333mg|168",
+      "Amoxicillin Susp 250mg/5ml|100ml",
+      "Atorvastatin Tabs 40mg|28",
+      "Chloramphenicol Eye drops 0.5%|10ml",
+      "Co-amilofruse Tabs 2.5mg/20mg|28",
+      "Codeine Tabs 15mg|28",
+      "Digoxin Tabs 62.5mcg|28",
+      "Digoxin Tabs 125mcg|28",
+      "Fluoxetine Soln 20mg/5ml|70ml",
+      "Gabapentin SF Soln 50mg/ml|150ml",
+      "Lansoprazole Orodispersible Tabs 15mg|28",
+      "Lansoprazole Orodispersible Tabs 30mg|28",
+      "Levothyroxine sodium Tabs 25mcg|28",
+      "Lymecycline Caps 408mg|28",
+      "Lymecycline Caps 408mg|56",
+      "Mometasone Furoate Cream 0.1%|100g",
+      "Naratriptan Tabs 2.5mg|6",
+      "Naratriptan Tabs 2.5mg|12",
+      "Nifedipine Caps 5mg|90",
+      "Nortriptyline Tabs 25mg|100",
+      "Oxybutynin MR Tabs 5mg|28",
+      "Quetiapine Tabs 25mg|60",
+      "Tamoxifen Tabs 20mg|30",
+      "Ticagrelor Tabs 90mg|56"
+     ]
+    },
+    {
+     "date": "2026-11-02",
+     "label": "Final update",
+     "keys": [
+      "Aciclovir Tabs 400mg|56",
+      "Amoxicillin Caps 250mg|21",
+      "Amoxicillin Caps 500mg|21",
+      "Amoxicillin Susp 125mg/5ml|100ml",
+      "Apixaban Tabs 2.5mg|60",
+      "Apixaban Tabs 5mg|56",
+      "Bicalutamide Tabs 50mg|28",
+      "Bicalutamide Tabs 150mg|28",
+      "Candesartan Tabs 2mg|7",
+      "Carbamazepine Tabs 100mg|84",
+      "Carbocisteine Caps 375mg|120",
+      "Cefalexin Tabs 500mg|21",
+      "Cefalexin Caps 500mg|21",
+      "Chlordiazepoxide Caps 5mg|100",
+      "Chlordiazepoxide Caps 10mg|100",
+      "Clarithromycin Susp 125mg/5ml|70ml",
+      "Clarithromycin Susp 250mg/5ml|70ml",
+      "Co-amoxiclav Tabs 500mg/125mg|21",
+      "Dapagliflozin Tabs 10mg|28",
+      "Digoxin Tabs 250mcg|28",
+      "Doxazosin Tabs 4mg|28",
+      "Doxazosin Tabs 8mg|28",
+      "Duloxetine GR Caps 30mg|28",
+      "Duloxetine GR Caps 60mg|28",
+      "Esomeprazole GR Tabs 40mg|28",
+      "Flucloxacillin Caps 250mg|28",
+      "Flucloxacillin Soln 125mg/5ml|100ml",
+      "Flucloxacillin SF Soln 125mg/5ml|100ml",
+      "Fluoxetine Caps 60mg|30",
+      "Galantamine MR Caps 8mg|28",
+      "Galantamine MR Caps 16mg|28",
+      "Galantamine MR Caps 24mg|28",
+      "Isosorbide Mononitrate MR Tabs 60mg|28",
+      "Ketoprofen Gel 2.5%|100g",
+      "Lamotrigine Tabs 25mg|56",
+      "Lamotrigine Tabs 50mg|56",
+      "Lamotrigine Tabs 100mg|56",
+      "Lamotrigine Tabs 200mg|56",
+      "Lercanidipine Tabs 10mg|28",
+      "Levetiracetam SF Soln 100mg/ml|300ml",
+      "Levetiracetam Tabs 250mg|60",
+      "Levetiracetam Tabs 500mg|60",
+      "Levetiracetam Tabs 750mg|60",
+      "Levothyroxine sodium Tabs 50mcg|28",
+      "Levothyroxine sodium Tabs 100mcg|28",
+      "Lisinopril/Hydrochlorothiazide Tabs 10mg/12.5mg|28",
+      "Metformin MR Tabs 500mg|56",
+      "Mirtazapine Tabs 15mg|28",
+      "Mirtazapine Tabs 30mg|28",
+      "Nabumetone Tabs 500mg|56",
+      "Nitrazepam Soln 2.5mg/5ml|70ml",
+      "Nizatidine Caps 150mg|30",
+      "Nizatidine Caps 300mg|30",
+      "Ondansetron Tabs 4mg|10",
+      "Oxazepam Tabs 15mg|28",
+      "Oxybutynin Tabs 5mg|56",
+      "Oxytetracycline Tabs 250mg|28",
+      "Perindopril erbumine Tabs 2mg|30",
+      "Perindopril erbumine Tabs 4mg|30",
+      "Perindopril erbumine Tabs 8mg|30",
+      "Phenobarbital Tabs 30mg|28",
+      "Phenoxymethylpenicillin Tabs 250mg|28",
+      "Phenoxymethylpenicillin Soln 125mg/5ml|100ml",
+      "Phenoxymethylpenicillin Soln 250mg/5ml|100ml",
+      "Phenoxymethylpenicillin SF Soln 250mg/5ml|100ml",
+      "Promethazine hydrochloride Tabs 25mg|56",
+      "Ramipril Tabs 10mg|28",
+      "Ramipril Caps 10mg|28",
+      "Rivaroxaban Tabs 20mg|28",
+      "Rivastigmine Caps 1.5mg|28",
+      "Rivastigmine Caps 3mg|28",
+      "Simvastatin Tabs 40mg|28",
+      "Sotalol Tabs 80mg|28",
+      "Timolol maleate Eye drops 0.25%|5ml",
+      "Travoprost Eye drops 40mcg/ml|2.5ml",
+      "Venlafaxine Tabs 37.5mg|56",
+      "Venlafaxine MR Caps 225mg|28"
+     ]
+    }
+   ]
+  },
+  "2026-11": {
+   "published": {
+    "Cefalexin Caps 250mg|28": {
+     "pence": 345,
+     "label": "5th update",
+     "raw": "Cefalexin Caps 250mg",
+     "pack": "28",
+     "live": false
+    },
+    "Clobazam Tabs 10mg|30": {
+     "pence": 555,
+     "label": "2nd update",
+     "raw": "Clobazam Tabs 10mg",
+     "pack": "30",
+     "live": false
+    },
+    "Co-amoxiclav Tabs 500mg/125mg|21": {
+     "pence": 359,
+     "label": "2nd update",
+     "raw": "Co-amoxiclav Tabs 500mg/125mg",
+     "pack": "21",
+     "live": false
+    },
+    "Dapagliflozin Tabs 10mg|28": {
+     "pence": 478,
+     "label": "2nd update",
+     "raw": "Dapagliflozin Tabs 10mg",
+     "pack": "28",
+     "live": false
+    },
+    "Duloxetine GR Caps 30mg|28": {
+     "pence": 345,
+     "label": "4th update",
+     "raw": "Duloxetine GR Caps 30mg",
+     "pack": "28",
+     "live": false
+    },
+    "Flucloxacillin Caps 250mg|28": {
+     "pence": 401,
+     "label": "2nd update",
+     "raw": "Flucloxacillin Caps 250mg",
+     "pack": "28",
+     "live": false
+    },
+    "Flucloxacillin Soln 125mg/5ml|100ml": {
+     "pence": 1994,
+     "label": "5th update",
+     "raw": "Flucloxacillin Soln 125mg/5ml",
+     "pack": "100ml",
+     "live": false
+    },
+    "Flucloxacillin Soln 250mg/5ml|100ml": {
+     "pence": 1900,
+     "label": "5th update",
+     "raw": "Flucloxacillin Soln 250mg/5ml",
+     "pack": "100ml",
+     "live": false
+    },
+    "Flucloxacillin SF Soln 250mg/5ml|100ml": {
+     "pence": 2045,
+     "label": "5th update",
+     "raw": "Flucloxacillin SF Soln 250mg/5ml",
+     "pack": "100ml",
+     "live": false
+    },
+    "Fluoxetine Caps 60mg|30": {
+     "pence": 390,
+     "label": "5th update",
+     "raw": "Fluoxetine Caps 60mg",
+     "pack": "30",
+     "live": false
+    },
+    "Glimepiride Tabs 2mg|30": {
+     "pence": 217,
+     "label": "2nd update",
+     "raw": "Glimepiride Tabs 2mg",
+     "pack": "30",
+     "live": false
+    },
+    "Glimepiride Tabs 3mg|30": {
+     "pence": 325,
+     "label": "2nd update",
+     "raw": "Glimepiride Tabs 3mg",
+     "pack": "30",
+     "live": false
+    },
+    "Levetiracetam SF Soln 100mg/ml|300ml": {
+     "pence": 1496,
+     "label": "2nd update",
+     "raw": "Levetiracetam SF Soln 100mg/ml",
+     "pack": "300ml",
+     "live": false
+    },
+    "Levetiracetam Tabs 500mg|60": {
+     "pence": 850,
+     "label": "2nd update",
+     "raw": "Levetiracetam Tabs 500mg",
+     "pack": "60",
+     "live": false
+    },
+    "Levetiracetam Tabs 750mg|60": {
+     "pence": 958,
+     "label": "5th update",
+     "raw": "Levetiracetam Tabs 750mg",
+     "pack": "60",
+     "live": false
+    },
+    "Levetiracetam Tabs 1g|60": {
+     "pence": 857,
+     "label": "2nd update",
+     "raw": "Levetiracetam Tabs 1g",
+     "pack": "60",
+     "live": false
+    },
+    "Levothyroxine sodium Tabs 25mcg|28": {
+     "pence": 354,
+     "label": "3rd update",
+     "raw": "Levothyroxine sodium Tabs 25mcg",
+     "pack": "28",
+     "live": false
+    },
+    "Metformin MR Tabs 500mg|56": {
+     "pence": 204,
+     "label": "2nd update",
+     "raw": "Metformin MR Tabs 500mg",
+     "pack": "56",
+     "live": false
+    },
+    "Metformin MR Tabs 1g|56": {
+     "pence": 360,
+     "label": "4th update",
+     "raw": "Metformin MR Tabs 1g",
+     "pack": "56",
+     "live": false
+    },
+    "Nizatidine Caps 150mg|30": {
+     "pence": 8741,
+     "label": "2nd update",
+     "raw": "Nizatidine Caps 150mg",
+     "pack": "30",
+     "live": false
+    },
+    "Perindopril erbumine Tabs 2mg|30": {
+     "pence": 250,
+     "label": "3rd update",
+     "raw": "Perindopril erbumine Tabs 2mg",
+     "pack": "30",
+     "live": false
+    },
+    "Perindopril erbumine Tabs 4mg|30": {
+     "pence": 504,
+     "label": "2nd update",
+     "raw": "Perindopril erbumine Tabs 4mg",
+     "pack": "30",
+     "live": false
+    },
+    "Perindopril erbumine Tabs 8mg|30": {
+     "pence": 850,
+     "label": "2nd update",
+     "raw": "Perindopril erbumine Tabs 8mg",
+     "pack": "30",
+     "live": false
+    },
+    "Phenoxymethylpenicillin Tabs 250mg|28": {
+     "pence": 271,
+     "label": "2nd update",
+     "raw": "Phenoxymethylpenicillin Tabs 250mg",
+     "pack": "28",
+     "live": false
+    },
+    "Phenoxymethylpenicillin Soln 125mg/5ml|100ml": {
+     "pence": 394,
+     "label": "2nd update",
+     "raw": "Phenoxymethylpenicillin Soln 125mg/5ml",
+     "pack": "100ml",
+     "live": false
+    },
+    "Prasugrel Tabs 5mg|28": {
+     "pence": 2473,
+     "label": "2nd update",
+     "raw": "Prasugrel Tabs 5mg",
+     "pack": "28",
+     "live": false
+    },
+    "Promethazine hydrochloride Tabs 10mg|56": {
+     "pence": 1341,
+     "label": "5th update",
+     "raw": "Promethazine hydrochloride Tabs 10mg",
+     "pack": "56",
+     "live": false
+    },
+    "Promethazine hydrochloride Tabs 25mg|56": {
+     "pence": 1999,
+     "label": "2nd update",
+     "raw": "Promethazine hydrochloride Tabs 25mg",
+     "pack": "56",
+     "live": false
+    },
+    "Propranolol MR Caps 80mg|28": {
+     "pence": 6748,
+     "label": "2nd update",
+     "raw": "Propranolol MR Caps 80mg",
+     "pack": "28",
+     "live": false
+    },
+    "Rabeprazole GR Tabs 20mg|28": {
+     "pence": 690,
+     "label": "4th update",
+     "raw": "Rabeprazole GR Tabs 20mg",
+     "pack": "28",
+     "live": false
+    },
+    "Ramipril Tabs 5mg|28": {
+     "pence": 395,
+     "label": "2nd update",
+     "raw": "Ramipril Tabs 5mg",
+     "pack": "28",
+     "live": false
+    },
+    "Ramipril Caps 10mg|28": {
+     "pence": 629,
+     "label": "2nd update",
+     "raw": "Ramipril Caps 10mg",
+     "pack": "28",
+     "live": false
+    },
+    "Ranolazine MR Tabs 750mg|60": {
+     "pence": 998,
+     "label": "2nd update",
+     "raw": "Ranolazine MR Tabs 750mg",
+     "pack": "60",
+     "live": false
+    },
+    "Rivastigmine Caps 3mg|28": {
+     "pence": 2375,
+     "label": "2nd update",
+     "raw": "Rivastigmine Caps 3mg",
+     "pack": "28",
+     "live": false
+    },
+    "Sildenafil Tabs 50mg|4": {
+     "pence": 77,
+     "label": "2nd update",
+     "raw": "Sildenafil Tabs 50mg",
+     "pack": "4",
+     "live": false
+    },
+    "Simvastatin Tabs 20mg|28": {
+     "pence": 100,
+     "label": "2nd update",
+     "raw": "Simvastatin Tabs 20mg",
+     "pack": "28",
+     "live": false
+    },
+    "Zolmitriptan Orodispersible Tabs 2.5mg|6": {
+     "pence": 730,
+     "label": "2nd update",
+     "raw": "Zolmitriptan Orodispersible Tabs 2.5mg",
+     "pack": "6",
+     "live": false
+    },
+    "Aciclovir Tabs 400mg|56": {
+     "pence": 440,
+     "label": "3rd update",
+     "raw": "Aciclovir Tabs 400mg",
+     "pack": "56",
+     "live": false
+    },
+    "Amoxicillin Susp 250mg/5ml|100ml": {
+     "pence": 244,
+     "label": "3rd update",
+     "raw": "Amoxicillin Susp 250mg/5ml",
+     "pack": "100ml",
+     "live": false
+    },
+    "Apixaban Tabs 5mg|56": {
+     "pence": 391,
+     "label": "3rd update",
+     "raw": "Apixaban Tabs 5mg",
+     "pack": "56",
+     "live": false
+    },
+    "Bisoprolol Tabs 3.75mg|28": {
+     "pence": 109,
+     "label": "3rd update",
+     "raw": "Bisoprolol Tabs 3.75mg",
+     "pack": "28",
+     "live": false
+    },
+    "Candesartan Tabs 2mg|7": {
+     "pence": 264,
+     "label": "3rd update",
+     "raw": "Candesartan Tabs 2mg",
+     "pack": "7",
+     "live": false
+    },
+    "Carbamazepine Tabs 200mg|84": {
+     "pence": 555,
+     "label": "3rd update",
+     "raw": "Carbamazepine Tabs 200mg",
+     "pack": "84",
+     "live": false
+    },
+    "Cefalexin Tabs 250mg|28": {
+     "pence": 488,
+     "label": "3rd update",
+     "raw": "Cefalexin Tabs 250mg",
+     "pack": "28",
+     "live": false
+    },
+    "Digoxin Tabs 125mcg|28": {
+     "pence": 434,
+     "label": "3rd update",
+     "raw": "Digoxin Tabs 125mcg",
+     "pack": "28",
+     "live": false
+    },
+    "Esomeprazole GR Tabs 40mg|28": {
+     "pence": 430,
+     "label": "3rd update",
+     "raw": "Esomeprazole GR Tabs 40mg",
+     "pack": "28",
+     "live": false
+    },
+    "Famotidine Tabs 20mg|28": {
+     "pence": 192,
+     "label": "3rd update",
+     "raw": "Famotidine Tabs 20mg",
+     "pack": "28",
+     "live": false
+    },
+    "Fenofibrate micronised Caps 200mg|28": {
+     "pence": 793,
+     "label": "3rd update",
+     "raw": "Fenofibrate micronised Caps 200mg",
+     "pack": "28",
+     "live": false
+    },
+    "Fesoterodine MR Tabs 4mg|28": {
+     "pence": 886,
+     "label": "3rd update",
+     "raw": "Fesoterodine MR Tabs 4mg",
+     "pack": "28",
+     "live": false
+    },
+    "Fesoterodine MR Tabs 8mg|28": {
+     "pence": 935,
+     "label": "3rd update",
+     "raw": "Fesoterodine MR Tabs 8mg",
+     "pack": "28",
+     "live": false
+    },
+    "Lacidipine Tabs 4mg|28": {
+     "pence": 459,
+     "label": "3rd update",
+     "raw": "Lacidipine Tabs 4mg",
+     "pack": "28",
+     "live": false
+    },
+    "Lacosamide Tabs 100mg|56": {
+     "pence": 400,
+     "label": "3rd update",
+     "raw": "Lacosamide Tabs 100mg",
+     "pack": "56",
+     "live": false
+    },
+    "Lamotrigine Tabs 100mg|56": {
+     "pence": 523,
+     "label": "3rd update",
+     "raw": "Lamotrigine Tabs 100mg",
+     "pack": "56",
+     "live": false
+    },
+    "Lisinopril/Hydrochorothiazide Tabs 20mg/12.5mg|28": {
+     "pence": 1124,
+     "label": "3rd update",
+     "raw": "Lisinopril/Hydrochorothiazide Tabs 20mg/12.5mg",
+     "pack": "28",
+     "live": false
+    },
+    "Morphine sulfate Amps 10mg/1ml|10": {
+     "pence": 349,
+     "label": "3rd update",
+     "raw": "Morphine sulfate Amps 10mg/1ml",
+     "pack": "10",
+     "live": false
+    },
+    "Oxybutynin MR Tabs 5mg|28": {
+     "pence": 2575,
+     "label": "3rd update",
+     "raw": "Oxybutynin MR Tabs 5mg",
+     "pack": "28",
+     "live": false
+    },
+    "Oxytetracycline Tabs 250mg|28": {
+     "pence": 6096,
+     "label": "3rd update",
+     "raw": "Oxytetracycline Tabs 250mg",
+     "pack": "28",
+     "live": false
+    },
+    "Phenobarbital Tabs 30mg|28": {
+     "pence": 467,
+     "label": "3rd update",
+     "raw": "Phenobarbital Tabs 30mg",
+     "pack": "28",
+     "live": false
+    },
+    "Ramipril Tabs 10mg|28": {
+     "pence": 899,
+     "label": "3rd update",
+     "raw": "Ramipril Tabs 10mg",
+     "pack": "28",
+     "live": false
+    },
+    "Sildenafil Tabs 25mg|4": {
+     "pence": 99,
+     "label": "3rd update",
+     "raw": "Sildenafil Tabs 25mg",
+     "pack": "4",
+     "live": false
+    },
+    "Simvastatin Tabs 40mg|28": {
+     "pence": 262,
+     "label": "3rd update",
+     "raw": "Simvastatin Tabs 40mg",
+     "pack": "28",
+     "live": false
+    },
+    "Sotalol Tabs 40mg|28": {
+     "pence": 784,
+     "label": "3rd update",
+     "raw": "Sotalol Tabs 40mg",
+     "pack": "28",
+     "live": false
+    },
+    "Sotalol Tabs 80mg|28": {
+     "pence": 1255,
+     "label": "3rd update",
+     "raw": "Sotalol Tabs 80mg",
+     "pack": "28",
+     "live": false
+    },
+    "Sumatriptan Tabs 100mg|6": {
+     "pence": 269,
+     "label": "3rd update",
+     "raw": "Sumatriptan Tabs 100mg",
+     "pack": "6",
+     "live": false
+    },
+    "Venlafaxine Tabs 37.5mg|56": {
+     "pence": 958,
+     "label": "3rd update",
+     "raw": "Venlafaxine Tabs 37.5mg",
+     "pack": "56",
+     "live": false
+    },
+    "Venlafaxine Tabs 75mg|56": {
+     "pence": 1740,
+     "label": "3rd update",
+     "raw": "Venlafaxine Tabs 75mg",
+     "pack": "56",
+     "live": false
+    },
+    "Venlafaxine MR Caps 75mg|28": {
+     "pence": 259,
+     "label": "3rd update",
+     "raw": "Venlafaxine MR Caps 75mg",
+     "pack": "28",
+     "live": false
+    },
+    "Ascorbic acid Tabs 500mg|28": {
+     "pence": 7560,
+     "label": "4th update",
+     "raw": "Ascorbic acid Tabs 500mg",
+     "pack": "28",
+     "live": false
+    },
+    "Duloxetine GR Caps 60mg|28": {
+     "pence": 488,
+     "label": "4th update",
+     "raw": "Duloxetine GR Caps 60mg",
+     "pack": "28",
+     "live": false
+    },
+    "Lansoprazole Orodispersible Tabs 15mg|28": {
+     "pence": 779,
+     "label": "4th update",
+     "raw": "Lansoprazole Orodispersible Tabs 15mg",
+     "pack": "28",
+     "live": false
+    },
+    "Lymecycline Caps 408mg|28": {
+     "pence": 1041,
+     "label": "4th update",
+     "raw": "Lymecycline Caps 408mg",
+     "pack": "28",
+     "live": false
+    },
+    "Lymecycline Caps 408mg|56": {
+     "pence": 2082,
+     "label": "4th update",
+     "raw": "Lymecycline Caps 408mg",
+     "pack": "56",
+     "live": false
+    },
+    "Mirtazapine Tabs 30mg|28": {
+     "pence": 140,
+     "label": "4th update",
+     "raw": "Mirtazapine Tabs 30mg",
+     "pack": "28",
+     "live": false
+    },
+    "Propranolol Tabs 10mg|28": {
+     "pence": 98,
+     "label": "4th update",
+     "raw": "Propranolol Tabs 10mg",
+     "pack": "28",
+     "live": false
+    },
+    "Propranolol Tabs 40mg|28": {
+     "pence": 176,
+     "label": "4th update",
+     "raw": "Propranolol Tabs 40mg",
+     "pack": "28",
+     "live": false
+    },
+    "Propylthiouracil Tabs 50mg|56": {
+     "pence": 1422,
+     "label": "4th update",
+     "raw": "Propylthiouracil Tabs 50mg",
+     "pack": "56",
+     "live": false
+    },
+    "Venlafaxine MR Tabs 75mg|30": {
+     "pence": 349,
+     "label": "4th update",
+     "raw": "Venlafaxine MR Tabs 75mg",
+     "pack": "30",
+     "live": false
+    },
+    "Amoxicillin Caps 500mg|21": {
+     "pence": 223,
+     "label": "5th update",
+     "raw": "Amoxicillin Caps 500mg",
+     "pack": "21",
+     "live": false
+    },
+    "Apixaban Tabs 2.5mg|60": {
+     "pence": 310,
+     "label": "5th update",
+     "raw": "Apixaban Tabs 2.5mg",
+     "pack": "60",
+     "live": false
+    },
+    "Cefalexin Caps 500mg|21": {
+     "pence": 540,
+     "label": "5th update",
+     "raw": "Cefalexin Caps 500mg",
+     "pack": "21",
+     "live": false
+    },
+    "Cefalexin Tabs 500mg|21": {
+     "pence": 375,
+     "label": "5th update",
+     "raw": "Cefalexin Tabs 500mg",
+     "pack": "21",
+     "live": false
+    },
+    "Cefalexin SF Susp 250mg/5ml|100ml": {
+     "pence": 1005,
+     "label": "5th update",
+     "raw": "Cefalexin SF Susp 250mg/5ml",
+     "pack": "100ml",
+     "live": false
+    },
+    "Chlorpromazine Tabs 100mg|28": {
+     "pence": 4890,
+     "label": "5th update",
+     "raw": "Chlorpromazine Tabs 100mg",
+     "pack": "28",
+     "live": false
+    },
+    "Doxazosin Tabs 8mg|28": {
+     "pence": 3920,
+     "label": "5th update",
+     "raw": "Doxazosin Tabs 8mg",
+     "pack": "28",
+     "live": false
+    },
+    "Ferrous gluconate Tabs 300mg|1000": {
+     "pence": 24366,
+     "label": "5th update",
+     "raw": "Ferrous gluconate Tabs 300mg",
+     "pack": "1000",
+     "live": false
+    },
+    "Flucloxacillin SF Soln 125mg/5ml|100ml": {
+     "pence": 2636,
+     "label": "5th update",
+     "raw": "Flucloxacillin SF Soln 125mg/5ml",
+     "pack": "100ml",
+     "live": false
+    },
+    "Fluoxetine Caps 40mg|30": {
+     "pence": 550,
+     "label": "5th update",
+     "raw": "Fluoxetine Caps 40mg",
+     "pack": "30",
+     "live": false
+    },
+    "Galantamine MR Caps 8mg|28": {
+     "pence": 3542,
+     "label": "5th update",
+     "raw": "Galantamine MR Caps 8mg",
+     "pack": "28",
+     "live": false
+    },
+    "Galantamine MR Caps 16mg|28": {
+     "pence": 3866,
+     "label": "5th update",
+     "raw": "Galantamine MR Caps 16mg",
+     "pack": "28",
+     "live": false
+    },
+    "Indometacin Caps 25mg|28": {
+     "pence": 1308,
+     "label": "5th update",
+     "raw": "Indometacin Caps 25mg",
+     "pack": "28",
+     "live": false
+    },
+    "Isosorbide Mononitrate MR Tabs 60mg|28": {
+     "pence": 357,
+     "label": "5th update",
+     "raw": "Isosorbide Mononitrate MR Tabs 60mg",
+     "pack": "28",
+     "live": false
+    },
+    "Ketoprofen Gel 2.5%|50g": {
+     "pence": 551,
+     "label": "5th update",
+     "raw": "Ketoprofen Gel 2.5%",
+     "pack": "50g",
+     "live": false
+    },
+    "Ketoprofen Gel 2.5%|100g": {
+     "pence": 1102,
+     "label": "5th update",
+     "raw": "Ketoprofen Gel 2.5%",
+     "pack": "100g",
+     "live": false
+    },
+    "Lacidipine Tabs 2mg|28": {
+     "pence": 295,
+     "label": "5th update",
+     "raw": "Lacidipine Tabs 2mg",
+     "pack": "28",
+     "live": false
+    },
+    "Lamotrigine Tabs 25mg|56": {
+     "pence": 259,
+     "label": "5th update",
+     "raw": "Lamotrigine Tabs 25mg",
+     "pack": "56",
+     "live": false
+    },
+    "Levothyroxine sodium SF Soln 50mcg/5ml|100ml": {
+     "pence": 4873,
+     "label": "5th update",
+     "raw": "Levothyroxine sodium SF Soln 50mcg/5ml",
+     "pack": "100ml",
+     "live": false
+    },
+    "Nabumetone Tabs 500mg|56": {
+     "pence": 9099,
+     "label": "5th update",
+     "raw": "Nabumetone Tabs 500mg",
+     "pack": "56",
+     "live": false
+    },
+    "Nitrazepam Soln 2.5mg/5ml|70ml": {
+     "pence": 17047,
+     "label": "5th update",
+     "raw": "Nitrazepam Soln 2.5mg/5ml",
+     "pack": "70ml",
+     "live": false
+    },
+    "Nizatidine Caps 300mg|30": {
+     "pence": 9740,
+     "label": "5th update",
+     "raw": "Nizatidine Caps 300mg",
+     "pack": "30",
+     "live": false
+    },
+    "Nortriptyline Tabs 50mg|30": {
+     "pence": 7644,
+     "label": "5th update",
+     "raw": "Nortriptyline Tabs 50mg",
+     "pack": "30",
+     "live": false
+    },
+    "Phenoxymethylpenicillin Soln 250mg/5ml|100ml": {
+     "pence": 448,
+     "label": "5th update",
+     "raw": "Phenoxymethylpenicillin Soln 250mg/5ml",
+     "pack": "100ml",
+     "live": false
+    },
+    "Phenoxymethylpenicillin SF Soln 250mg/5ml|100ml": {
+     "pence": 244,
+     "label": "5th update",
+     "raw": "Phenoxymethylpenicillin SF Soln 250mg/5ml",
+     "pack": "100ml",
+     "live": false
+    },
+    "Prochlorperazine Buccal Tabs 3mg|8": {
+     "pence": 473,
+     "label": "5th update",
+     "raw": "Prochlorperazine Buccal Tabs 3mg",
+     "pack": "8",
+     "live": false
+    },
+    "Propranolol MR Caps 160mg|28": {
+     "pence": 590,
+     "label": "5th update",
+     "raw": "Propranolol MR Caps 160mg",
+     "pack": "28",
+     "live": false
+    },
+    "Ranolazine MR Tabs 500mg|60": {
+     "pence": 758,
+     "label": "5th update",
+     "raw": "Ranolazine MR Tabs 500mg",
+     "pack": "60",
+     "live": false
+    },
+    "Risperidone SF Soln 1mg/1ml|100ml": {
+     "pence": 1005,
+     "label": "5th update",
+     "raw": "Risperidone SF Soln 1mg/1ml",
+     "pack": "100ml",
+     "live": false
+    },
+    "Rivastigmine Caps 1.5mg|28": {
+     "pence": 835,
+     "label": "5th update",
+     "raw": "Rivastigmine Caps 1.5mg",
+     "pack": "28",
+     "live": false
+    },
+    "Timolol maleate Eye drops 0.25%|5ml": {
+     "pence": 405,
+     "label": "5th update",
+     "raw": "Timolol maleate Eye drops 0.25%",
+     "pack": "5ml",
+     "live": false
+    },
+    "Tramadol MR Caps 50mg|60": {
+     "pence": 724,
+     "label": "5th update",
+     "raw": "Tramadol MR Caps 50mg",
+     "pack": "60",
+     "live": false
+    },
+    "Tramadol MR Tabs 50mg|60": {
+     "pence": 682,
+     "label": "5th update",
+     "raw": "Tramadol MR Tabs 50mg",
+     "pack": "60",
+     "live": false
+    },
+    "Venlafaxine MR Tabs 150mg|30": {
+     "pence": 1139,
+     "label": "5th update",
+     "raw": "Venlafaxine MR Tabs 150mg",
+     "pack": "30",
+     "live": false
+    }
+   },
+   "updates": [
+    {
+     "date": "2026-11-06",
+     "label": "2nd update",
+     "keys": [
+      "Cefalexin Caps 250mg|28",
+      "Clobazam Tabs 10mg|30",
+      "Co-amoxiclav Tabs 500mg/125mg|21",
+      "Dapagliflozin Tabs 10mg|28",
+      "Duloxetine GR Caps 30mg|28",
+      "Flucloxacillin Caps 250mg|28",
+      "Flucloxacillin Soln 125mg/5ml|100ml",
+      "Flucloxacillin Soln 250mg/5ml|100ml",
+      "Flucloxacillin SF Soln 250mg/5ml|100ml",
+      "Fluoxetine Caps 60mg|30",
+      "Glimepiride Tabs 2mg|30",
+      "Glimepiride Tabs 3mg|30",
+      "Levetiracetam SF Soln 100mg/ml|300ml",
+      "Levetiracetam Tabs 500mg|60",
+      "Levetiracetam Tabs 750mg|60",
+      "Levetiracetam Tabs 1g|60",
+      "Levothyroxine sodium Tabs 25mcg|28",
+      "Metformin MR Tabs 500mg|56",
+      "Metformin MR Tabs 1g|56",
+      "Nizatidine Caps 150mg|30",
+      "Perindopril erbumine Tabs 2mg|30",
+      "Perindopril erbumine Tabs 4mg|30",
+      "Perindopril erbumine Tabs 8mg|30",
+      "Phenoxymethylpenicillin Tabs 250mg|28",
+      "Phenoxymethylpenicillin Soln 125mg/5ml|100ml",
+      "Prasugrel Tabs 5mg|28",
+      "Promethazine hydrochloride Tabs 10mg|56",
+      "Promethazine hydrochloride Tabs 25mg|56",
+      "Propranolol MR Caps 80mg|28",
+      "Rabeprazole GR Tabs 20mg|28",
+      "Ramipril Tabs 5mg|28",
+      "Ramipril Caps 10mg|28",
+      "Ranolazine MR Tabs 750mg|60",
+      "Rivastigmine Caps 3mg|28",
+      "Sildenafil Tabs 50mg|4",
+      "Simvastatin Tabs 20mg|28",
+      "Zolmitriptan Orodispersible Tabs 2.5mg|6"
+     ]
+    },
+    {
+     "date": "2026-11-20",
+     "label": "3rd update",
+     "keys": [
+      "Aciclovir Tabs 400mg|56",
+      "Amoxicillin Susp 250mg/5ml|100ml",
+      "Apixaban Tabs 5mg|56",
+      "Bisoprolol Tabs 3.75mg|28",
+      "Candesartan Tabs 2mg|7",
+      "Carbamazepine Tabs 200mg|84",
+      "Cefalexin Tabs 250mg|28",
+      "Digoxin Tabs 125mcg|28",
+      "Esomeprazole GR Tabs 40mg|28",
+      "Famotidine Tabs 20mg|28",
+      "Fenofibrate micronised Caps 200mg|28",
+      "Fesoterodine MR Tabs 4mg|28",
+      "Fesoterodine MR Tabs 8mg|28",
+      "Lacidipine Tabs 4mg|28",
+      "Lacosamide Tabs 100mg|56",
+      "Lamotrigine Tabs 100mg|56",
+      "Levothyroxine sodium Tabs 25mcg|28",
+      "Lisinopril/Hydrochorothiazide Tabs 20mg/12.5mg|28",
+      "Morphine sulfate Amps 10mg/1ml|10",
+      "Oxybutynin MR Tabs 5mg|28",
+      "Oxytetracycline Tabs 250mg|28",
+      "Perindopril erbumine Tabs 2mg|30",
+      "Phenobarbital Tabs 30mg|28",
+      "Ramipril Tabs 10mg|28",
+      "Sildenafil Tabs 25mg|4",
+      "Simvastatin Tabs 40mg|28",
+      "Sotalol Tabs 40mg|28",
+      "Sotalol Tabs 80mg|28",
+      "Sumatriptan Tabs 100mg|6",
+      "Venlafaxine Tabs 37.5mg|56",
+      "Venlafaxine Tabs 75mg|56",
+      "Venlafaxine MR Caps 75mg|28"
+     ]
+    },
+    {
+     "date": "2026-11-27",
+     "label": "4th update",
+     "keys": [
+      "Ascorbic acid Tabs 500mg|28",
+      "Duloxetine GR Caps 30mg|28",
+      "Duloxetine GR Caps 60mg|28",
+      "Lansoprazole Orodispersible Tabs 15mg|28",
+      "Lymecycline Caps 408mg|28",
+      "Lymecycline Caps 408mg|56",
+      "Metformin MR Tabs 1g|56",
+      "Mirtazapine Tabs 30mg|28",
+      "Propranolol Tabs 10mg|28",
+      "Propranolol Tabs 40mg|28",
+      "Propylthiouracil Tabs 50mg|56",
+      "Rabeprazole GR Tabs 20mg|28",
+      "Venlafaxine MR Tabs 75mg|30"
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "label": "5th update",
+     "keys": [
+      "Amoxicillin Caps 500mg|21",
+      "Apixaban Tabs 2.5mg|60",
+      "Cefalexin Caps 250mg|28",
+      "Cefalexin Caps 500mg|21",
+      "Cefalexin Tabs 500mg|21",
+      "Cefalexin SF Susp 250mg/5ml|100ml",
+      "Chlorpromazine Tabs 100mg|28",
+      "Doxazosin Tabs 8mg|28",
+      "Ferrous gluconate Tabs 300mg|1000",
+      "Flucloxacillin Soln 125mg/5ml|100ml",
+      "Flucloxacillin SF Soln 125mg/5ml|100ml",
+      "Flucloxacillin Soln 250mg/5ml|100ml",
+      "Flucloxacillin SF Soln 250mg/5ml|100ml",
+      "Fluoxetine Caps 40mg|30",
+      "Fluoxetine Caps 60mg|30",
+      "Galantamine MR Caps 8mg|28",
+      "Galantamine MR Caps 16mg|28",
+      "Indometacin Caps 25mg|28",
+      "Isosorbide Mononitrate MR Tabs 60mg|28",
+      "Ketoprofen Gel 2.5%|50g",
+      "Ketoprofen Gel 2.5%|100g",
+      "Lacidipine Tabs 2mg|28",
+      "Lamotrigine Tabs 25mg|56",
+      "Levetiracetam Tabs 750mg|60",
+      "Levothyroxine sodium SF Soln 50mcg/5ml|100ml",
+      "Nabumetone Tabs 500mg|56",
+      "Nitrazepam Soln 2.5mg/5ml|70ml",
+      "Nizatidine Caps 300mg|30",
+      "Nortriptyline Tabs 50mg|30",
+      "Phenoxymethylpenicillin Soln 250mg/5ml|100ml",
+      "Phenoxymethylpenicillin SF Soln 250mg/5ml|100ml",
+      "Prochlorperazine Buccal Tabs 3mg|8",
+      "Promethazine hydrochloride Tabs 10mg|56",
+      "Propranolol MR Caps 160mg|28",
+      "Ranolazine MR Tabs 500mg|60",
+      "Risperidone SF Soln 1mg/1ml|100ml",
+      "Rivastigmine Caps 1.5mg|28",
+      "Timolol maleate Eye drops 0.25%|5ml",
+      "Tramadol MR Caps 50mg|60",
+      "Tramadol MR Tabs 50mg|60",
+      "Venlafaxine MR Tabs 150mg|30"
+     ]
+    }
+   ]
+  },
   "2026-12": {
    "published": {},
    "updates": []

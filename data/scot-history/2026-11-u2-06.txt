@@ -1,0 +1,37 @@
+Cefalexin Caps 250mg | 28 | 3.28
+Clobazam Tabs 10mg | 30 | 5.55
+Co-amoxiclav Tabs 500mg/125mg | 21 | 3.59
+Dapagliflozin Tabs 10mg | 28 | 4.78
+Duloxetine GR Caps 30mg | 28 | 3.03
+Flucloxacillin Caps 250mg | 28 | 4.01
+Flucloxacillin Soln 125mg/5ml | 100ml | 8.71
+Flucloxacillin Soln 250mg/5ml | 100ml | 18.80
+Flucloxacillin SF Soln 250mg/5ml | 100ml | 19.50
+Fluoxetine Caps 60mg | 30 | 3.37
+Glimepiride Tabs 2mg | 30 | 2.17
+Glimepiride Tabs 3mg | 30 | 3.25
+Levetiracetam SF Soln 100mg/ml | 300ml | 14.96
+Levetiracetam Tabs 500mg | 60 | 8.50
+Levetiracetam Tabs 750mg | 60 | 7.45
+Levetiracetam Tabs 1g | 60 | 8.57
+Levothyroxine sodium Tabs 25mcg | 28 | 3.45
+Metformin MR Tabs 500mg | 56 | 2.04
+Metformin MR Tabs 1g | 56 | 3.11
+Nizatidine Caps 150mg | 30 | 87.41
+Perindopril erbumine Tabs 2mg | 30 | 2.49
+Perindopril erbumine Tabs 4mg | 30 | 5.04
+Perindopril erbumine Tabs 8mg | 30 | 8.50
+Phenoxymethylpenicillin Tabs 250mg | 28 | 2.71
+Phenoxymethylpenicillin Soln 125mg/5ml | 100ml | 3.94
+Prasugrel Tabs 5mg | 28 | 24.73
+Promethazine hydrochloride Tabs 10mg | 56 | 10.39
+Promethazine hydrochloride Tabs 25mg | 56 | 19.99
+Propranolol MR Caps 80mg | 28 | 67.48
+Rabeprazole GR Tabs 20mg | 28 | 5.54
+Ramipril Tabs 5mg | 28 | 3.95
+Ramipril Caps 10mg | 28 | 6.29
+Ranolazine MR Tabs 750mg | 60 | 9.98
+Rivastigmine Caps 3mg | 28 | 23.75
+Sildenafil Tabs 50mg | 4 | 0.77
+Simvastatin Tabs 20mg | 28 | 1.00
+Zolmitriptan Orodispersible Tabs 2.5mg | 6 | 7.30

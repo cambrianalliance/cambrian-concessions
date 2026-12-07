@@ -1,0 +1,41 @@
+Amoxicillin Caps 500mg | 21 | 2.23
+Apixaban Tabs 2.5mg | 60 | 3.10
+Cefalexin Caps 250mg | 28 | 3.45
+Cefalexin Caps 500mg | 21 | 5.40
+Cefalexin Tabs 500mg | 21 | 3.75
+Cefalexin SF Susp 250mg/5ml | 100ml | 10.05
+Chlorpromazine Tabs 100mg | 28 | 48.90
+Doxazosin Tabs 8mg | 28 | 39.20
+Ferrous gluconate Tabs 300mg | 1000 | 243.66
+Flucloxacillin Soln 125mg/5ml | 100ml | 19.94
+Flucloxacillin SF Soln 125mg/5ml | 100ml | 26.36
+Flucloxacillin Soln 250mg/5ml | 100ml | 19.00
+Flucloxacillin SF Soln 250mg/5ml | 100ml | 20.45
+Fluoxetine Caps 40mg | 30 | 5.50
+Fluoxetine Caps 60mg | 30 | 3.90
+Galantamine MR Caps 8mg | 28 | 35.42
+Galantamine MR Caps 16mg | 28 | 38.66
+Indometacin Caps 25mg | 28 | 13.08
+Isosorbide Mononitrate MR Tabs 60mg | 28 | 3.57
+Ketoprofen Gel 2.5% | 50g | 5.51
+Ketoprofen Gel 2.5% | 100g | 11.02
+Lacidipine Tabs 2mg | 28 | 2.95
+Lamotrigine Tabs 25mg | 56 | 2.59
+Levetiracetam Tabs 750mg | 60 | 9.58
+Levothyroxine sodium SF Soln 50mcg/5ml | 100ml | 48.73
+Nabumetone Tabs 500mg | 56 | 90.99
+Nitrazepam Soln 2.5mg/5ml | 70ml | 170.47
+Nizatidine Caps 300mg | 30 | 97.40
+Nortriptyline Tabs 50mg | 30 | 76.44
+Phenoxymethylpenicillin Soln 250mg/5ml | 100ml | 4.48
+Phenoxymethylpenicillin SF Soln 250mg/5ml | 100ml | 2.44
+Prochlorperazine Buccal Tabs 3mg | 8 | 4.73
+Promethazine hydrochloride Tabs 10mg | 56 | 13.41
+Propranolol MR Caps 160mg | 28 | 5.90
+Ranolazine MR Tabs 500mg | 60 | 7.58
+Risperidone SF Soln 1mg/1ml | 100ml | 10.05
+Rivastigmine Caps 1.5mg | 28 | 8.35
+Timolol maleate Eye drops 0.25% | 5ml | 4.05
+Tramadol MR Caps 50mg | 60 | 7.24
+Tramadol MR Tabs 50mg | 60 | 6.82
+Venlafaxine MR Tabs 150mg | 30 | 11.39

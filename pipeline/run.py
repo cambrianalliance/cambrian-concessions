@@ -299,4 +299,18 @@ def ewni_main(get):
     page=get('https://cpe.org.uk/funding-and-reimbursement/reimbursement/price-concessions/')
     links=sorted(set(re.findall(r'href="(https://cpe\.org\.uk/our-news/[^"]+)"',page)))
     ewni(get,items,links)
+    notices(feed)
+NOTICE_WORDS=('price adjustment','reimbursement price','redetermin','price concession','concession price','adjusted price')
+def notices(feed):
+    """Flag one-off CPE posts about prices (not the numbered updates) so nothing slips past."""
+    st=load('ewni',{'months':{},'processed':[],'warned':[]}); seen=set(st.setdefault('notices',[]))
+    for it in re.findall(r'<item>(.*?)</item>',feed,re.S):
+        t=re.sub(r'<[^>]+>','',re.search(r'<title>(.*?)</title>',it,re.S).group(1)).strip()
+        link=re.search(r'<link>(.*?)</link>',it,re.S).group(1).strip()
+        if link in seen or classify(link): continue
+        desc=re.sub(r'<[^>]+>',' ',(re.search(r'<description>(.*?)</description>',it,re.S) or re.search(r'()',it)).group(1))
+        if any(w in (t+' '+desc).lower() for w in NOTICE_WORDS):
+            WARN.append(f'CPE posted a price notice that isn\'t a numbered update, so nothing was built: [{t}]({link}). Check whether the A–Z needs an amendment.')
+            st['notices'].append(link)
+    save('ewni',st)
 if __name__=='__main__': main()

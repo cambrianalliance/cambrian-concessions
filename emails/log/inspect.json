@@ -1,28 +1,4 @@
 {
- "tag_id": 3321332,
- "after_patch": {
-  "recipient_count": 1493,
-  "segment_opts": {
-   "saved_segment_id": 3322444,
-   "match": "all",
-   "conditions": [
-    {
-     "condition_type": "StaticSegment",
-     "field": "static_segment",
-     "op": "static_not",
-     "value": 3321332
-    }
-   ]
-  },
-  "segments": {
-   "targets": [
-    {
-     "id": "3322444",
-     "name": "Eng, Wales & NI (not Scotland)",
-     "type": "saved"
-    }
-   ],
-   "excluded": []
-  }
- }
+ "template_id": 10002130,
+ "name": "Concessions update (coded)"
 }

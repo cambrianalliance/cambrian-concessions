@@ -24,15 +24,29 @@ def tag_id():
             if s['name'].strip().lower()==TAG.lower(): return s['id']
         off+=1000
         if off>=r['total_items']: raise SystemExit(f'Tag "{TAG}" not found in audience {LIST}')
+SEG_NAME='Eng, Wales & NI (not Scotland)'
+def ewni_segment(tid):
+    off=0
+    while True:
+        r=api('GET',f'/lists/{LIST}/segments?type=saved&count=1000&offset={off}&fields=segments.id,segments.name,total_items')
+        for s in r['segments']:
+            if s['name']==SEG_NAME: return s['id']
+        off+=1000
+        if off>=r['total_items']: break
+    seg=api('POST',f'/lists/{LIST}/segments',{'name':SEG_NAME,'options':{'match':'all','conditions':[{'condition_type':'StaticSegment','field':'static_segment','op':'static_not','value':tid}]}})
+    return seg['id']
+def recipients(region,tid):
+    if region=='scot':
+        return {'list_id':LIST,'segment_opts':{'match':'all','conditions':[{'condition_type':'StaticSegment','field':'static_segment','op':'static_is','value':tid}]}}
+    return {'list_id':LIST,'segment_opts':{'saved_segment_id':ewni_segment(tid)}}
 tid=None
 for f in sorted(glob.glob('emails/outbox/*.json')):
     job=json.load(open(f)); logf=f"emails/log/{job['id']}.json"
     if os.path.exists(logf): continue
     tid=tid or tag_id()
-    op='static_is' if job['region']=='scot' else 'static_not'
     camp=api('POST','/campaigns',{
         'type':'regular',
-        'recipients':{'list_id':LIST,'segment_opts':{'match':'all','conditions':[{'condition_type':'StaticSegment','field':'static_segment','op':op,'value':tid}]}},
+        'recipients':recipients(job['region'],tid),
         'settings':{'subject_line':job['subject'],'preview_text':job.get('preview',''),'title':job['id'],'from_name':FROM_NAME,'reply_to':REPLY_TO,'auto_footer':False}})
     api('PUT',f"/campaigns/{camp['id']}/content",{'html':open(job['html']).read()})
     out={'campaign_id':camp['id'],'web_id':camp.get('web_id'),'edit_url':f"https://{DC}.admin.mailchimp.com/campaigns/edit?id={camp.get('web_id')}",'recipients':camp['recipients'].get('recipient_count'),'status':'draft'}

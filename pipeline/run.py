@@ -192,12 +192,21 @@ def scotland(get):
     d,lines=parse_cps(get('https://members.cps.scot/adjusted-prices/'))
     if not d or len(lines)<20:
         WARN.append('Could not read the CPS adjusted prices page. Nothing was built for Scotland.'); return
-    ym=f'{d.year}-{d.month:02d}'; y,m=d.year,d.month
-    p7f=f'{STATE}/part7-{ym}.json'
-    if not os.path.exists(p7f) or (datetime.datetime.now().timestamp()-os.path.getmtime(p7f))>20*3600:
-        p7=parse_p7(get(f'https://publichealthscotland.scot/resources-and-tools/medical-practice-and-pharmaceuticals/scottish-drug-tariff/drugs-and-preparations/search-part-7/{MONTHS[m-1]}-{y}/',wait='li.result-item'))
-        if len(p7)<500: WARN.append(f'Could not read Part 7 for {M(m)} {y}. Scotland was not checked.'); return
-        json.dump(p7,open(p7f,'w'))
+    # Which month is this list for? CPS finalises a month's prices just after it ends, before the next
+    # month's Part 7 is out. So if Part 7 for the update's month isn't published yet, it belongs to the month before.
+    def part7(yy,mm):
+        f=f'{STATE}/part7-{yy}-{mm:02d}.json'
+        if os.path.exists(f) and (datetime.datetime.now().timestamp()-os.path.getmtime(f))<20*3600: return f
+        rows=parse_p7(get(f'https://publichealthscotland.scot/resources-and-tools/medical-practice-and-pharmaceuticals/scottish-drug-tariff/drugs-and-preparations/search-part-7/{MONTHS[mm-1]}-{yy}/',wait='li.result-item'))
+        if len(rows)<500: return None
+        json.dump(rows,open(f,'w')); return f
+    y,m=d.year,d.month; p7f=part7(y,m)
+    if not p7f:
+        y,m=(y-1,12) if m==1 else (y,m-1); p7f=part7(y,m)
+        if p7f and f'month:{d}' not in st['warned']:
+            st['warned'].append(f'month:{d}'); WARN.append(f'Scotland: the CPS list dated {d.day} {M(d.month)} was treated as {M(m)} prices, because {M(d.month)} Part 7 isn\'t out yet. Check the CPS email wording agrees.')
+    if not p7f: WARN.append('Could not read Part 7, so Scotland was not checked.'); return
+    ym=f'{y}-{m:02d}'
     p7=json.load(open(p7f))
     adj={}
     for ln in lines:

@@ -4,3 +4,5 @@ cps-adjusted-20261207.html https://members.cps.scot/adjusted-prices/
 phs-part7-dec-2026.html https://publichealthscotland.scot/resources-and-tools/medical-practice-and-pharmaceuticals/scottish-drug-tariff/drugs-and-preparations/search-part-7/december-2026/
 phs-part7-nov-2026.html https://publichealthscotland.scot/resources-and-tools/medical-practice-and-pharmaceuticals/scottish-drug-tariff/drugs-and-preparations/search-part-7/november-2026/
 phs-download-part7.html https://publichealthscotland.scot/resources-and-tools/medical-practice-and-pharmaceuticals/scottish-drug-tariff/drugs-and-preparations/download-part-7/
+cpe-feed.xml https://cpe.org.uk/feed/?post_type=our-latest-news
+cpe-concessions.html https://cpe.org.uk/funding-and-reimbursement/reimbursement/price-concessions/

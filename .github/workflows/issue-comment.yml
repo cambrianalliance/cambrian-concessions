@@ -1,0 +1,22 @@
+name: Issue comment (as the automation)
+on:
+  push:
+    paths: ['emails/comment-request.json']
+permissions:
+  issues: write
+  contents: read
+jobs:
+  comment:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import json,os,urllib.request
+          j=json.load(open('emails/comment-request.json'))
+          r=urllib.request.Request(f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}/issues/{j['issue']}/comments",method='POST',
+            data=json.dumps({'body':j['body']}).encode(),headers={'Authorization':'Bearer '+os.environ['GITHUB_TOKEN'],'Accept':'application/vnd.github+json'})
+          print(urllib.request.urlopen(r).status)
+          PY
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

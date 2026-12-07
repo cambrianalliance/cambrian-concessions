@@ -305,7 +305,7 @@ def notices(feed):
     """Flag one-off CPE posts about prices (not the numbered updates) so nothing slips past."""
     st=load('ewni',{'months':{},'processed':[],'warned':[]}); seen=set(st.setdefault('notices',[]))
     for it in re.findall(r'<item>(.*?)</item>',feed,re.S):
-        t=re.sub(r'<[^>]+>','',re.search(r'<title>(.*?)</title>',it,re.S).group(1)).strip()
+        t=html.unescape(re.sub(r'<[^>]+>','',re.search(r'<title>(.*?)</title>',it,re.S).group(1))).strip()
         link=re.search(r'<link>(.*?)</link>',it,re.S).group(1).strip()
         if link in seen or classify(link): continue
         desc=re.sub(r'<[^>]+>',' ',(re.search(r'<description>(.*?)</description>',it,re.S) or re.search(r'()',it)).group(1))

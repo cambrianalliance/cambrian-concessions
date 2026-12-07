@@ -1,2 +1,3 @@
 partviiia-2026-11.csv https://www.nhsbsa.nhs.uk/sites/default/files/2026-10/Part%20VIIIA%20Nov%202026.xls.csv
 partviiia-2026-12.csv https://www.nhsbsa.nhs.uk/sites/default/files/2026-11/Part%20VIIIA%20Dec%202026.csv
+cps-adjusted-20261207.html https://members.cps.scot/adjusted-prices/

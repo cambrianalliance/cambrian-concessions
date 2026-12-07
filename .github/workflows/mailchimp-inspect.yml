@@ -1,0 +1,18 @@
+name: Mailchimp inspect
+on:
+  push:
+    paths: ['tools/mc_inspect.py']
+permissions:
+  contents: write
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/mc_inspect.py
+        env:
+          MAILCHIMP_API_KEY: ${{ secrets.MAILCHIMP_API_KEY }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add emails/log && (git diff --cached --quiet || git commit -m "Mailchimp inspect") && git pull --rebase && git push

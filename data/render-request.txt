@@ -1,2 +1,1 @@
-cpe-concessions https://cpe.org.uk/funding-and-reimbursement/reimbursement/price-concessions/
-cpe-feed https://cpe.org.uk/feed/?post_type=our-latest-news
+cpe-ro-dec https://cpe.org.uk/our-news/rolled-over-price-concessions-for-december-2026/

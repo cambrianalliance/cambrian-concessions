@@ -1,0 +1,14 @@
+document 200 https://numarknet.com/news?category=adjusted-prices
+xhr 200 https://consentcdn.cookiebot.eu/consentconfig/dddcd1b5-a6ce-4f70-9b91-60b65e1ca70e/settings.json
+document 200 https://consentcdn.cookiebot.eu/sdk/bc-v5.min.html
+xhr 200 https://numarknet.com/api/multi_search?x-typesense-api-key=
+fetch 200 https://gateway.numarknet.com/graphql
+fetch 200 https://gateway.numarknet.com/graphql
+fetch 200 https://gateway.numarknet.com/graphql
+fetch 200 https://gateway.numarknet.com/graphql
+fetch 200 https://gateway.numarknet.com/graphql
+fetch 200 https://gateway.numarknet.com/graphql
+fetch 200 https://gateway.numarknet.com/graphql
+fetch 200 https://gateway.numarknet.com/graphql
+fetch 200 https://pagead2.googlesyndication.com/ccm/collect?rcb=14&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fnumarknet.com%2Fnews%3Fcategory%3Dadjusted-prices&scrsrc=www.googletagmanager.com&rnd=385110397.1796650664&navt=n&npa=0&us_privacy=1YNY&ep.ads_data_redaction=1&gdid=dMWZhNz&_tu=CA&gtm=45He6c21v898758767za200zd898758767xeaxf1&gcs=G100&gcd=13p3p3l3l5l1&dma=0&tag_exp=115938465~115938469~120385422~124324574~124324582~124706729~124706737&tft=1796650663740&tfd=6468&fmt=8
+fetch 204 https://www.google-analytics.com/g/collect?v=2&tid=G-WLZDTF2PQZ&gtm=45je6c21v884464046z8898758767za20gzb898758767zd898758767xf1&_p=1796650660124&gcs=G100&gcd=13p3p3l3l5l1&npa=0&dma=0&gdid=dMWZhNz&_geo=1&_rdi=1&are=1&cid=1958175943.1796650664&frm=0&ngs=1&pscdl=denied&rcb=0&ul=en-us&_s=1&tag_exp=115938465~115938469~119404696~120213116~120385422~123785233~124324574~124324582~124689246&sid=1796650661&sct=1&seg=0&dl=https%3A%2F%2Fnumarknet.com%2Fnews%3Fcategory%3Dadjusted-prices&dt=News&_tu=CA&en=scroll&_fv=1&_nsi=1&_ss=1&epn.10=10&upn.10=10&tfd=6478

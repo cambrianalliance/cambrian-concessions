@@ -1,0 +1,3 @@
+https://gateway.numarknet.com/graphql
+
+{"data":{"getMaintenanceModeConfig":{"isEnabled":false,"content":{"title":"Site is currently unavailable.","message":"Our site is currently unavailable, please try again later.","buttonText":"","buttonUrl":"","__typename":"MaintenanceModeContent"},"__typename":"MaintenanceModeResponse"}}}

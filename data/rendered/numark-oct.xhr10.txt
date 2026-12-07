@@ -1,0 +1,3 @@
+https://gateway.numarknet.com/graphql
+
+{"data":{"routeByPath":{"__typename":"Route","path":"/news/2026-11/october-2026-adjusted-prices-scotland","page":{"id":"6301","locale":"en_GB","__typename":"CmsPage"},"breadcrumb":[{"text":"Home","url":{"path":"/","__typename":"Url"},"__typename":"Link"},{"text":"News","url":{"path":"","__typename":"Url"},"__typename":"Link"},{"text":"Adjusted prices","url":{"path":"/news-categories/adjusted-prices","__typename":"Url"},"__typename":"Link"},{"text":"October 2026 Adjusted Prices for Scotland","url":{"path":"/news/2026-11/october-2026-adjusted-prices-scotland","__typename":"Url"},"__typename":"Link"}]}}}

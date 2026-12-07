@@ -126,10 +126,11 @@ def build_ewni_update(st,ym,o,d,lines):
     key=f'{len(rows)} lines in this update · '+(f'{EB.NEWTAG} not on concession last month · ' if anynew else '')+'MR modified-release · GR gastro-resistant · SF sugar free'
     blk=EB.block(gs,title,sub,key)
     art='<a href="https://ecassweb.co.uk/news/article/984" style="color:#1e3958;">e-CASS Web article</a>'
-    if o==0: intro=f'The price concessions rolled over from {M(pm)} into {M(m)} for lines in England, Wales &amp; Northern Ireland are now available to view below or in our rolling monthly {art}, where you will see a full, searchable monthly A–Z list.'
+    if o==0: intro=f'The following lines have had price concessions rolled over from {M(pm)} into {M(m)}, for England, Wales &amp; Northern Ireland.</p>\n<p style="margin:0 0 20px;">They are now available to view below or in our rolling monthly {art}, where you will see a full, searchable monthly A–Z list.'
     else: intro=f'The {label.split()[0].lower()} {M(m)} price concessions update for lines in England, Wales &amp; Northern Ireland has been reported and is now available to view below or in our rolling monthly {art}, where you will see a full, searchable monthly A–Z list.'
     subj=f'❗Price Concessions - {Mon(m)} rollovers - Eng, Wales & N. Ireland' if o==0 else f'❗Price Concessions - {label.split()[0].lower()} {Mon(m)} update - Eng, Wales & N. Ireland'
-    outbox(slug,'ewni',subj,f'{len(rows)} lines',EB.shell(blk,intro))
+    preview=f'{len(rows)} lines have had concessions rolled over to {M(m)}' if o==0 else f'{len(rows)} lines in the {label.split()[0].lower()} {M(m)} update'
+    outbox(slug,'ewni',subj,preview,EB.shell(blk,intro))
     NOTIFY.append({'region':'England, Wales & N. Ireland','title':f'{M(m)} {"rollovers" if o==0 else label.lower()} ({d.day} {Mon(d.month)})','lines':len(rows),'cards':n,'pdf':pdf,'png':f'{ROOT}/out/{ym}/{slug}-png/card-1.png','email':slug,'az':PAGES+'current.html'})
 def build_ewni_az(st):
     yms=sorted(st['months'])

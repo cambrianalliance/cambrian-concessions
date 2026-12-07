@@ -63,3 +63,21 @@ Want to change how you receive these emails?<br>You can <a href="*|UPDATE_PROFIL
 </td></tr></table>
 </td></tr></table>
 </body></html>'''
+
+def amended_block(heading,rows,note):
+    """Smaller extra box (e.g. an amended price from last month) in the same table style, with a short note under it."""
+    trs=[]
+    for gi,r in enumerate(rows):
+        bg='#ffffff' if gi%2==0 else '#e3f1fa'; td=f'{F}padding:7px 8px;font-size:14px;line-height:1.35;color:#1e3958;'
+        was=f'<div style="font-size:11px;font-weight:600;">was {e(r["was"])}</div>' if r.get('was') else ''
+        trs.append(f'<tr style="background:{bg};"><td style="{td}font-weight:700;">{e(r["name"])}</td><td style="{td}">{e(r["form"])}</td><td style="{td}text-align:right;">{e(r["pack"])}</td><td style="{td}text-align:right;font-weight:800;white-space:nowrap;">{e(r["price"])}{was}</td></tr>')
+    th=f'{F}padding:10px 8px;font-size:13px;font-weight:700;color:#ffffff;text-align:left;'
+    return f'''<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#eef2f6;">
+<tr><td align="center" style="padding:0 8px 24px;">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;">
+<tr><td style="{F}padding:4px 20px 12px;color:#1e3958;font-size:20px;line-height:1.2;font-weight:800;letter-spacing:-0.2px;">{e(heading)}</td></tr>
+<tr><td><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;background:#ffffff;">
+<tr style="background:#1d9bd7;"><th style="{th}" width="30%">Medicine</th><th style="{th}">Strength &amp; form</th><th style="{th}text-align:right;" width="44">Pack</th><th style="{th}text-align:right;" width="64">Price</th></tr>
+{''.join(trs)}</table></td></tr>
+<tr><td style="{F}padding:12px 20px 4px;font-size:13px;line-height:1.5;color:#1e3958;font-weight:600;">{e(note)}</td></tr>
+</table></td></tr></table>'''

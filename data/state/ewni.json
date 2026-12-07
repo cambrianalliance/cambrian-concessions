@@ -2759,6 +2759,14 @@
       ]
      ]
     }
+   ],
+   "adjust": {
+    "Aceclofenac 100mg tablets|60": {
+     "price": "£13.80"
+    }
+   },
+   "notes": [
+    "* Aceclofenac 100mg tablets (60): the November reimbursement price has been raised to £13.80, the manufacturer’s new NHS list price. The £10.20 concession no longer applies."
    ]
   },
   "2026-12": {
@@ -2795,6 +2803,9 @@
       ]
      ]
     }
+   ],
+   "notes": [
+    "Aceclofenac 100mg tablets (60): December prescriptions will be paid at the new NHS list price of £13.80, not the £9.50 in the December Drug Tariff. It isn’t a concession, so it’s not in the list above."
    ]
   },
   "2026-09": {

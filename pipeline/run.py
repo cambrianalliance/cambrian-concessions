@@ -137,14 +137,15 @@ def build_ewni_az(st):
         y,m=map(int,ym.split('-')); pm=int(prev_ym(ym)[5:]); prev=prev_keys(st,ym)
         mon=st['months'][ym]
         if not mon.get('updates'): continue
-        merged=month_lines(st,ym); rows=[]
+        merged=month_lines(st,ym); rows=[]; adjust=mon.get('adjust',{})
         for (dr,p),v in merged.items():
-            n,f=az_split(dr); o=v['ord']
-            rows.append({'name':n,'form':f,'pack':p,'price':v['price'],'was':v['was'],'added':LABEL[o],'ro':o==0,'new':o!=0 and prev is not None and (dr,p) not in prev})
+            n,f=az_split(dr); o=v['ord']; a=adjust.get(f'{dr}|{p}')
+            rows.append({'name':n,'form':f+(' *' if a else ''),'pack':p,'price':a['price'] if a else v['price'],'was':v['price'] if a else v['was'],'added':LABEL[o],'ro':o==0,'new':o!=0 and prev is not None and (dr,p) not in prev})
         gs=group(rows); last=max(datetime.date.fromisoformat(u['date']) for u in mon['updates'])
         order=[LABEL[k] for k in (9,7,6,5,4,3,2,1,0)]
         key=(f'<span style="font-weight:800">{len(rows)} concessions this month</span>\n'+(f'<span><span class="ca-new" style="margin:0">NEW</span> Not on concession in {M(pm)}</span>\n' if any(r['new'] for r in rows) else '')+
              f'<span><span class="ca-ro" style="font-size:13px">Rolled over</span> Granted in {M(pm)}, carried into {M(m)}</span>\n<span>MR modified-release · GR gastro-resistant · SF sugar free</span>')
+        key=''.join(f'<span style="flex-basis:100%;font-weight:600">{n}</span>\n' for n in mon.get('notes',[]))+key
         src=f'Source: Community Pharmacy England, from DHSC price concession announcements. Concession prices apply to {M(m)} {y} only. Prices are also shown live on e-CASS Web, in searches and on your order pad.'
         pink='<div class="ca-pink"><b>How did concessions affect your profit?</b> Your purchasing profit report is out on the 7th. Chat to your Business Manager to go through it.</div>'
         tabs=[]

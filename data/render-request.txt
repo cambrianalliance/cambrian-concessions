@@ -1,1 +1,5 @@
-phs-part7-nov https://publichealthscotland.scot/resources-and-tools/medical-practice-and-pharmaceuticals/scottish-drug-tariff/drugs-and-preparations/search-part-7/november-2026/
+nov-1st https://cpe.org.uk/our-news/november-2026-price-concessions-1st-update/
+nov-2nd https://cpe.org.uk/our-news/november-2026-price-concessions-2nd-update/
+nov-3rd https://cpe.org.uk/our-news/november-2026-price-concessions-3rd-update/
+nov-4th https://cpe.org.uk/our-news/november-2026-price-concessions-4th-update/
+nov-final https://cpe.org.uk/our-news/november-2026-price-concessions-final-update-improved-prices/

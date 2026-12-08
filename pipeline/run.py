@@ -80,6 +80,11 @@ def ewni(get, feed_items, page_links):
         pub=re.search(r'"datePublished":"(\d{4}-\d\d-\d\d)',src)
         d=datetime.datetime.strptime(date,'%a, %d %b %Y %H:%M:%S %z').date() if date else (datetime.date.fromisoformat(pub.group(1)) if pub else datetime.date.today())
         mon=st['months'].setdefault(ym,{'updates':[]})
+        # CPE repeats earlier tables (e.g. the rollovers) inside later update articles: keep only lines that are new or re-priced
+        if o>0:
+            already=month_lines(st,ym,upto=o)
+            lines=[l for l in lines if not ((l[0],l[1]) in already and already[(l[0],l[1])]['price']==l[2])]
+            if not lines: st['processed'].append(url); save('ewni',st); continue
         mon['updates']=[u for u in mon['updates'] if u['ord']!=o]+[{'ord':o,'url':url,'date':d.isoformat(),'lines':lines}]
         mon['updates'].sort(key=lambda u:u['ord'])
         build_ewni_update(st,ym,o,d,lines)

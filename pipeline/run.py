@@ -200,7 +200,7 @@ def scotland(get):
     # month's Part 7 is out. So if Part 7 for the update's month isn't published yet, it belongs to the month before.
     def part7(yy,mm):
         f=f'{STATE}/part7-{yy}-{mm:02d}.json'
-        if os.path.exists(f) and (datetime.datetime.now().timestamp()-os.path.getmtime(f))<20*3600: return f
+        if os.path.exists(f): return f   # frozen: Part 7 can be updated later in the month to include adjusted prices
         rows=parse_p7(get(f'https://publichealthscotland.scot/resources-and-tools/medical-practice-and-pharmaceuticals/scottish-drug-tariff/drugs-and-preparations/search-part-7/{MONTHS[mm-1]}-{yy}/',wait='li.result-item'))
         if len(rows)<500: return None
         json.dump(rows,open(f,'w')); return f

@@ -1,3 +1,1 @@
-cpe-feed https://cpe.org.uk/feed/?post_type=our-latest-news
-cpe-concessions https://cpe.org.uk/funding-and-reimbursement/reimbursement/price-concessions/
-nhsbsa-updates https://www.nhsbsa.nhs.uk/pharmacies-gp-practices-and-appliance-contractors/drug-tariff/drug-tariff-updates
+phs-part7-nov https://publichealthscotland.scot/resources-and-tools/medical-practice-and-pharmaceuticals/scottish-drug-tariff/drugs-and-preparations/search-part-7/november-2026/

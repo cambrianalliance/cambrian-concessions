@@ -1799,8 +1799,149 @@
    ]
   },
   "2026-12": {
-   "published": {},
-   "updates": []
+   "published": {
+    "Cefalexin Tabs 500mg|21": {
+     "pence": 490,
+     "label": "1st update",
+     "raw": "Cefalexin Tabs 500mg",
+     "pack": "21"
+    },
+    "Chlordiazepoxide Caps 10mg|100": {
+     "pence": 9949,
+     "label": "1st update",
+     "raw": "Chlordiazepoxide Caps 10mg",
+     "pack": "100"
+    },
+    "Flucloxacillin SF Soln 250mg/5ml|100ml": {
+     "pence": 2271,
+     "label": "1st update",
+     "raw": "Flucloxacillin SF Soln 250mg/5ml",
+     "pack": "100ml"
+    },
+    "Flucloxacillin Soln 250mg/5ml|100ml": {
+     "pence": 1971,
+     "label": "1st update",
+     "raw": "Flucloxacillin Soln 250mg/5ml",
+     "pack": "100ml"
+    },
+    "Lacidipine Tabs 2mg|28": {
+     "pence": 318,
+     "label": "1st update",
+     "raw": "Lacidipine Tabs 2mg",
+     "pack": "28"
+    },
+    "Levetiracetam SF Soln 100mg/ml|300ml": {
+     "pence": 1496,
+     "label": "1st update",
+     "raw": "Levetiracetam SF Soln 100mg/ml",
+     "pack": "300ml"
+    },
+    "Levetiracetam Tabs 500mg|60": {
+     "pence": 997,
+     "label": "1st update",
+     "raw": "Levetiracetam Tabs 500mg",
+     "pack": "60"
+    },
+    "Memantine Tabs 20mg (NEW)|28": {
+     "pence": 249,
+     "label": "1st update",
+     "raw": "Memantine Tabs 20mg (NEW)",
+     "pack": "28"
+    },
+    "Midodrine Tabs 2.5mg|100": {
+     "pence": 870,
+     "label": "1st update",
+     "raw": "Midodrine Tabs 2.5mg",
+     "pack": "100"
+    },
+    "Nortriptyline Tabs 50mg|30": {
+     "pence": 7350,
+     "label": "1st update",
+     "raw": "Nortriptyline Tabs 50mg",
+     "pack": "30"
+    },
+    "Olopatadine Eye drops 1mg/ml (NEW)|5ml": {
+     "pence": 395,
+     "label": "1st update",
+     "raw": "Olopatadine Eye drops 1mg/ml (NEW)",
+     "pack": "5ml"
+    },
+    "Phenoxymethylpenicillin SF Soln 250mg/5ml|100ml": {
+     "pence": 423,
+     "label": "1st update",
+     "raw": "Phenoxymethylpenicillin SF Soln 250mg/5ml",
+     "pack": "100ml"
+    },
+    "Phenoxymethylpenicillin Soln 125mg/5ml|100ml": {
+     "pence": 368,
+     "label": "1st update",
+     "raw": "Phenoxymethylpenicillin Soln 125mg/5ml",
+     "pack": "100ml"
+    },
+    "Promethazine hydrochloride Tabs 25mg|56": {
+     "pence": 1780,
+     "label": "1st update",
+     "raw": "Promethazine hydrochloride Tabs 25mg",
+     "pack": "56"
+    },
+    "Ramipril Caps 1.25mg|28": {
+     "pence": 440,
+     "label": "1st update",
+     "raw": "Ramipril Caps 1.25mg",
+     "pack": "28"
+    },
+    "Risperidone SF Soln 1mg/ml (NEW)|100ml": {
+     "pence": 916,
+     "label": "1st update",
+     "raw": "Risperidone SF Soln 1mg/ml (NEW)",
+     "pack": "100ml"
+    },
+    "Simvastatin Tabs 20mg|28": {
+     "pence": 125,
+     "label": "1st update",
+     "raw": "Simvastatin Tabs 20mg",
+     "pack": "28"
+    },
+    "Sitagliptin Tabs 100mg|28": {
+     "pence": 210,
+     "label": "1st update",
+     "raw": "Sitagliptin Tabs 100mg",
+     "pack": "28"
+    },
+    "Topiramate Tabs 50mg (NEW)|60": {
+     "pence": 371,
+     "label": "1st update",
+     "raw": "Topiramate Tabs 50mg (NEW)",
+     "pack": "60"
+    }
+   },
+   "updates": [
+    {
+     "date": "2026-12-09",
+     "label": "1st update",
+     "keys": [
+      "Cefalexin Tabs 500mg|21",
+      "Chlordiazepoxide Caps 10mg|100",
+      "Flucloxacillin SF Soln 250mg/5ml|100ml",
+      "Flucloxacillin Soln 250mg/5ml|100ml",
+      "Lacidipine Tabs 2mg|28",
+      "Levetiracetam SF Soln 100mg/ml|300ml",
+      "Levetiracetam Tabs 500mg|60",
+      "Memantine Tabs 20mg (NEW)|28",
+      "Midodrine Tabs 2.5mg|100",
+      "Nortriptyline Tabs 50mg|30",
+      "Olopatadine Eye drops 1mg/ml (NEW)|5ml",
+      "Phenoxymethylpenicillin SF Soln 250mg/5ml|100ml",
+      "Phenoxymethylpenicillin Soln 125mg/5ml|100ml",
+      "Promethazine hydrochloride Tabs 25mg|56",
+      "Ramipril Caps 1.25mg|28",
+      "Risperidone SF Soln 1mg/ml (NEW)|100ml",
+      "Simvastatin Tabs 20mg|28",
+      "Sitagliptin Tabs 100mg|28",
+      "Topiramate Tabs 50mg (NEW)|60"
+     ]
+    }
+   ]
   }
  },
  "warned": []

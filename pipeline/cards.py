@@ -9,12 +9,26 @@ BLOBS={'7238194ccea5e7b5262cf7af7a469690':'cambrian-blue.png','370fad503f45892c8
 PRICE_OLD='<div style="text-align: right; font-weight: 800">{{row.price}}</div>'
 PRICE_NEW='<div style="text-align: right; font-weight: 800; display: flex; flex-direction: column; align-items: flex-end"><span>{{row.price}}</span><sc-if value="{{row.hasWas}}" hint-placeholder-val="{{false}}"><span style="font-size: 16px; font-weight: 600; line-height: 1.2">{{row.was}}</span></sc-if></div>'
 def esc(s): return s.replace('&','&amp;').replace('<','&lt;').replace('>','&gt;')
-def static(tpl,title,sub,pill,pag,groups,show_key,pad=8,extra=None):
+# Long single-word names (e.g. Phenoxymethylpenicillin) don't fit the name column, so give them a
+# soft hyphen at a natural break and let them stack on two lines.
+STEMS=('penicillin','hydrochloride','chloride','phosphate','sulfate','sulphate','methyl','ethyl','floxacin','mycin','cillin','triptyline','zepoxide','prazole','azole','dipine','sartan','statin','gliptin','tidine','amine','idone','olol','pril')
+def soft(name):
+    def fix(w):
+        if len(w)<=15 or '\u00ad' in w: return w
+        lw=w.lower()
+        for st in STEMS:
+            i=lw.find(st,4)
+            if 4<=i<=len(w)-4: return w[:i]+'\u00ad'+w[i:]
+        h=len(w)//2; return w[:h]+'\u00ad'+w[h:]
+    return ' '.join(fix(w) for w in name.split(' '))
+def static(tpl,title,sub,pill,pag,groups,show_key,pad=8,extra=None,key_text=None):
     s=tpl
     s=re.sub(r'(<h1[^>]*>)[^<]*(</h1>)',lambda m:m.group(1)+esc(title)+m.group(2),s,count=1)
     s=re.sub(r'(<p style="margin: 0; font-size: 26px[^"]*">)[^<]*(</p>)',lambda m:m.group(1)+esc(sub)+m.group(2),s,count=1)
     s=re.sub(r'(white-space: nowrap">)[^<]*(</div>)',lambda m:m.group(1)+esc(pill)+m.group(2),s,count=1)
     s=re.sub(r'(<div style="font-weight: 700">)\d+ of \d+[^<]*(</div>)',lambda m:m.group(1)+esc(pag)+m.group(2),s)
+    if key_text:
+        s=re.sub(r'(<span style="background: #ff85b8[^>]*>NEW</span>\s*<span>)[^<]*(</span>)',lambda m:m.group(1)+esc(key_text)+m.group(2),s)
     if not show_key:
         s=re.sub(r'<div style="display: flex; align-items: center; gap: 10px">\s*<span[^>]*>NEW</span>\s*<span>[^<]*</span>\s*</div>','<div></div>',s)
     if PRICE_OLD in s: s=s.replace(PRICE_OLD,PRICE_NEW)
@@ -22,12 +36,13 @@ def static(tpl,title,sub,pill,pag,groups,show_key,pad=8,extra=None):
     m=re.search(r'<sc-for list="\{\{rows\}\}" as="row"[^>]*>(.*?)</sc-for>',body,re.S); row_t=m.group(1)
     row_t=re.sub(r'align-items: center; padding: \d+px 22px','align-items: center; padding: %dpx 22px'%pad,row_t)
     row_t=row_t.replace('display: flex; align-items: center; gap: 10px; letter-spacing: -0.01em','display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; letter-spacing: -0.01em')
+    row_t=row_t.replace('<span>{{row.name}}</span>','<span style="min-width: 0; overflow-wrap: anywhere; hyphens: manual">{{row.name}}</span>',1)
     def render_rows(groups):
         out=''
         for gi,g in enumerate(groups):
             isnew=all(i.get('new') for i in g['items'])
             for ii,it in enumerate(g['items']):
-                r=dict(name=esc(g['name']) if ii==0 else '',showNew=isnew and ii==0,form=esc(it['form']),pack=esc(it['pack']),price=esc(it['price']),was=esc('was '+it['was']) if it.get('was') else '',hasWas=bool(it.get('was')),
+                r=dict(name=esc(soft(g['name'])) if ii==0 else '',showNew=isnew and ii==0,form=esc(it['form']),pack=esc(it['pack']),price=esc(it['price']),was=esc('was '+it['was']) if it.get('was') else '',hasWas=bool(it.get('was')),
                        bg='#ffffff' if gi%2==0 else '#e3f1fa',border='1px solid #d3e5f0' if (ii==0 and gi>0) else '0')
                 t=re.sub(r'<sc-if value="\{\{row\.(\w+)\}\}"[^>]*>(.*?)</sc-if>',lambda mm: mm.group(2) if r.get(mm.group(1)) else '',row_t,flags=re.S)
                 for k,v in r.items(): t=t.replace('{{row.'+k+'}}',str(v))
@@ -64,18 +79,18 @@ def static(tpl,title,sub,pill,pag,groups,show_key,pad=8,extra=None):
 MEASURE="""()=>{const root=[...document.body.children].find(e=>e.tagName=='DIV');const kids=[...root.children];const panel=kids[2];const next=kids[3];
 const all=kids.every(k=>k.scrollHeight<=k.clientHeight+3);return all && panel.getBoundingClientRect().bottom <= next.getBoundingClientRect().top-12 && root.scrollHeight<=1350 && document.documentElement.scrollHeight<=1350}"""
 def letter(g): return re.sub(r'[^A-Za-z]','',g['name'])[:1].upper()
-def build(groups,title,sub,pdf_path,png_dir=None,show_key=True,browser=None,extra=None):
+def build(groups,title,sub,pdf_path,png_dir=None,show_key=True,browser=None,extra=None,key_text=None):
     """Pack groups onto cards so nothing overflows; write one PDF. Returns number of cards."""
     if browser is None:
         with sync_playwright() as p:
             b=p.chromium.launch()
-            try: return build(groups,title,sub,pdf_path,png_dir,show_key,b,extra)
+            try: return build(groups,title,sub,pdf_path,png_dir,show_key,b,extra,key_text)
             finally: b.close()
     if True:
         b=browser; pg=b.new_page(viewport={'width':1080,'height':1350})
         def fits(kind,gs):
             ex=[(h,g2,nt) for h,_,g2,nt in extra] if (extra and kind=='last') else None
-            pg.set_content(static(T[kind],title,sub,'A – Z','1 of 9 · Scroll for A – Z ↓',gs,show_key,pad=(5 if ex else 8),extra=ex)); return pg.evaluate(MEASURE)
+            pg.set_content(static(T[kind],title,sub,'A – Z','1 of 9 · Scroll for A – Z ↓',gs,show_key,pad=(5 if ex else 8),extra=ex,key_text=key_text)); return pg.evaluate(MEASURE)
         cost=lambda gs: sum(1+(0.5 if it.get('was') else 0)+(0.4 if len(it['form'])>34 else 0) for g in gs for it in g['items'])
         def pack(cap):
             chunks=[]; i=0
@@ -105,7 +120,7 @@ def build(groups,title,sub,pdf_path,png_dir=None,show_key=True,browser=None,extr
             if k==1 and kind=='last' and show_key: pass
             nxt=rng(chunks[k][1]) if k<n else ''
             pag=f'{k} of {n} · Scroll for {nxt} ↓' if k<n and nxt else (f'{k} of {n}' if n>1 else '')
-            html=static(T[kind],title,sub,rng(c),pag,c,show_key and k==1,pad=(5 if (extra and k==n) else 8),extra=[(h,g2,nt) for h,_,g2,nt in extra] if (extra and k==n) else None)
+            html=static(T[kind],title,sub,rng(c),pag,c,show_key and k==1,pad=(5 if (extra and k==n) else 8),extra=[(h,g2,nt) for h,_,g2,nt in extra] if (extra and k==n) else None,key_text=key_text)
             pg.set_content(html); pg.wait_for_timeout(150)
             if png_dir: os.makedirs(png_dir,exist_ok=True); pg.screenshot(path=f'{png_dir}/card-{k}.png')
             w.append(PdfReader(io.BytesIO(pg.pdf(width='1080px',height='1350px',print_background=True,margin={'top':'0','right':'0','bottom':'0','left':'0'},page_ranges='1'))))

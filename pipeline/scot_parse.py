@@ -4,9 +4,13 @@ FORMS=[('Oromucosal spray','oromucosal spray'),('Effervescent tabs','effervescen
  ('Oral Soln','oral solution'),('Oral Susp','oral suspension'),('Tabs','tablets'),('tabs','tablets'),('Caps','capsules'),('Susp','oral suspension'),
  ('Soln','oral solution'),('Amps','ampoules'),('Pessary','pessary'),('Cream','cream'),('Gel','gel'),('capsules','capsules'),('tablets','tablets')]
 MODS={'GR','MR','SF'}
+NEW_RE=re.compile(r'\s*\(new\)',re.I)
+def is_new(item):
+    """CPS marks lines added this month with '(NEW)'."""
+    return bool(NEW_RE.search(item))
 def parse(item):
     """'Acamprosate GR Tabs 333mg' -> (name, form) e.g. ('Acamprosate','333mg GR tablets')"""
-    s=item.strip().replace('125mg5ml','125mg/5ml')
+    s=NEW_RE.sub('',item).strip().replace('125mg5ml','125mg/5ml')
     form=None
     for k,v in FORMS:
         m=re.search(r'(?<![A-Za-z])'+re.escape(k)+r'(?![A-Za-z])',s)

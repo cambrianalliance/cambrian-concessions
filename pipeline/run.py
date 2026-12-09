@@ -232,11 +232,11 @@ def scotland(get):
         n=len(mon['updates'])+1; label=f'{ordn(n)} update'
         rows=[]
         for k in changed:
-            nm,f=SP.parse(adj[k]['raw']); rows.append({'name':nm,'form':f,'pack':adj[k]['pack'],'price':f"£{adj[k]['pence']/100:,.2f}",'was':'','new':False})
+            nm,f=SP.parse(adj[k]['raw']); rows.append({'name':nm,'form':f,'pack':adj[k]['pack'],'price':f"£{adj[k]['pence']/100:,.2f}",'was':'','new':SP.is_new(adj[k]['raw'])})
         gs=group(rows); title=f'{M(m)} adjusted prices'; sub=f'Scotland · {label} · {d.day} {M(m)}'
         slug=f'scot-{ym}-{d.day:02d}'
         pdf=f'{ROOT}/out/{ym}/{M(m)} adjusted prices - Scotland - {label} ({d.day} {Mon(m)}).pdf'
-        cn=cards.build(gs,title,sub,pdf,f'{ROOT}/out/{ym}/{slug}-png',show_key=False,browser=BROWSER[0])
+        cn=cards.build(gs,title,sub,pdf,f'{ROOT}/out/{ym}/{slug}-png',show_key=any(r['new'] for r in rows),browser=BROWSER[0],key_text='Not on adjusted prices last month')
         blk=EB.block(gs,title,sub,f'{len(rows)} lines in this update · MR modified-release · GR gastro-resistant · SF sugar free')
         art='<a href="https://ecassweb.co.uk/news/article/981" style="color:#1e3958;">e-CASS Web article</a>'
         intro=f'The {label} for {M(m)} adjusted prices for lines in Scotland has been reported and is now available to view below or in our rolling monthly {art}, where you will see a full, searchable monthly A–Z list.'
@@ -255,7 +255,7 @@ def build_scot_az(st):
         rows=[]
         for k,v in mon['published'].items():
             nm,f=SP.parse(v['raw'])
-            rows.append({'name':nm,'form':f,'pack':v['pack'],'price':f"£{v['pence']/100:,.2f}",'was':'','added':v['label'],'ro':False,'new':False})
+            rows.append({'name':nm,'form':f,'pack':v['pack'],'price':f"£{v['pence']/100:,.2f}",'was':'','added':v['label'],'ro':False,'new':SP.is_new(v['raw'])})
         gs=group(rows)
         ups=mon['updates']; order=[u['label'] for u in reversed(ups)]
         heads={u['label']:(f"{u['label']} · {datetime.date.fromisoformat(u['date']).day} {Mon(datetime.date.fromisoformat(u['date']).month)}" if u.get('date') else u['label']) for u in ups}

@@ -230,9 +230,9 @@ def scotland(get):
     removed=[k for k in mon['published'] if k not in adj and mon['published'][k].get('live',True)]
     if changed:
         n=len(mon['updates'])+1; label=f'{ordn(n)} update'
-        rows=[]
+        rows=[]; prev=SP.prev_keys(st,ym)
         for k in changed:
-            nm,f=SP.parse(adj[k]['raw']); rows.append({'name':nm,'form':f,'pack':adj[k]['pack'],'price':f"£{adj[k]['pence']/100:,.2f}",'was':'','new':SP.is_new(adj[k]['raw'])})
+            nm,f=SP.parse(adj[k]['raw']); rows.append({'name':nm,'form':f,'pack':adj[k]['pack'],'price':f"£{adj[k]['pence']/100:,.2f}",'was':'','new':SP.is_new_line(adj[k]['raw'],adj[k]['pack'],prev)})
         gs=group(rows); title=f'{M(m)} adjusted prices'; sub=f'Scotland · {label} · {d.day} {M(m)}'
         slug=f'scot-{ym}-{d.day:02d}'
         pdf=f'{ROOT}/out/{ym}/{M(m)} adjusted prices - Scotland - {label} ({d.day} {Mon(m)}).pdf'
@@ -252,10 +252,10 @@ def build_scot_az(st):
     for ym in yms:
         y,m=map(int,ym.split('-')); mon=st['months'][ym]
         tabs=[(f'{M(int(t[5:]))} {t[:4]}','scotland.html' if t==yms[-1] else f'scotland-{t}.html',t==ym) for t in yms[::-1]]
-        rows=[]
+        rows=[]; prev=SP.prev_keys(st,ym) if ym==yms[-1] else set()   # NEW badges on the current month only; past months stay as published
         for k,v in mon['published'].items():
             nm,f=SP.parse(v['raw'])
-            rows.append({'name':nm,'form':f,'pack':v['pack'],'price':f"£{v['pence']/100:,.2f}",'was':'','added':v['label'],'ro':False,'new':SP.is_new(v['raw'])})
+            rows.append({'name':nm,'form':f,'pack':v['pack'],'price':f"£{v['pence']/100:,.2f}",'was':'','added':v['label'],'ro':False,'new':bool(prev) and SP.is_new_line(v['raw'],v['pack'],prev)})
         gs=group(rows)
         ups=mon['updates']; order=[u['label'] for u in reversed(ups)]
         heads={u['label']:(f"{u['label']} · {datetime.date.fromisoformat(u['date']).day} {Mon(datetime.date.fromisoformat(u['date']).month)}" if u.get('date') else u['label']) for u in ups}

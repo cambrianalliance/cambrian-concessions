@@ -24,7 +24,21 @@ def parse(item):
     f=' '.join(x for x in [st,' '.join(mods),form or ''] if x)
     return name,f
 def key(name,form,pack):
-    return (re.sub(r'[^a-z0-9]','',name.lower()), re.sub(r'[^a-z0-9.%]','',form.lower()), pack.lower().replace(' ',''))
+    f=re.sub(r'/1(ml|g)\b',r'/\1',form.lower())   # CPS writes 1mg/ml and 1mg/1ml for the same line
+    return (re.sub(r'[^a-z0-9]','',name.lower()), re.sub(r'[^a-z0-9.%]','',f), pack.lower().replace(' ',''))
+def prev_keys(st,ym):
+    """Keys of every line on the previous month's adjusted prices list, or None if we don't hold that month."""
+    y,m=map(int,ym.split('-')); pm=f'{y-1}-12' if m==1 else f'{y}-{m-1:02d}'
+    mon=st['months'].get(pm)
+    if not mon: return None
+    out=set()
+    for v in mon['published'].values():
+        n,f=parse(v['raw']); out.add(key(n,f,v['pack']))
+    return out
+def is_new_line(raw,pack,prev):
+    """NEW means not on last month's list. Falls back to CPS's own (NEW) marker if we don't hold last month."""
+    if prev is None: return is_new(raw)
+    n,f=parse(raw); return key(n,f,pack) not in prev
 def page(path):
     out=[]
     for it,pack,p,mv in json.load(open(path)):

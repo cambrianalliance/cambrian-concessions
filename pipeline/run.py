@@ -126,7 +126,7 @@ def build_ewni_update(st,ym,o,d,lines):
     slug=f'ewni-{ym}-{"rollover" if o==0 else label.split()[0].lower()}'
     pdfname=f"{M(m)} price concessions - {'rolled over from '+M(pm) if o==0 else label.lower()} ({d.day} {Mon(d.month)}).pdf"
     pdf=f'{ROOT}/out/{ym}/{pdfname}'
-    mx=st['months'][ym]; xtra=[(x['heading'],x.get('sub',f'England, Wales & N. Ireland · {x["rows"][0].get("added","Amended")}'),group([dict(r,new=False) for r in x['rows']]),(mx.get('notes') or [''])[0]) for x in mx.get('extra',[])]
+    mx=st['months'][ym]; xtra=[(x['heading'],x.get('sub',f'England, Wales & N. Ireland · {x["rows"][0].get("added","Amended")}'),group([dict(r,new=False) for r in x['rows']]),(mx.get('notes') or [''])[0]) for x in mx.get('extra',[]) if not x.get('communicated')]
     n=cards.build(gs,title,sub,pdf,f'{ROOT}/out/{ym}/{slug}-png',show_key=any(r['new'] for r in rows),browser=BROWSER[0],extra=xtra)
     anynew=any(r['new'] for r in rows)
     key=f'{len(rows)} lines in this update · '+(f'{EB.NEWTAG} not on concession last month · ' if anynew else '')+'MR modified-release · GR gastro-resistant · SF sugar free'

@@ -42,7 +42,7 @@ def static(tpl,title,sub,pill,pag,groups,show_key,pad=8,extra=None,key_text=None
         for gi,g in enumerate(groups):
             isnew=all(i.get('new') for i in g['items'])
             for ii,it in enumerate(g['items']):
-                r=dict(name=esc(soft(g['name'])) if ii==0 else '',showNew=isnew and ii==0,form=esc(it['form']),pack=esc(it['pack']),price=esc(it['price']),was=esc('was '+it['was']) if it.get('was') else '',hasWas=bool(it.get('was')),
+                r=dict(name=esc(soft(g['name'])) if ii==0 else '',showNew=isnew and ii==0,form=esc(it['form'])+(' <span style="background: #ff85b8; color: #1e3958; font-size: 15px; font-weight: 800; padding: 3px 7px; border-radius: 4px; letter-spacing: 0.02em; margin-left: 6px; white-space: nowrap">NEW</span>' if (it.get('new') and not isnew) else ''),pack=esc(it['pack']),price=esc(it['price']),was=esc('was '+it['was']) if it.get('was') else '',hasWas=bool(it.get('was')),
                        bg='#ffffff' if gi%2==0 else '#e3f1fa',border='1px solid #d3e5f0' if (ii==0 and gi>0) else '0')
                 t=re.sub(r'<sc-if value="\{\{row\.(\w+)\}\}"[^>]*>(.*?)</sc-if>',lambda mm: mm.group(2) if r.get(mm.group(1)) else '',row_t,flags=re.S)
                 for k,v in r.items(): t=t.replace('{{row.'+k+'}}',str(v))

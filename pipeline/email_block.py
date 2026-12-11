@@ -33,7 +33,7 @@ def block(groups,title,sub,key_html):
             td=f'{F}padding:7px 10px;font-size:14px;line-height:1.35;color:#1e3958;{bt}'
             name=(e(g['name'])+(' '+NEWTAG if isnew else '')) if ii==0 else ''
             was=f'<div style="font-size:11px;font-weight:600;">was {e(it["was"])}</div>' if it.get('was') else ''
-            rows.append((bg,[(name,td+'font-weight:700;word-break:break-word;'),(e(it['form']).replace('/','/<wbr>'),td),(e(it['pack']),td+'text-align:right;'),(e(it['price'])+was,td+'text-align:right;font-weight:800;white-space:nowrap;')]))
+            rows.append((bg,[(name,td+'font-weight:700;word-break:break-word;'),(e(it['form']).replace('/','/<wbr>')+((' '+NEWTAG) if (it.get('new') and not isnew) else ''),td),(e(it['pack']),td+'text-align:right;'),(e(it['price'])+was,td+'text-align:right;font-weight:800;white-space:nowrap;')]))
     return f'''<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#eef2f6;">
 <tr><td class="pad" style="padding:26px 18px 22px;">
 <div style="{F}font-size:28px;line-height:1.15;font-weight:800;letter-spacing:-0.3px;color:#1e3958;">{e(title)}</div>

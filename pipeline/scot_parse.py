@@ -34,6 +34,11 @@ def prev_keys(st,ym):
     out=set()
     for v in mon['published'].values():
         n,f=parse(v['raw']); out.add(key(n,f,v['pack']))
+    # Lines on CPS's 1st-of-month list for this month were adjusted prices last month, even though we
+    # don't publish that list (it matches the drug tariff), so they aren't new either.
+    # (also last month's, in case the list was filed under last month before this month's Part 7 was out)
+    for c in st['months'].get(ym,{}).get('carried',[]) + mon.get('carried',[]):
+        out.add(tuple(c.split('|')))
     return out
 def is_new_line(raw,pack,prev):
     """NEW means not on last month's list. Falls back to CPS's own (NEW) marker if we don't hold last month."""

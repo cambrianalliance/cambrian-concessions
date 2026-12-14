@@ -217,7 +217,7 @@ def scotland(get):
     if not p7f: WARN.append('Could not read Part 7, so Scotland was not checked.'); return
     ym=f'{y}-{m:02d}'
     p7=json.load(open(p7f))
-    adj={}
+    adj={}; carried=[]
     for ln in lines:
         b=match_p7(ln,p7)
         if not b:
@@ -226,7 +226,12 @@ def scotland(get):
             continue
         # key without CPS's '(NEW)' marker: CPS drops it in later updates, and it's still the same line
         if ln['pence']>b[1]: adj[SP.NEW_RE.sub('',ln['raw']).strip()+'|'+ln['pack']]=ln
+        else: carried.append(ln)  # at tariff: the 1st-of-month list we don't publish
     mon=st['months'].setdefault(ym,{'published':{},'updates':[]})
+    seen=set(mon.setdefault('carried',[]))
+    for ln in carried:
+        n,f=SP.parse(ln['raw']); c='|'.join(SP.key(n,f,ln['pack']))
+        if c not in seen: mon['carried'].append(c); seen.add(c)
     changed=[k for k,v in adj.items() if mon['published'].get(k,{}).get('pence')!=v['pence']]
     removed=[k for k in mon['published'] if k not in adj and mon['published'][k].get('live',True)]
     if changed:

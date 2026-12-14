@@ -224,7 +224,8 @@ def scotland(get):
             k='nomatch:'+ln['raw']+'|'+ln['pack']
             if k not in st['warned']: WARN.append(f"Scotland: couldn't find {ln['raw']} ({ln['pack']}) in Part 7, so it was left out."); st['warned'].append(k)
             continue
-        if ln['pence']>b[1]: adj[ln['raw']+'|'+ln['pack']]=ln
+        # key without CPS's '(NEW)' marker: CPS drops it in later updates, and it's still the same line
+        if ln['pence']>b[1]: adj[SP.NEW_RE.sub('',ln['raw']).strip()+'|'+ln['pack']]=ln
     mon=st['months'].setdefault(ym,{'published':{},'updates':[]})
     changed=[k for k,v in adj.items() if mon['published'].get(k,{}).get('pence')!=v['pence']]
     removed=[k for k in mon['published'] if k not in adj and mon['published'][k].get('live',True)]

@@ -1819,8 +1819,8 @@
      "pack": "100ml"
     },
     "Flucloxacillin Soln 250mg/5ml|100ml": {
-     "pence": 1971,
-     "label": "1st update",
+     "pence": 2019,
+     "label": "2nd update",
      "raw": "Flucloxacillin Soln 250mg/5ml",
      "pack": "100ml"
     },
@@ -1831,8 +1831,8 @@
      "pack": "28"
     },
     "Levetiracetam SF Soln 100mg/ml|300ml": {
-     "pence": 1496,
-     "label": "1st update",
+     "pence": 1995,
+     "label": "2nd update",
      "raw": "Levetiracetam SF Soln 100mg/ml",
      "pack": "300ml"
     },
@@ -1841,12 +1841,6 @@
      "label": "1st update",
      "raw": "Levetiracetam Tabs 500mg",
      "pack": "60"
-    },
-    "Memantine Tabs 20mg (NEW)|28": {
-     "pence": 249,
-     "label": "1st update",
-     "raw": "Memantine Tabs 20mg (NEW)",
-     "pack": "28"
     },
     "Midodrine Tabs 2.5mg|100": {
      "pence": 870,
@@ -1859,12 +1853,6 @@
      "label": "1st update",
      "raw": "Nortriptyline Tabs 50mg",
      "pack": "30"
-    },
-    "Olopatadine Eye drops 1mg/ml (NEW)|5ml": {
-     "pence": 395,
-     "label": "1st update",
-     "raw": "Olopatadine Eye drops 1mg/ml (NEW)",
-     "pack": "5ml"
     },
     "Phenoxymethylpenicillin SF Soln 250mg/5ml|100ml": {
      "pence": 423,
@@ -1890,12 +1878,6 @@
      "raw": "Ramipril Caps 1.25mg",
      "pack": "28"
     },
-    "Risperidone SF Soln 1mg/ml (NEW)|100ml": {
-     "pence": 916,
-     "label": "1st update",
-     "raw": "Risperidone SF Soln 1mg/ml (NEW)",
-     "pack": "100ml"
-    },
     "Simvastatin Tabs 20mg|28": {
      "pence": 125,
      "label": "1st update",
@@ -1908,11 +1890,119 @@
      "raw": "Sitagliptin Tabs 100mg",
      "pack": "28"
     },
-    "Topiramate Tabs 50mg (NEW)|60": {
-     "pence": 371,
-     "label": "1st update",
-     "raw": "Topiramate Tabs 50mg (NEW)",
+    "Acamprosate GR Tabs 333mg|168": {
+     "pence": 4699,
+     "label": "2nd update",
+     "raw": "Acamprosate GR Tabs 333mg",
+     "pack": "168"
+    },
+    "Bicalutamide Tabs 150mg|28": {
+     "pence": 590,
+     "label": "2nd update",
+     "raw": "Bicalutamide Tabs 150mg",
+     "pack": "28"
+    },
+    "Chloramphenicol Eye drops 0.5%|10ml": {
+     "pence": 396,
+     "label": "2nd update",
+     "raw": "Chloramphenicol Eye drops 0.5%",
+     "pack": "10ml"
+    },
+    "Clarithromycin Susp 250mg/5ml|70ml": {
+     "pence": 2601,
+     "label": "2nd update",
+     "raw": "Clarithromycin Susp 250mg/5ml",
+     "pack": "70ml"
+    },
+    "Fesoterodine MR Tabs 8mg|28": {
+     "pence": 968,
+     "label": "2nd update",
+     "raw": "Fesoterodine MR Tabs 8mg",
+     "pack": "28"
+    },
+    "Flucloxacillin Soln 125mg/5ml|100ml": {
+     "pence": 2039,
+     "label": "2nd update",
+     "raw": "Flucloxacillin Soln 125mg/5ml",
+     "pack": "100ml"
+    },
+    "Lansoprazole Orodispersible Tabs 30mg|28": {
+     "pence": 1330,
+     "label": "2nd update",
+     "raw": "Lansoprazole Orodispersible Tabs 30mg",
+     "pack": "28"
+    },
+    "Memantine Tabs 10mg (NEW)|28": {
+     "pence": 145,
+     "label": "2nd update",
+     "raw": "Memantine Tabs 10mg (NEW)",
+     "pack": "28"
+    },
+    "Memantine Tabs 20mg|28": {
+     "pence": 249,
+     "label": "2nd update",
+     "raw": "Memantine Tabs 20mg",
+     "pack": "28"
+    },
+    "Metoclopramide Tabs 10mg (NEW)|28": {
+     "pence": 98,
+     "label": "2nd update",
+     "raw": "Metoclopramide Tabs 10mg (NEW)",
+     "pack": "28"
+    },
+    "Nicorandil Tabs 10mg (NEW)|60": {
+     "pence": 745,
+     "label": "2nd update",
+     "raw": "Nicorandil Tabs 10mg (NEW)",
      "pack": "60"
+    },
+    "Olopatadine Eye drops 1mg/ml|5ml": {
+     "pence": 395,
+     "label": "2nd update",
+     "raw": "Olopatadine Eye drops 1mg/ml",
+     "pack": "5ml"
+    },
+    "Oxybutynin MR Tabs 5mg|28": {
+     "pence": 2999,
+     "label": "2nd update",
+     "raw": "Oxybutynin MR Tabs 5mg",
+     "pack": "28"
+    },
+    "Phenobarbital Tabs 30mg|28": {
+     "pence": 491,
+     "label": "2nd update",
+     "raw": "Phenobarbital Tabs 30mg",
+     "pack": "28"
+    },
+    "Risperidone SF Soln 1mg/ml|100ml": {
+     "pence": 916,
+     "label": "2nd update",
+     "raw": "Risperidone SF Soln 1mg/ml",
+     "pack": "100ml"
+    },
+    "Sildenafil Tabs 25mg|4": {
+     "pence": 124,
+     "label": "2nd update",
+     "raw": "Sildenafil Tabs 25mg",
+     "pack": "4"
+    },
+    "Topiramate Tabs 50mg|60": {
+     "pence": 371,
+     "label": "2nd update",
+     "raw": "Topiramate Tabs 50mg",
+     "pack": "60"
+    },
+    "Travoprost Eye drops 40mcg/ml|2.5ml": {
+     "pence": 395,
+     "label": "2nd update",
+     "raw": "Travoprost Eye drops 40mcg/ml",
+     "pack": "2.5ml"
+    },
+    "Venlafaxine Tabs 37.5mg|56": {
+     "pence": 1033,
+     "label": "2nd update",
+     "raw": "Venlafaxine Tabs 37.5mg",
+     "pack": "56"
     }
    },
    "updates": [
@@ -1939,6 +2029,33 @@
       "Simvastatin Tabs 20mg|28",
       "Sitagliptin Tabs 100mg|28",
       "Topiramate Tabs 50mg (NEW)|60"
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "label": "2nd update",
+     "keys": [
+      "Acamprosate GR Tabs 333mg|168",
+      "Bicalutamide Tabs 150mg|28",
+      "Chloramphenicol Eye drops 0.5%|10ml",
+      "Clarithromycin Susp 250mg/5ml|70ml",
+      "Fesoterodine MR Tabs 8mg|28",
+      "Flucloxacillin Soln 125mg/5ml|100ml",
+      "Flucloxacillin Soln 250mg/5ml|100ml",
+      "Lansoprazole Orodispersible Tabs 30mg|28",
+      "Levetiracetam SF Soln 100mg/ml|300ml",
+      "Memantine Tabs 10mg (NEW)|28",
+      "Memantine Tabs 20mg|28",
+      "Metoclopramide Tabs 10mg (NEW)|28",
+      "Nicorandil Tabs 10mg (NEW)|60",
+      "Olopatadine Eye drops 1mg/ml|5ml",
+      "Oxybutynin MR Tabs 5mg|28",
+      "Phenobarbital Tabs 30mg|28",
+      "Risperidone SF Soln 1mg/ml|100ml",
+      "Sildenafil Tabs 25mg|4",
+      "Topiramate Tabs 50mg|60",
+      "Travoprost Eye drops 40mcg/ml|2.5ml",
+      "Venlafaxine Tabs 37.5mg|56"
      ]
     }
    ]

@@ -65,12 +65,13 @@ def ewni(get, feed_items, page_links):
     st=load('ewni',{'months':{},'processed':[],'warned':[]})
     cands={}
     for t,link,date in feed_items:
-        c=classify(link)
+        c=classify(link); link=link.rstrip('/')
         if c: cands[link]=(c,date)
     for link in page_links:
         c=classify(link)
+        link=link.rstrip('/')  # CPE links the same article with and without a trailing slash
         if c and link not in cands: cands[link]=(c,None)
-    todo=sorted([(c,l,d) for l,(c,d) in cands.items() if l not in st['processed']],key=lambda x:(x[0][0],x[0][1]))
+    todo=sorted([(c,l,d) for l,(c,d) in cands.items() if l not in st['processed'] and l+'/' not in st['processed']],key=lambda x:(x[0][0],x[0][1]))
     for (ym,o),url,date in todo:
         src=get(url); lines=parse_article(src)
         if not lines:
@@ -104,7 +105,11 @@ def prev_keys(st,ym):
     if not p or p.get('incomplete'): return None
     return {(d,pk_) for u in p['updates'] for d,pk_,_ in u['lines']}|{tuple(x) for x in p.get('keys',[])}
 def card_split(d):
-    w=d.split(' '); return w[0], short(' '.join(w[1:]))
+    # the name is everything before the first word with a number in it, e.g. 'Alendronic acid' | '70mg tablets'
+    w=d.split(' ')
+    for i,t in enumerate(w):
+        if i and re.search(r'\d',t): return ' '.join(w[:i]), short(' '.join(w[i:]))
+    return w[0], short(' '.join(w[1:]))
 def az_split(d):
     w=d.split(' ')
     for i,t in enumerate(w):

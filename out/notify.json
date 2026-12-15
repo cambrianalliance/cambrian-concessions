@@ -1,4 +1,25 @@
 {
- "updates": [],
+ "updates": [
+  {
+   "region": "England, Wales & N. Ireland",
+   "title": "December 2nd update (15 Dec)",
+   "lines": 78,
+   "cards": 6,
+   "pdf": "/home/runner/work/cambrian-concessions/cambrian-concessions/out/2026-12/December price concessions - 2nd update (15 Dec).pdf",
+   "png": "/home/runner/work/cambrian-concessions/cambrian-concessions/out/2026-12/ewni-2026-12-2nd-png/card-1.png",
+   "email": "ewni-2026-12-2nd",
+   "az": "https://cambrianalliance.github.io/cambrian-concessions/current.html"
+  },
+  {
+   "region": "England, Wales & N. Ireland",
+   "title": "December 2nd update (15 Dec)",
+   "lines": 78,
+   "cards": 6,
+   "pdf": "/home/runner/work/cambrian-concessions/cambrian-concessions/out/2026-12/December price concessions - 2nd update (15 Dec).pdf",
+   "png": "/home/runner/work/cambrian-concessions/cambrian-concessions/out/2026-12/ewni-2026-12-2nd-png/card-1.png",
+   "email": "ewni-2026-12-2nd",
+   "az": "https://cambrianalliance.github.io/cambrian-concessions/current.html"
+  }
+ ],
  "warnings": []
 }

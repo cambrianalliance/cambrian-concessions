@@ -1,15 +1,4 @@
 {
- "updates": [
-  {
-   "region": "Scotland",
-   "title": "December adjusted prices, 3rd update (17 Dec)",
-   "lines": 13,
-   "cards": 2,
-   "pdf": "/home/runner/work/cambrian-concessions/cambrian-concessions/out/2026-12/December adjusted prices - Scotland - 3rd update (17 Dec).pdf",
-   "png": "/home/runner/work/cambrian-concessions/cambrian-concessions/out/2026-12/scot-2026-12-17-png/card-1.png",
-   "email": "scot-2026-12-17",
-   "az": "https://cambrianalliance.github.io/cambrian-concessions/scotland.html"
-  }
- ],
+ "updates": [],
  "warnings": []
 }

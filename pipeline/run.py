@@ -242,8 +242,10 @@ def scotland(get):
     if changed:
         n=len(mon['updates'])+1; label=f'{ordn(n)} update'
         rows=[]; prev=SP.prev_keys(st,ym)
+        # 'was': a line already published this month whose adjusted price has gone up shows its earlier price
+        wasp={k:mon['published'][k]['pence'] for k in changed if k in mon['published'] and adj[k]['pence']>mon['published'][k]['pence']}
         for k in changed:
-            nm,f=SP.parse(adj[k]['raw']); rows.append({'name':nm,'form':f,'pack':adj[k]['pack'],'price':f"£{adj[k]['pence']/100:,.2f}",'was':'','new':SP.is_new_line(adj[k]['raw'],adj[k]['pack'],prev)})
+            nm,f=SP.parse(adj[k]['raw']); rows.append({'name':nm,'form':f,'pack':adj[k]['pack'],'price':f"£{adj[k]['pence']/100:,.2f}",'was':f"£{wasp[k]/100:,.2f}" if k in wasp else '','new':SP.is_new_line(adj[k]['raw'],adj[k]['pack'],prev)})
         gs=group(rows); title=f'{M(m)} adjusted prices'; sub=f'Scotland · {label} · {d.day} {M(m)}'
         slug=f'scot-{ym}-{d.day:02d}'
         pdf=f'{ROOT}/out/{ym}/{M(m)} adjusted prices - Scotland - {label} ({d.day} {Mon(m)}).pdf'
@@ -253,7 +255,9 @@ def scotland(get):
         intro=f'The {label} for {M(m)} adjusted prices for lines in Scotland has been reported and is now available to view below or in our rolling monthly {art}, where you will see a full, searchable monthly A–Z list.'
         outbox(slug,'scot',f'❗Adjusted Prices - {ordn(n)} {Mon(m)} update - Scotland',f'{len(rows)} lines',EB.shell(blk,intro))
         NOTIFY.append({'region':'Scotland','title':f'{M(m)} adjusted prices, {label} ({d.day} {Mon(m)})','lines':len(rows),'cards':cn,'pdf':pdf,'png':f'{ROOT}/out/{ym}/{slug}-png/card-1.png','email':slug,'az':PAGES+'scotland.html'})
-        for k in changed: mon['published'][k]={'pence':adj[k]['pence'],'label':label,'raw':adj[k]['raw'],'pack':adj[k]['pack']}
+        for k in changed:
+            mon['published'][k]={'pence':adj[k]['pence'],'label':label,'raw':adj[k]['raw'],'pack':adj[k]['pack']}
+            if k in wasp: mon['published'][k]['was']=wasp[k]
         mon['updates'].append({'date':d.isoformat(),'label':label,'keys':changed})
     for k in removed: mon['published'].pop(k,None)
     if changed or removed or not os.path.exists(f'{ROOT}/scotland.html'): build_scot_az(st)
@@ -266,7 +270,7 @@ def build_scot_az(st):
         rows=[]; prev=SP.prev_keys(st,ym) if ym==yms[-1] else set()   # NEW badges on the current month only; past months stay as published
         for k,v in mon['published'].items():
             nm,f=SP.parse(v['raw'])
-            rows.append({'name':nm,'form':f,'pack':v['pack'],'price':f"£{v['pence']/100:,.2f}",'was':'','added':v['label'],'ro':False,'new':bool(prev) and SP.is_new_line(v['raw'],v['pack'],prev)})
+            rows.append({'name':nm,'form':f,'pack':v['pack'],'price':f"£{v['pence']/100:,.2f}",'was':f"£{v['was']/100:,.2f}" if v.get('was') else '','added':v['label'],'ro':False,'new':bool(prev) and SP.is_new_line(v['raw'],v['pack'],prev)})
         gs=group(rows)
         ups=mon['updates']; order=[u['label'] for u in reversed(ups)]
         heads={u['label']:(f"{u['label']} · {datetime.date.fromisoformat(u['date']).day} {Mon(datetime.date.fromisoformat(u['date']).month)}" if u.get('date') else u['label']) for u in ups}

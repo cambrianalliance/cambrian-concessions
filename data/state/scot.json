@@ -1882,13 +1882,15 @@
      "pence": 149,
      "label": "3rd update",
      "raw": "Simvastatin Tabs 20mg",
-     "pack": "28"
+     "pack": "28",
+     "was": 125
     },
     "Sitagliptin Tabs 100mg|28": {
      "pence": 212,
      "label": "3rd update",
      "raw": "Sitagliptin Tabs 100mg",
-     "pack": "28"
+     "pack": "28",
+     "was": 210
     },
     "Acamprosate GR Tabs 333mg|168": {
      "pence": 4699,
@@ -1960,7 +1962,8 @@
      "pence": 460,
      "label": "3rd update",
      "raw": "Olopatadine Eye drops 1mg/ml",
-     "pack": "5ml"
+     "pack": "5ml",
+     "was": 395
     },
     "Oxybutynin MR Tabs 5mg|28": {
      "pence": 2999,

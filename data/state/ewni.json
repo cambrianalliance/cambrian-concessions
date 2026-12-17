@@ -3516,6 +3516,108 @@
        "£11.94"
       ]
      ]
+    },
+    {
+     "ord": 3,
+     "url": "https://cpe.org.uk/our-news/december-2026-price-concessions-3rd-update",
+     "date": "2026-12-17",
+     "lines": [
+      [
+       "Aciclovir 200mg dispersible tablets",
+       "25",
+       "£1.31"
+      ],
+      [
+       "Aciclovir 400mg dispersible tablets",
+       "56",
+       "£4.17"
+      ],
+      [
+       "Amoxicillin 250mg capsules",
+       "15",
+       "£1.19"
+      ],
+      [
+       "Amoxicillin 250mg capsules",
+       "21",
+       "£1.66"
+      ],
+      [
+       "Bendroflumethiazide 2.5mg tablets",
+       "28",
+       "£1.08"
+      ],
+      [
+       "Budesonide 1mg/2ml nebuliser liquid unit dose vials",
+       "20",
+       "£16.45"
+      ],
+      [
+       "Budesonide 500micrograms/2ml nebuliser liquid unit dose vials",
+       "20",
+       "£15.56"
+      ],
+      [
+       "Co-amilofruse 2.5mg/20mg tablets",
+       "28",
+       "£4.09"
+      ],
+      [
+       "Codeine 30mg tablets",
+       "28",
+       "£1.37"
+      ],
+      [
+       "Codeine 30mg tablets",
+       "100",
+       "£4.89"
+      ],
+      [
+       "Glimepiride 2mg tablets",
+       "30",
+       "£1.99"
+      ],
+      [
+       "Hydroxychloroquine 200mg tablets",
+       "60",
+       "£6.20"
+      ],
+      [
+       "Ketoprofen 2.5% gel",
+       "50",
+       "£6.80"
+      ],
+      [
+       "Lactulose 3.1-3.7g/5ml oral solution",
+       "500",
+       "£3.99"
+      ],
+      [
+       "Lercanidipine 10mg tablets",
+       "28",
+       "£1.64"
+      ],
+      [
+       "Propylthiouracil 50mg tablets",
+       "56",
+       "£16.00"
+      ],
+      [
+       "Risperidone 1mg/ml oral solution sugar free",
+       "100",
+       "£5.39"
+      ],
+      [
+       "Tamsulosin 400microgram modified-release capsules",
+       "30",
+       "£1.37"
+      ],
+      [
+       "Zolmitriptan 2.5mg orodispersible tablets sugar free",
+       "6",
+       "£7.36"
+      ]
+     ]
     }
    ],
    "notes": [
@@ -4951,7 +5053,8 @@
   "https://cpe.org.uk/our-news/rolled-over-price-concessions-for-december-2026/",
   "https://cpe.org.uk/our-news/december-2026-price-concessions-1st-update/",
   "https://cpe.org.uk/our-news/december-2026-price-concessions-2nd-update/",
-  "https://cpe.org.uk/our-news/december-2026-price-concessions-2nd-update"
+  "https://cpe.org.uk/our-news/december-2026-price-concessions-2nd-update",
+  "https://cpe.org.uk/our-news/december-2026-price-concessions-3rd-update"
  ],
  "warned": [],
  "notices": [

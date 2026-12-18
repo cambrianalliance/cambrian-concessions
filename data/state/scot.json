@@ -2066,6 +2066,36 @@
      "label": "3rd update",
      "raw": "Venlafaxine MR Tabs 150mg (NEW)",
      "pack": "30"
+    },
+    "Bendroflumethiazide Tabs 2.5mg|28": {
+     "pence": 108,
+     "label": "4th update",
+     "raw": "Bendroflumethiazide Tabs 2.5mg (NEW)",
+     "pack": "28"
+    },
+    "Hydroxychloroquine Tabs 200mg|60": {
+     "pence": 620,
+     "label": "4th update",
+     "raw": "Hydroxychloroquine Tabs 200mg",
+     "pack": "60"
+    },
+    "Lercanidipine Tabs 10mg|28": {
+     "pence": 164,
+     "label": "4th update",
+     "raw": "Lercanidipine Tabs 10mg",
+     "pack": "28"
+    },
+    "Propylthiouracil Tabs 50mg|56": {
+     "pence": 1600,
+     "label": "4th update",
+     "raw": "Propylthiouracil Tabs 50mg",
+     "pack": "56"
+    },
+    "Zolmitriptan Orodispersible Tabs 2.5mg|6": {
+     "pence": 736,
+     "label": "4th update",
+     "raw": "Zolmitriptan Orodispersible Tabs 2.5mg",
+     "pack": "6"
     }
    },
    "updates": [
@@ -2134,6 +2164,17 @@
       "Sitagliptin Tabs 100mg|28",
       "Sotalol Tabs 80mg|28",
       "Venlafaxine MR Tabs 150mg|30"
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "label": "4th update",
+     "keys": [
+      "Bendroflumethiazide Tabs 2.5mg|28",
+      "Hydroxychloroquine Tabs 200mg|60",
+      "Lercanidipine Tabs 10mg|28",
+      "Propylthiouracil Tabs 50mg|56",
+      "Zolmitriptan Orodispersible Tabs 2.5mg|6"
      ]
     }
    ],
@@ -2400,5 +2441,7 @@
    ]
   }
  },
- "warned": []
+ "warned": [
+  "nomatch:Ketoprofen Gel 2.50% (NEW)|50g"
+ ]
 }

@@ -188,7 +188,9 @@ def parse_p7(src):
 def toks(t):
     t=t.lower().replace('hydrochorothiazide','hydrochlorothiazide').replace('gastro-resistant','gr').replace('modified-release','mr').replace('sugar free','sf').replace('microgram','mcg').replace('125mg5ml','125mg/5ml')
     return set(re.sub(r'[^a-z0-9./%]+',' ',t).split())
-def nums(t): return set(re.findall(r'\d+(?:\.\d+)?',t.replace(',','')))
+def nums(t):
+    # '2.50' and '2.5' are the same strength (CPS sometimes writes trailing zeros)
+    return {x.rstrip('0').rstrip('.') if '.' in x else x for x in re.findall(r'\d+(?:\.\d+)?',t.replace(',',''))}
 FORMWORDS=['tablets','capsules','oral solution','oral suspension','cream','gel','eye drops','eye ointment','ampoules','pessary','spray','dispersible','orodispersible','buccal','effervescent','gastro-resistant','modified-release']
 def match_p7(line,p7):
     n,f=SP.parse(line['raw']); n=n.lower().replace('hydrochorothiazide','hydrochlorothiazide')

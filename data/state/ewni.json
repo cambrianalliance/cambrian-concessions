@@ -3618,6 +3618,243 @@
        "£7.36"
       ]
      ]
+    },
+    {
+     "ord": 4,
+     "url": "https://cpe.org.uk/our-news/december-2026-price-concessions-4th-update",
+     "date": "2026-12-18",
+     "lines": [
+      [
+       "Amoxicillin 250mg/5ml oral suspension",
+       "100",
+       "£8.81"
+      ],
+      [
+       "Amoxicillin 250mg/5ml oral suspension sugar free",
+       "100",
+       "£2.70"
+      ],
+      [
+       "Apixaban 5mg tablets",
+       "56",
+       "£3.85"
+      ],
+      [
+       "Atorvastatin 30mg tablets",
+       "28",
+       "£6.17"
+      ],
+      [
+       "Candesartan 4mg tablets",
+       "7",
+       "£1.29"
+      ],
+      [
+       "Cefalexin 250mg capsules",
+       "28",
+       "£2.69"
+      ],
+      [
+       "Cefalexin 250mg tablets",
+       "28",
+       "£4.85"
+      ],
+      [
+       "Clarithromycin 125mg/5ml oral suspension",
+       "70",
+       "£15.72"
+      ],
+      [
+       "Cyclizine 50mg tablets",
+       "100",
+       "£3.25"
+      ],
+      [
+       "Dabigatran etexilate 150mg capsules",
+       "60",
+       "£9.53"
+      ],
+      [
+       "Dapagliflozin 10mg tablets",
+       "28",
+       "£2.87"
+      ],
+      [
+       "Estriol 0.01% vaginal cream with applicator",
+       "1",
+       "£47.40"
+      ],
+      [
+       "Famotidine 40mg tablets",
+       "28",
+       "£2.62"
+      ],
+      [
+       "Fluoxetine 20mg capsules",
+       "30",
+       "£1.64"
+      ],
+      [
+       "Fluoxetine 40mg capsules",
+       "30",
+       "£5.97"
+      ],
+      [
+       "Lacidipine 2mg tablets",
+       "28",
+       "£4.35"
+      ],
+      [
+       "Lacidipine 4mg tablets",
+       "28",
+       "£4.58"
+      ],
+      [
+       "Lacosamide 100mg tablets",
+       "56",
+       "£4.00"
+      ],
+      [
+       "Lacosamide 200mg tablets",
+       "56",
+       "£6.12"
+      ],
+      [
+       "Lamotrigine 100mg tablets",
+       "56",
+       "£4.56"
+      ],
+      [
+       "Levetiracetam 500mg tablets",
+       "60",
+       "£7.40"
+      ],
+      [
+       "Levetiracetam 750mg tablets",
+       "60",
+       "£9.33"
+      ],
+      [
+       "Levothyroxine sodium 75microgram tablets",
+       "28",
+       "£2.05"
+      ],
+      [
+       "Midazolam 10mg/2ml solution for injection ampoules",
+       "10",
+       "£5.95"
+      ],
+      [
+       "Naproxen 250mg tablets",
+       "28",
+       "£1.18"
+      ],
+      [
+       "Naproxen 500mg tablets",
+       "28",
+       "£1.51"
+      ],
+      [
+       "Naratriptan 2.5mg tablets",
+       "6",
+       "£3.70"
+      ],
+      [
+       "Naratriptan 2.5mg tablets",
+       "12",
+       "£7.40"
+      ],
+      [
+       "Perindopril erbumine 8mg tablets",
+       "30",
+       "£4.39"
+      ],
+      [
+       "Phenoxymethylpenicillin 125mg/5ml oral solution",
+       "100",
+       "£3.07"
+      ],
+      [
+       "Phenoxymethylpenicillin 125mg/5ml oral solution sugar free",
+       "100",
+       "£4.67"
+      ],
+      [
+       "Phenoxymethylpenicillin 250mg tablets",
+       "28",
+       "£1.63"
+      ],
+      [
+       "Phenoxymethylpenicillin 250mg/5ml oral solution sugar free",
+       "100",
+       "£4.08"
+      ],
+      [
+       "Prochlorperazine 3mg buccal tablets",
+       "50",
+       "£18.03"
+      ],
+      [
+       "Promethazine hydrochloride 10mg tablets",
+       "56",
+       "£10.90"
+      ],
+      [
+       "Promethazine hydrochloride 25mg tablets",
+       "56",
+       "£13.19"
+      ],
+      [
+       "Propranolol 10mg tablets",
+       "28",
+       "£1.44"
+      ],
+      [
+       "Propranolol 40mg tablets",
+       "28",
+       "£3.71"
+      ],
+      [
+       "Ramipril 1.25mg capsules",
+       "28",
+       "£3.99"
+      ],
+      [
+       "Ramipril 10mg tablets",
+       "28",
+       "£6.14"
+      ],
+      [
+       "Ramipril 5mg tablets",
+       "28",
+       "£3.01"
+      ],
+      [
+       "Ranolazine 750mg modified-release tablets",
+       "60",
+       "£9.98"
+      ],
+      [
+       "Sildenafil 50mg tablets",
+       "4",
+       "£1.95"
+      ],
+      [
+       "Topiramate 25mg tablets",
+       "60",
+       "£2.99"
+      ],
+      [
+       "Topiramate 50mg tablets",
+       "60",
+       "£5.05"
+      ],
+      [
+       "Venlafaxine 150mg modified-release capsules",
+       "28",
+       "£3.88"
+      ]
+     ]
     }
    ],
    "notes": [
@@ -5054,7 +5291,8 @@
   "https://cpe.org.uk/our-news/december-2026-price-concessions-1st-update/",
   "https://cpe.org.uk/our-news/december-2026-price-concessions-2nd-update/",
   "https://cpe.org.uk/our-news/december-2026-price-concessions-2nd-update",
-  "https://cpe.org.uk/our-news/december-2026-price-concessions-3rd-update"
+  "https://cpe.org.uk/our-news/december-2026-price-concessions-3rd-update",
+  "https://cpe.org.uk/our-news/december-2026-price-concessions-4th-update"
  ],
  "warned": [],
  "notices": [

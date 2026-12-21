@@ -1825,10 +1825,11 @@
      "pack": "100ml"
     },
     "Lacidipine Tabs 2mg|28": {
-     "pence": 318,
-     "label": "1st update",
+     "pence": 435,
+     "label": "5th update",
      "raw": "Lacidipine Tabs 2mg",
-     "pack": "28"
+     "pack": "28",
+     "was": 318
     },
     "Levetiracetam SF Soln 100mg/ml|300ml": {
      "pence": 1995,
@@ -1990,10 +1991,11 @@
      "pack": "4"
     },
     "Topiramate Tabs 50mg|60": {
-     "pence": 371,
-     "label": "1st update",
+     "pence": 505,
+     "label": "5th update",
      "raw": "Topiramate Tabs 50mg",
-     "pack": "60"
+     "pack": "60",
+     "was": 371
     },
     "Travoprost Eye drops 40mcg/ml|2.5ml": {
      "pence": 395,
@@ -2102,6 +2104,48 @@
      "label": "4th update",
      "raw": "Zolmitriptan Orodispersible Tabs 2.5mg",
      "pack": "6"
+    },
+    "Amoxicillin Susp 250mg/5ml|100ml": {
+     "pence": 881,
+     "label": "5th update",
+     "raw": "Amoxicillin Susp 250mg/5ml",
+     "pack": "100ml"
+    },
+    "Clarithromycin Susp 125mg5ml|70ml": {
+     "pence": 1572,
+     "label": "5th update",
+     "raw": "Clarithromycin Susp 125mg5ml",
+     "pack": "70ml"
+    },
+    "Fluoxetine Caps 40mg|30": {
+     "pence": 597,
+     "label": "5th update",
+     "raw": "Fluoxetine Caps 40mg",
+     "pack": "30"
+    },
+    "Naproxen Tabs 250mg|28": {
+     "pence": 118,
+     "label": "5th update",
+     "raw": "Naproxen Tabs 250mg (NEW)",
+     "pack": "28"
+    },
+    "Propranolol Tabs 10mg|28": {
+     "pence": 144,
+     "label": "5th update",
+     "raw": "Propranolol Tabs 10mg",
+     "pack": "28"
+    },
+    "Propranolol Tabs 40mg|28": {
+     "pence": 371,
+     "label": "5th update",
+     "raw": "Propranolol Tabs 40mg",
+     "pack": "28"
+    },
+    "Sildenafil Tabs 50mg|4": {
+     "pence": 195,
+     "label": "5th update",
+     "raw": "Sildenafil Tabs 50mg",
+     "pack": "4"
     }
    },
    "updates": [
@@ -2182,6 +2226,21 @@
       "Lercanidipine Tabs 10mg|28",
       "Propylthiouracil Tabs 50mg|56",
       "Zolmitriptan Orodispersible Tabs 2.5mg|6"
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "label": "5th update",
+     "keys": [
+      "Amoxicillin Susp 250mg/5ml|100ml",
+      "Clarithromycin Susp 125mg5ml|70ml",
+      "Fluoxetine Caps 40mg|30",
+      "Lacidipine Tabs 2mg|28",
+      "Naproxen Tabs 250mg|28",
+      "Propranolol Tabs 10mg|28",
+      "Propranolol Tabs 40mg|28",
+      "Sildenafil Tabs 50mg|4",
+      "Topiramate Tabs 50mg|60"
      ]
     }
    ],

@@ -3855,6 +3855,223 @@
        "£3.88"
       ]
      ]
+    },
+    {
+     "ord": 5,
+     "url": "https://cpe.org.uk/our-news/december-2026-price-concessions-5th-update-and-improved-prices",
+     "date": "2026-12-22",
+     "lines": [
+      [
+       "Amoxicillin 250mg/5ml oral suspension sugar free",
+       "100",
+       "£3.32"
+      ],
+      [
+       "Ascorbic acid 500mg tablets",
+       "28",
+       "£69.78"
+      ],
+      [
+       "Azelastine 0.05% eye drops",
+       "8",
+       "£7.75"
+      ],
+      [
+       "Baclofen 5mg/5ml oral solution sugar free",
+       "300",
+       "£10.22"
+      ],
+      [
+       "Bendroflumethiazide 5mg tablets",
+       "28",
+       "£1.29"
+      ],
+      [
+       "Carbamazepine 100mg tablets",
+       "84",
+       "£2.77"
+      ],
+      [
+       "Carbamazepine 200mg tablets",
+       "84",
+       "£5.24"
+      ],
+      [
+       "Cefalexin 250mg capsules",
+       "28",
+       "£3.18"
+      ],
+      [
+       "Chlordiazepoxide 10mg capsules",
+       "100",
+       "£106.00"
+      ],
+      [
+       "Clotrimazole 500mg pessary and Clotrimazole 2% cream",
+       "1",
+       "£9.80"
+      ],
+      [
+       "Dapagliflozin 10mg tablets",
+       "28",
+       "£2.99"
+      ],
+      [
+       "Diclofenac 100mg suppositories",
+       "10",
+       "£3.64"
+      ],
+      [
+       "Digoxin 250microgram tablets",
+       "28",
+       "£2.20"
+      ],
+      [
+       "Doxycycline 100mg capsules",
+       "8",
+       "£0.99"
+      ],
+      [
+       "Fludrocortisone 50microgram tablets",
+       "30",
+       "£14.02"
+      ],
+      [
+       "Fluoxetine 20mg/5ml oral solution sugar free",
+       "70",
+       "£24.28"
+      ],
+      [
+       "Fluoxetine 40mg capsules",
+       "30",
+       "£6.41"
+      ],
+      [
+       "Glimepiride 3mg tablets",
+       "30",
+       "£3.05"
+      ],
+      [
+       "Glimepiride 4mg tablets",
+       "30",
+       "£2.89"
+      ],
+      [
+       "Ketoconazole 2% shampoo",
+       "120",
+       "£7.38"
+      ],
+      [
+       "Lacosamide 200mg tablets",
+       "56",
+       "£6.75"
+      ],
+      [
+       "Lercanidipine 20mg tablets",
+       "28",
+       "£2.35"
+      ],
+      [
+       "Lisinopril 10mg / Hydrochlorothiazide 12.5mg tablets",
+       "28",
+       "£9.75"
+      ],
+      [
+       "Lisinopril 20mg / Hydrochlorothiazide 12.5mg tablets",
+       "28",
+       "£13.32"
+      ],
+      [
+       "Loprazolam 1mg tablets",
+       "28",
+       "£18.27"
+      ],
+      [
+       "Memantine 10mg/ml oral solution sugar free",
+       "50",
+       "£8.64"
+      ],
+      [
+       "Midazolam 10mg/2ml solution for injection ampoules",
+       "10",
+       "£6.10"
+      ],
+      [
+       "Midodrine 2.5mg tablets",
+       "100",
+       "£9.47"
+      ],
+      [
+       "Mometasone 50micrograms/dose nasal spray",
+       "140",
+       "£2.52"
+      ],
+      [
+       "Phenobarbital 15mg tablets",
+       "28",
+       "£7.37"
+      ],
+      [
+       "Phenoxymethylpenicillin 125mg/5ml oral solution sugar free",
+       "100",
+       "£4.99"
+      ],
+      [
+       "Prasugrel 10mg tablets",
+       "28",
+       "£4.79"
+      ],
+      [
+       "Prasugrel 5mg tablets",
+       "28",
+       "£28.08"
+      ],
+      [
+       "Propranolol 50mg/5ml oral solution sugar free",
+       "150",
+       "£25.26"
+      ],
+      [
+       "Rabeprazole 10mg gastro-resistant tablets",
+       "28",
+       "£3.34"
+      ],
+      [
+       "Risperidone 500microgram orodispersible tablets sugar free",
+       "28",
+       "£20.99"
+      ],
+      [
+       "Sumatriptan 50mg tablets",
+       "6",
+       "£4.50"
+      ],
+      [
+       "Tamsulosin 400microgram / Dutasteride 500microgram capsules",
+       "30",
+       "£5.20"
+      ],
+      [
+       "Topiramate 100mg tablets",
+       "60",
+       "£7.90"
+      ],
+      [
+       "Topiramate 200mg tablets",
+       "60",
+       "£8.82"
+      ],
+      [
+       "Topiramate 50mg tablets",
+       "60",
+       "£6.63"
+      ],
+      [
+       "Ursodeoxycholic acid 300mg tablets",
+       "60",
+       "£148.59"
+      ]
+     ]
     }
    ],
    "notes": [
@@ -5292,7 +5509,8 @@
   "https://cpe.org.uk/our-news/december-2026-price-concessions-2nd-update/",
   "https://cpe.org.uk/our-news/december-2026-price-concessions-2nd-update",
   "https://cpe.org.uk/our-news/december-2026-price-concessions-3rd-update",
-  "https://cpe.org.uk/our-news/december-2026-price-concessions-4th-update"
+  "https://cpe.org.uk/our-news/december-2026-price-concessions-4th-update",
+  "https://cpe.org.uk/our-news/december-2026-price-concessions-5th-update-and-improved-prices"
  ],
  "warned": [],
  "notices": [

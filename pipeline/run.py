@@ -104,13 +104,22 @@ def prev_keys(st,ym):
     p=st['months'].get(prev_ym(ym))
     if not p or p.get('incomplete'): return None
     return {(d,pk_) for u in p['updates'] for d,pk_,_ in u['lines']}|{tuple(x) for x in p.get('keys',[])}
+COMBO=re.compile(r'^(\D+?) (\S*\d\S*) / (\D+?) (\S*\d\S*) (.+)$')
+def combo(d):
+    # 'Lisinopril 10mg / Hydrochlorothiazide 12.5mg tablets' -> 'Lisinopril / Hydrochlorothiazide' | '10mg / 12.5mg tablets'
+    m=COMBO.match(d)
+    return (f'{m[1]} / {m[3]}', short(f'{m[2]} / {m[4]} {m[5]}')) if m else None
 def card_split(d):
     # the name is everything before the first word with a number in it, e.g. 'Alendronic acid' | '70mg tablets'
+    c=combo(d)
+    if c: return c
     w=d.split(' ')
     for i,t in enumerate(w):
         if i and re.search(r'\d',t): return ' '.join(w[:i]), short(' '.join(w[i:]))
     return w[0], short(' '.join(w[1:]))
 def az_split(d):
+    c=combo(d)
+    if c: return c
     w=d.split(' ')
     for i,t in enumerate(w):
         if re.search(r'\d',t): return ' '.join(w[:i]), short(' '.join(w[i:]))

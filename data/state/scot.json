@@ -1807,10 +1807,11 @@
      "pack": "21"
     },
     "Chlordiazepoxide Caps 10mg|100": {
-     "pence": 9949,
-     "label": "1st update",
+     "pence": 10600,
+     "label": "6th update",
      "raw": "Chlordiazepoxide Caps 10mg",
-     "pack": "100"
+     "pack": "100",
+     "was": 9949
     },
     "Flucloxacillin SF Soln 250mg/5ml|100ml": {
      "pence": 2271,
@@ -1844,10 +1845,11 @@
      "pack": "60"
     },
     "Midodrine Tabs 2.5mg|100": {
-     "pence": 870,
-     "label": "1st update",
+     "pence": 947,
+     "label": "6th update",
      "raw": "Midodrine Tabs 2.5mg",
-     "pack": "100"
+     "pack": "100",
+     "was": 870
     },
     "Nortriptyline Tabs 50mg|30": {
      "pence": 7350,
@@ -1991,11 +1993,11 @@
      "pack": "4"
     },
     "Topiramate Tabs 50mg|60": {
-     "pence": 505,
-     "label": "5th update",
+     "pence": 663,
+     "label": "6th update",
      "raw": "Topiramate Tabs 50mg",
      "pack": "60",
-     "was": 371
+     "was": 505
     },
     "Travoprost Eye drops 40mcg/ml|2.5ml": {
      "pence": 395,
@@ -2118,10 +2120,11 @@
      "pack": "70ml"
     },
     "Fluoxetine Caps 40mg|30": {
-     "pence": 597,
-     "label": "5th update",
+     "pence": 641,
+     "label": "6th update",
      "raw": "Fluoxetine Caps 40mg",
-     "pack": "30"
+     "pack": "30",
+     "was": 597
     },
     "Naproxen Tabs 250mg|28": {
      "pence": 118,
@@ -2146,6 +2149,66 @@
      "label": "5th update",
      "raw": "Sildenafil Tabs 50mg",
      "pack": "4"
+    },
+    "Baclofen SF Soln 5mg/5ml|300ml": {
+     "pence": 1022,
+     "label": "6th update",
+     "raw": "Baclofen SF Soln 5mg/5ml (NEW)",
+     "pack": "300ml"
+    },
+    "Bendroflumethiazide Tabs 5mg|28": {
+     "pence": 129,
+     "label": "6th update",
+     "raw": "Bendroflumethiazide Tabs 5mg (NEW)",
+     "pack": "28"
+    },
+    "Fluoxetine Soln 20mg/5ml|70ml": {
+     "pence": 2428,
+     "label": "6th update",
+     "raw": "Fluoxetine Soln 20mg/5ml",
+     "pack": "70ml"
+    },
+    "Glimepiride Tabs 4mg|30": {
+     "pence": 289,
+     "label": "6th update",
+     "raw": "Glimepiride Tabs 4mg (NEW)",
+     "pack": "30"
+    },
+    "Lacosamide Tabs 200mg|56": {
+     "pence": 675,
+     "label": "6th update",
+     "raw": "Lacosamide Tabs 200mg (NEW)",
+     "pack": "56"
+    },
+    "Lisinopril/Hydrochorothiazide Tabs 20mg/12.5mg|28": {
+     "pence": 1332,
+     "label": "6th update",
+     "raw": "Lisinopril/Hydrochorothiazide Tabs 20mg/12.5mg",
+     "pack": "28"
+    },
+    "Prasugrel Tabs 10mg|28": {
+     "pence": 479,
+     "label": "6th update",
+     "raw": "Prasugrel Tabs 10mg (NEW)",
+     "pack": "28"
+    },
+    "Prasugrel Tabs 5mg|28": {
+     "pence": 2808,
+     "label": "6th update",
+     "raw": "Prasugrel Tabs 5mg",
+     "pack": "28"
+    },
+    "Rabeprazole GR Tabs 10mg|28": {
+     "pence": 334,
+     "label": "6th update",
+     "raw": "Rabeprazole GR Tabs 10mg",
+     "pack": "28"
+    },
+    "Topiramate Tabs 100mg|60": {
+     "pence": 790,
+     "label": "6th update",
+     "raw": "Topiramate Tabs 100mg (NEW)",
+     "pack": "60"
     }
    },
    "updates": [
@@ -2240,6 +2303,26 @@
       "Propranolol Tabs 10mg|28",
       "Propranolol Tabs 40mg|28",
       "Sildenafil Tabs 50mg|4",
+      "Topiramate Tabs 50mg|60"
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "label": "6th update",
+     "keys": [
+      "Baclofen SF Soln 5mg/5ml|300ml",
+      "Bendroflumethiazide Tabs 5mg|28",
+      "Chlordiazepoxide Caps 10mg|100",
+      "Fluoxetine Caps 40mg|30",
+      "Fluoxetine Soln 20mg/5ml|70ml",
+      "Glimepiride Tabs 4mg|30",
+      "Lacosamide Tabs 200mg|56",
+      "Lisinopril/Hydrochorothiazide Tabs 20mg/12.5mg|28",
+      "Midodrine Tabs 2.5mg|100",
+      "Prasugrel Tabs 10mg|28",
+      "Prasugrel Tabs 5mg|28",
+      "Rabeprazole GR Tabs 10mg|28",
+      "Topiramate Tabs 100mg|60",
       "Topiramate Tabs 50mg|60"
      ]
     }

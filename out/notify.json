@@ -1,25 +1,4 @@
 {
- "updates": [
-  {
-   "region": "England, Wales & N. Ireland",
-   "title": "December 6th update (24 Dec)",
-   "lines": 2,
-   "cards": 1,
-   "pdf": "/home/runner/work/cambrian-concessions/cambrian-concessions/out/2026-12/December price concessions - 6th update (24 Dec).pdf",
-   "png": "/home/runner/work/cambrian-concessions/cambrian-concessions/out/2026-12/ewni-2026-12-6th-png/card-1.png",
-   "email": "ewni-2026-12-6th",
-   "az": "https://cambrianalliance.github.io/cambrian-concessions/current.html"
-  },
-  {
-   "region": "Scotland",
-   "title": "December adjusted prices, 6th update (29 Dec)",
-   "lines": 14,
-   "cards": 2,
-   "pdf": "/home/runner/work/cambrian-concessions/cambrian-concessions/out/2026-12/December adjusted prices - Scotland - 6th update (29 Dec).pdf",
-   "png": "/home/runner/work/cambrian-concessions/cambrian-concessions/out/2026-12/scot-2026-12-29-png/card-1.png",
-   "email": "scot-2026-12-29",
-   "az": "https://cambrianalliance.github.io/cambrian-concessions/scotland.html"
-  }
- ],
+ "updates": [],
  "warnings": []
 }

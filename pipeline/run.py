@@ -44,6 +44,10 @@ def group(rows):
 # ---------------- England, Wales & NI ----------------
 ORD={'rolled':0,'1st':1,'2nd':2,'3rd':3,'4th':4,'5th':5,'6th':6,'7th':7,'final':9}
 LABEL={0:'Rolled over',1:'1st update',2:'2nd update',3:'3rd update',4:'4th update',5:'5th update',6:'6th update',7:'7th update',9:'Final update'}
+def show_name(nm):
+    # How a Scottish medicine name is shown: fix CPS's misspelling, and space out combinations so they wrap at the slash
+    nm=re.sub(r'(?i)hydrochorothiazide','Hydrochlorothiazide',nm)
+    return re.sub(r'\s*/\s*',' / ',nm)
 def classify(url,title=''):
     m=re.search(r'/our-news/rolled-over-price-concessions-for-([a-z]+)-(\d{4})',url)
     if m and m.group(1) in MONTHS: return f'{m.group(2)}-{MONTHS.index(m.group(1))+1:02d}',0
@@ -269,7 +273,7 @@ def scotland(get):
         # 'was': a line already published this month whose adjusted price has gone up shows its earlier price
         wasp={k:mon['published'][k]['pence'] for k in changed if k in mon['published'] and adj[k]['pence']>mon['published'][k]['pence']}
         for k in changed:
-            nm,f=SP.parse(adj[k]['raw']); rows.append({'name':nm,'form':f,'pack':adj[k]['pack'],'price':f"£{adj[k]['pence']/100:,.2f}",'was':f"£{wasp[k]/100:,.2f}" if k in wasp else '','new':SP.is_new_line(adj[k]['raw'],adj[k]['pack'],prev)})
+            nm,f=SP.parse(adj[k]['raw']); rows.append({'name':show_name(nm),'form':f,'pack':adj[k]['pack'],'price':f"£{adj[k]['pence']/100:,.2f}",'was':f"£{wasp[k]/100:,.2f}" if k in wasp else '','new':SP.is_new_line(adj[k]['raw'],adj[k]['pack'],prev)})
         gs=group(rows); title=f'{M(m)} adjusted prices'; sub=f'Scotland · {label} · {d.day} {M(m)}'
         slug=f'scot-{ym}-{d.day:02d}'
         pdf=f'{ROOT}/out/{ym}/{M(m)} adjusted prices - Scotland - {label} ({d.day} {Mon(m)}).pdf'
@@ -293,7 +297,7 @@ def build_scot_az(st):
         tabs=[(f'{M(int(t[5:]))} {t[:4]}','scotland.html' if t==yms[-1] else f'scotland-{t}.html',t==ym) for t in yms[::-1]]
         rows=[]; prev=SP.prev_keys(st,ym) if ym==yms[-1] else set()   # NEW badges on the current month only; past months stay as published
         for k,v in mon['published'].items():
-            nm,f=SP.parse(v['raw'])
+            nm,f=SP.parse(v['raw']); nm=show_name(nm)
             rows.append({'name':nm,'form':f,'pack':v['pack'],'price':f"£{v['pence']/100:,.2f}",'was':f"£{v['was']/100:,.2f}" if v.get('was') else '','added':v['label'],'ro':False,'new':bool(prev) and SP.is_new_line(v['raw'],v['pack'],prev)})
         gs=group(rows)
         ups=mon['updates']; order=[u['label'] for u in reversed(ups)]

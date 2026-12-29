@@ -44,10 +44,16 @@ def group(rows):
 # ---------------- England, Wales & NI ----------------
 ORD={'rolled':0,'1st':1,'2nd':2,'3rd':3,'4th':4,'5th':5,'6th':6,'7th':7,'final':9}
 LABEL={0:'Rolled over',1:'1st update',2:'2nd update',3:'3rd update',4:'4th update',5:'5th update',6:'6th update',7:'7th update',9:'Final update'}
-def classify(url):
+def classify(url,title=''):
     m=re.search(r'/our-news/rolled-over-price-concessions-for-([a-z]+)-(\d{4})',url)
     if m and m.group(1) in MONTHS: return f'{m.group(2)}-{MONTHS.index(m.group(1))+1:02d}',0
     m=re.search(r'/our-news/([a-z]+)-(\d{4})-price-concessions-(1st|2nd|3rd|4th|5th|6th|7th|final)',url)
+    if m and m.group(1) in MONTHS: return f'{m.group(2)}-{MONTHS.index(m.group(1))+1:02d}',ORD[m.group(3)]
+    # CPE sometimes publishes an update at a numbered address (e.g. /our-news/789730/): fall back to its title
+    t=re.sub(r'\s+',' ',html.unescape(title or '')).strip().lower()
+    m=re.search(r'rolled over price concessions for ([a-z]+) (\d{4})',t)
+    if m and m.group(1) in MONTHS: return f'{m.group(2)}-{MONTHS.index(m.group(1))+1:02d}',0
+    m=re.search(r'\b([a-z]+) (\d{4}) price concessions (1st|2nd|3rd|4th|5th|6th|7th|final) update',t)
     if m and m.group(1) in MONTHS: return f'{m.group(2)}-{MONTHS.index(m.group(1))+1:02d}',ORD[m.group(3)]
     return None
 def parse_article(src):
@@ -65,7 +71,7 @@ def ewni(get, feed_items, page_links):
     st=load('ewni',{'months':{},'processed':[],'warned':[]})
     cands={}
     for t,link,date in feed_items:
-        c=classify(link); link=link.rstrip('/')
+        c=classify(link,t); link=link.rstrip('/')
         if c: cands[link]=(c,date)
     for link in page_links:
         c=classify(link)
@@ -82,6 +88,13 @@ def ewni(get, feed_items, page_links):
         d=datetime.datetime.strptime(date,'%a, %d %b %Y %H:%M:%S %z').date() if date else (datetime.date.fromisoformat(pub.group(1)) if pub else datetime.date.today())
         mon=st['months'].setdefault(ym,{'updates':[]})
         # CPE repeats earlier tables (e.g. the rollovers) inside later update articles: keep only lines that are new or re-priced
+        if o==9:
+            # The 'final update' is CPE's full list for the month, not new lines: check it against what we've sent, build nothing
+            already=month_lines(st,ym)
+            miss=[l for l in lines if not ((l[0],l[1]) in already and already[(l[0],l[1])]['price']==l[2])]
+            if miss:
+                WARN.append(f"CPE's final list for {ym} has {len(miss)} line(s) we haven't sent ({'; '.join(f'{a} {b} {c}' for a,b,c in miss[:10])}). Nothing was built: ask Claude to add them. [Final list]({url})")
+            st['processed'].append(url); save('ewni',st); continue
         if o>0:
             already=month_lines(st,ym,upto=o)
             lines=[l for l in lines if not ((l[0],l[1]) in already and already[(l[0],l[1])]['price']==l[2])]
@@ -341,7 +354,7 @@ def notices(feed):
     for it in re.findall(r'<item>(.*?)</item>',feed,re.S):
         t=html.unescape(re.sub(r'<[^>]+>','',re.search(r'<title>(.*?)</title>',it,re.S).group(1))).strip()
         link=re.search(r'<link>(.*?)</link>',it,re.S).group(1).strip()
-        if link in seen or classify(link): continue
+        if link in seen or classify(link,t): continue
         desc=re.sub(r'<[^>]+>',' ',(re.search(r'<description>(.*?)</description>',it,re.S) or re.search(r'()',it)).group(1))
         if any(w in (t+' '+desc).lower() for w in NOTICE_WORDS):
             WARN.append(f'CPE posted a price notice that isn\'t a numbered update, so nothing was built: [{t}]({link}). Check whether the A–Z needs an amendment.')

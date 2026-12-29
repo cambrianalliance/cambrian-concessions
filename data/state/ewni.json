@@ -4072,6 +4072,23 @@
        "£148.59"
       ]
      ]
+    },
+    {
+     "ord": 9,
+     "url": "https://cpe.org.uk/our-news/december-2026-price-concessions-final-update",
+     "date": "2026-12-29",
+     "lines": [
+      [
+       "Bumetanide 5mg tablets",
+       "28",
+       "£63.48"
+      ],
+      [
+       "Gliclazide 160mg tablets",
+       "28",
+       "£3.39"
+      ]
+     ]
     }
    ],
    "notes": [
@@ -5510,7 +5527,8 @@
   "https://cpe.org.uk/our-news/december-2026-price-concessions-2nd-update",
   "https://cpe.org.uk/our-news/december-2026-price-concessions-3rd-update",
   "https://cpe.org.uk/our-news/december-2026-price-concessions-4th-update",
-  "https://cpe.org.uk/our-news/december-2026-price-concessions-5th-update-and-improved-prices"
+  "https://cpe.org.uk/our-news/december-2026-price-concessions-5th-update-and-improved-prices",
+  "https://cpe.org.uk/our-news/december-2026-price-concessions-final-update"
  ],
  "warned": [],
  "notices": [

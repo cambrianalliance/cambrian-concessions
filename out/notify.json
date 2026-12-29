@@ -1,4 +1,15 @@
 {
- "updates": [],
+ "updates": [
+  {
+   "region": "England, Wales & N. Ireland",
+   "title": "December final update (29 Dec)",
+   "lines": 2,
+   "cards": 1,
+   "pdf": "/home/runner/work/cambrian-concessions/cambrian-concessions/out/2026-12/December price concessions - final update (29 Dec).pdf",
+   "png": "/home/runner/work/cambrian-concessions/cambrian-concessions/out/2026-12/ewni-2026-12-final-png/card-1.png",
+   "email": "ewni-2026-12-final",
+   "az": "https://cambrianalliance.github.io/cambrian-concessions/current.html"
+  }
+ ],
  "warnings": []
 }
